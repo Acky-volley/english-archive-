@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EnglishArchive - 英語長文読解・84ルール解説アーカイブ</title>
+
+  <!-- Google Fonts (日本語 + 英文サンセリフ & Times New Roman互換Tinos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Marked.js (Markdown変換) -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@13.0.2/marked.min.js"></script>
+
+  <!-- Lucide Icons (SVGアイコン) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- PDF.js (ローカルPDFの指定ページをブラウザ上で高精細画像化) -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+
+  <link rel="stylesheet" href="style.css?v=20261220">
+</head>
+<body class="theme-light">
+  <!-- アプリケーションラッパー -->
+  <div id="app">
+
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo-area">
+          <div class="logo-icon">En</div>
+          <div class="logo-text">
+            <span class="logo-title">EnglishArchive</span>
+            <span class="logo-subtitle">英語読解＆84ルール解説アーカイブ</span>
+          </div>
+        </div>
+
+        <!-- 検索バー -->
+        <div class="search-box">
+          <i data-lucide="search" class="search-icon"></i>
+          <input type="text" id="global-search" placeholder="英文、ルール(R22等)、和訳、大学名で検索..." autocomplete="off">
+          <button id="clear-search" class="clear-btn" title="検索をクリア" style="display: none;">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <!-- アクションボタン群 -->
+        <div class="header-actions">
+          <button id="btn-open-chatgpt" class="btn btn-chatgpt" title="ChatGPTの出力をそのまま貼り付けて保存">
+            <i data-lucide="sparkles"></i>
+            <span class="btn-text">ChatGPT取込</span>
+          </button>
+
+          <button id="btn-open-rules" class="btn btn-secondary" title="全84ルール＆重要語法コラム辞典を開く">
+            <i data-lucide="book-marked"></i>
+            <span class="btn-text">84ルール辞典</span>
+          </button>
+
+          <button id="btn-sync-reload" class="btn btn-secondary" title="クラウド(GitHub Pages)から最新の問題データを再取得">
+            <i data-lucide="refresh-cw"></i>
+            <span class="btn-text">最新同期</span>
+          </button>
+
+          <button id="btn-random" class="btn btn-secondary" title="ランダムに1問出題">
+            <i data-lucide="shuffle"></i>
+            <span class="btn-text">ランダム</span>
+          </button>
+
+          <button id="btn-toggle-view" class="btn btn-primary" title="閲覧・管理の切り替え">
+            <i data-lucide="plus-circle" id="mode-icon"></i>
+            <span id="mode-text">追加・管理</span>
+          </button>
+
+          <button id="btn-theme-toggle" class="btn btn-icon" title="ダークモード切り替え">
+            <i data-lucide="moon" id="theme-icon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="main-content">
+
+      <!-- ============================================== -->
+      <!-- VIEW MODE: 閲覧・学習モード                     -->
+      <!-- ============================================== -->
+      <section id="view-mode" class="app-section active">
+        <!-- スマホ・他端末との未同期通知バナー -->
+        <div id="unsynced-alert-banner" class="unsynced-alert-banner" style="display: none;">
+          <div class="unsynced-alert-text">
+            <i data-lucide="smartphone"></i>
+            <span>このブラウザにのみ保存されている未同期の問題が <strong id="unsynced-count">0</strong> 問あります（GitHubへ反映するとスマホからも閲覧できます）</span>
+          </div>
+          <div class="unsynced-alert-actions">
+            <button type="button" id="btn-banner-export-upload" class="btn btn-sm btn-primary">
+              <i data-lucide="upload-cloud"></i> questions.json を保存してGitHubへ反映
+            </button>
+            <button type="button" id="btn-banner-open-sync" class="btn btn-sm btn-secondary">
+              <i data-lucide="settings"></i> 自動同期設定
+            </button>
+          </div>
+        </div>
+
+        <!-- コントロールバー / フィルター -->
+        <div class="control-panel">
+          <div class="filter-group">
+            <div class="filter-item">
+              <label for="filter-category"><i data-lucide="folder"></i> カテゴリ</label>
+              <select id="filter-category">
+                <option value="all">すべてのカテゴリ</option>
+              </select>
+            </div>
+
+            <div class="filter-item">
+              <label for="filter-rule"><i data-lucide="compass"></i> 使用ルール (R1〜R84)</label>
+              <select id="filter-rule">
+                <option value="all">すべてのルール</option>
+              </select>
+            </div>
+
+            <div class="filter-item">
+              <label for="filter-difficulty"><i data-lucide="star"></i> 難易度</label>
+              <select id="filter-difficulty">
+                <option value="all">すべて</option>
+                <option value="1">★☆☆☆☆ (基礎・高校基本)</option>
+                <option value="2">★★☆☆☆ (標準・共通テスト)</option>
+                <option value="3">★★★☆☆ (応用・MARCH/地方国公立)</option>
+                <option value="4">★★★★☆ (難関大・早慶/旧帝大)</option>
+                <option value="5">★★★★★ (最難関・東大/京大/医学部)</option>
+              </select>
+            </div>
+
+            <div class="filter-item">
+              <label for="filter-status"><i data-lucide="check-circle-2"></i> 理解度</label>
+              <select id="filter-status">
+                <option value="all">すべてのステータス</option>
+                <option value="unlearned">未着手</option>
+                <option value="review">復習中 (△)</option>
+                <option value="mastered">マスター済み (〇)</option>
+              </select>
+            </div>
+
+            <div class="filter-item">
+              <label for="sort-order"><i data-lucide="arrow-up-down"></i> 並び替え</label>
+              <select id="sort-order">
+                <option value="newest">新しい順</option>
+                <option value="oldest">古い順</option>
+                <option value="diff-desc">難易度が高い順</option>
+                <option value="diff-asc">難易度が低い順</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 統計バー -->
+          <div class="stats-bar">
+            <div class="stat-badge">全 <strong id="stat-total">0</strong> 問</div>
+            <div class="stat-badge stat-mastered">マスター: <strong id="stat-mastered">0</strong></div>
+            <div class="stat-badge stat-review">要復習: <strong id="stat-review">0</strong></div>
+            <div class="stat-badge stat-unlearned">未着手: <strong id="stat-unlearned">0</strong></div>
+          </div>
+        </div>
+
+        <!-- タグクラウド -->
+        <div id="tag-cloud-container" class="tag-cloud-container">
+          <span class="tag-cloud-label"><i data-lucide="tag"></i> タグ:</span>
+          <div id="tag-cloud" class="tag-cloud"></div>
+        </div>
+
+        <!-- 一覧ヘッダーバー -->
+        <div class="bulk-actions">
+          <div class="result-count" id="result-count">0問を表示中</div>
+          <div class="list-guide-text">
+            <i data-lucide="mouse-pointer-click"></i> 問題をクリックすると演習＆解説ページを開きます（ルールバッジをクリックすると辞典が開きます）
+          </div>
+        </div>
+
+        <!-- 問題一覧表示コンテナ -->
+        <div id="questions-list" class="questions-index-grid">
+          <!-- JavaScriptで動的描画 -->
+        </div>
+
+        <!-- 0件ヒット時の表示 -->
+        <div id="empty-state" class="empty-state" style="display: none;">
+          <div class="empty-icon"><i data-lucide="inbox"></i></div>
+          <h3>該当する問題が見つかりませんでした</h3>
+          <p>検索条件やフィルターを変更するか、ChatGPTの出力を取り込んでみてください。</p>
+          <button id="btn-empty-add" class="btn btn-primary">
+            <i data-lucide="sparkles"></i> ChatGPTから問題を取り込む
+          </button>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- DETAIL MODE: 単問閲覧・演習ページ               -->
+      <!-- ============================================== -->
+      <section id="detail-mode" class="app-section">
+        <!-- 上部ナビゲーションバー -->
+        <div class="detail-top-bar">
+          <button id="btn-back-to-list" class="btn btn-secondary">
+            <i data-lucide="arrow-left"></i> 問題一覧に戻る
+          </button>
+          <div class="detail-top-right">
+            <span id="detail-position-indicator" class="detail-pos-badge">1 / 1 問目</span>
+            <button id="btn-detail-toggle-all" class="btn btn-subtle" title="解答一覧・設問解説・全訳/文構造・編集メモをまとめて開閉">
+              <i data-lucide="layers"></i> <span id="detail-toggle-all-text">すべて開く</span>
+            </button>
+            <button id="btn-detail-random" class="btn btn-subtle" title="ランダムに別の問題へ移動">
+              <i data-lucide="shuffle"></i> ランダム次問
+            </button>
+            <button id="btn-detail-edit" class="btn btn-subtle" title="この問題を編集">
+              <i data-lucide="edit-2"></i> 編集
+            </button>
+          </div>
+        </div>
+
+        <!-- 単問メインコンテンツ描画先 -->
+        <div id="detail-question-container" class="detail-question-container">
+          <!-- JavaScriptで単問詳細を描画 -->
+        </div>
+
+        <!-- 下部 前後の問題ページ送りナビゲーション -->
+        <div class="detail-pager">
+          <button id="btn-prev-question" class="pager-btn prev">
+            <i data-lucide="chevron-left"></i>
+            <div class="pager-info">
+              <span class="pager-label">前の問題</span>
+              <span class="pager-title" id="prev-q-title">-</span>
+            </div>
+          </button>
+
+          <button id="btn-back-to-list-bottom" class="btn btn-secondary pager-center-btn">
+            <i data-lucide="layout-list"></i> 一覧へ戻る
+          </button>
+
+          <button id="btn-next-question" class="pager-btn next">
+            <div class="pager-info">
+              <span class="pager-label">次の問題</span>
+              <span class="pager-title" id="next-q-title">-</span>
+            </div>
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- ADMIN MODE: ChatGPT取込・編集・データ管理モード  -->
+      <!-- ============================================== -->
+      <section id="admin-mode" class="app-section">
+        <div class="admin-container">
+
+          <div class="admin-header-tabs">
+            <button class="admin-tab active" data-tab="chatgpt-import">
+              <i data-lucide="sparkles"></i> ChatGPT出力をそのまま保存
+            </button>
+            <button class="admin-tab" data-tab="editor">
+              <i data-lucide="edit-3"></i> <span id="form-tab-title">手動作成・編集</span>
+            </button>
+            <button class="admin-tab" data-tab="manage-list">
+              <i data-lucide="list"></i> 登録問題の一覧・整理 (<span id="admin-list-count">0</span>)
+            </button>
+            <button class="admin-tab" data-tab="data-transfer">
+              <i data-lucide="database"></i> データ保存・GitHub同期
+            </button>
+          </div>
+
+          <!-- TAB 0: ChatGPT出力そのまま取り込み -->
+          <div id="tab-chatgpt-import" class="tab-pane active">
+            <div class="chatgpt-workflow">
+              <div class="chatgpt-intro-banner">
+                <div class="chatgpt-intro-icon"><i data-lucide="sparkles"></i></div>
+                <div>
+                  <h3>ChatGPT（84ルール解説プロンプト）の出力をそのまま貼り付けて即保存</h3>
+                  <p>
+                    ChatGPT から出力された <strong>「1. 解答一覧」「2. 設問解説」「3. 全訳・文構造の分析・構文解説ページ」「4. 編集メモ」</strong> を加工せずそのまま貼り付けるだけで、設問カード化・<code>〈名詞〉</code> <code>[形容詞]</code> <code>(副詞)</code> 色分け・使用ルール自動抽出を行って保存します。
+                  </p>
+                </div>
+              </div>
+
+              <!-- STEP 1: メタ情報（任意）＆ ChatGPT出力の貼り付け -->
+              <div class="chatgpt-step-card">
+                <div class="chatgpt-step-header">
+                  <span class="step-badge">STEP 1</span>
+                  <h4>ChatGPTの出力を丸ごと貼り付け</h4>
+                </div>
+
+                <!-- 任意メタ情報（空欄なら自動補完） -->
+                <div class="chatgpt-meta-grid">
+                  <div class="form-group">
+                    <label for="cgpt-title">タイトル / Lesson名・出典（空欄なら自動生成）</label>
+                    <input type="text" id="cgpt-title" placeholder="例: Lesson 1｜共通テスト・難関私大 英文読解">
+                  </div>
+                  <div class="form-group">
+                    <label for="cgpt-category">カテゴリ</label>
+                    <input type="text" id="cgpt-category" list="category-datalist" value="長文読解" placeholder="長文読解 / 英文解釈・和訳">
+                  </div>
+                  <div class="form-group">
+                    <label for="cgpt-difficulty">難易度</label>
+                    <select id="cgpt-difficulty">
+                      <option value="1">★☆☆☆☆ (基礎)</option>
+                      <option value="2">★★☆☆☆ (標準・共テ)</option>
+                      <option value="3" selected>★★★☆☆ (応用・MARCH/地方国立)</option>
+                      <option value="4">★★★★☆ (難関大・早慶/旧帝)</option>
+                      <option value="5">★★★★★ (最難関・東大/京大)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="cgpt-tags">追加タグ（カンマ区切り・ルール番号は自動抽出）</label>
+                    <input type="text" id="cgpt-tags" placeholder="例: 早稲田大, 評論文, 2024">
+                  </div>
+                </div>
+
+                <div class="chatgpt-paste-toolbar">
+                  <button type="button" id="btn-paste-chatgpt" class="btn btn-primary btn-sm">
+                    <i data-lucide="clipboard-paste"></i> クリップボードから貼り付けて自動解析
+                  </button>
+                  <button type="button" id="btn-parse-chatgpt" class="btn btn-secondary btn-sm">
+                    <i data-lucide="wand-2"></i> 解析・プレビュー更新
+                  </button>
+                  <button type="button" id="btn-clear-chatgpt" class="btn btn-subtle btn-sm">
+                    <i data-lucide="trash-2"></i> クリア
+                  </button>
+                  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="btn btn-subtle btn-sm" style="margin-left:auto; text-decoration:none;">
+                    <i data-lucide="external-link"></i> ChatGPTを開く
+                  </a>
+                </div>
+
+                <textarea id="chatgpt-raw-input" class="chatgpt-raw-textarea" rows="11" placeholder="ChatGPTの出力（### 1. 解答一覧 〜 ### 4. 編集メモ）をそのままここに貼り付けてください（Ctrl+V）。&#10;※ 3-1. 本文文字起こし から英文だけを自動で問題文エリアに抜き出し、和訳は解答を開くまで隠して表示します！"></textarea>
+
+                <!-- 任意: 設問文や元の問題画像・PDFページも問題文エリアに追加 -->
+                <details class="optional-problem-details">
+                  <summary><i data-lucide="file-plus-2"></i> 任意：設問文・元の問題画像・PDFの指定ページを問題エリアに載せる（クリックで開閉）</summary>
+                  <div class="optional-problem-body">
+                    <div class="form-group" style="margin-bottom:0.75rem;">
+                      <label for="cgpt-extra-questions">設問文・選択肢（空欄の場合、3-1の英文のみが問題エリアに自動配置されます）</label>
+                      <textarea id="cgpt-extra-questions" class="chatgpt-raw-textarea" rows="4" placeholder="設問文や選択肢も問題画面に表示したい場合はここに貼り付けてください..."></textarea>
+                    </div>
+                    <div class="chatgpt-optional-image" id="chatgpt-image-dropzone">
+                      <div class="optional-image-left">
+                        <i data-lucide="image-plus"></i>
+                        <span>元の問題画像や <strong>PDFファイル</strong> を選択またはドラッグ＆ドロップ（PDFは指定ページだけ切り出して添付できます）</span>
+                      </div>
+                      <div class="optional-image-actions">
+                        <button type="button" id="btn-chatgpt-attach-pdf" class="btn btn-sm btn-primary">
+                          <i data-lucide="file-text"></i> PDFからページを添付
+                        </button>
+                        <button type="button" id="btn-chatgpt-attach-img" class="btn btn-sm btn-secondary">
+                          <i data-lucide="upload"></i> 画像を添付
+                        </button>
+                        <input type="file" id="chatgpt-image-input" accept="image/*" multiple style="display: none;">
+                      </div>
+                    </div>
+                    <div id="chatgpt-attached-images" class="chatgpt-attached-images" style="display: none;"></div>
+                  </div>
+                </details>
+              </div>
+
+              <!-- STEP 2: 解析結果プレビュー & 即保存 -->
+              <div id="chatgpt-result-area" class="chatgpt-step-card chatgpt-result-card" style="display: none;">
+                <div class="chatgpt-result-header">
+                  <div>
+                    <div class="chatgpt-result-status" id="chatgpt-result-status">
+                      <i data-lucide="check-circle-2"></i>
+                      <span>解析完了</span>
+                    </div>
+                    <div id="chatgpt-detected-meta" class="detected-meta-pills"></div>
+                  </div>
+                  <div class="chatgpt-result-actions">
+                    <button type="button" id="btn-chatgpt-load-editor" class="btn btn-secondary">
+                      <i data-lucide="edit-3"></i> 手動エディタで微調整
+                    </button>
+                    <button type="button" id="btn-chatgpt-save-direct" class="btn btn-primary btn-lg">
+                      <i data-lucide="save"></i> <span id="chatgpt-save-direct-text">このまま保存する</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div id="chatgpt-parsed-preview" class="chatgpt-parsed-preview"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 1: 手動作成・編集エディタ（4セクション完全対応） -->
+          <div id="tab-editor" class="tab-pane">
+            <form id="question-form" class="question-form">
+              <input type="hidden" id="form-id" value="">
+
+              <!-- フォーム基本情報 -->
+              <div class="form-grid">
+                <div class="form-group span-2">
+                  <label for="form-title" class="required">タイトル / Lesson名・出典</label>
+                  <input type="text" id="form-title" placeholder="例: Lesson 1｜強調構文と対比で読む科学エッセー（早稲田大）" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-category">カテゴリ / 分野</label>
+                  <div class="input-with-datalist">
+                    <input type="text" id="form-category" list="category-datalist" placeholder="例: 長文読解, 英文解釈・和訳">
+                    <datalist id="category-datalist">
+                      <option value="長文読解">
+                      <option value="英文解釈・和訳">
+                      <option value="和文英訳">
+                      <option value="自由英作文">
+                      <option value="文法・語法">
+                      <option value="ビジュアル・図表問題">
+                      <option value="資格英語 (英検/TOEIC)">
+                    </datalist>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-difficulty">難易度</label>
+                  <select id="form-difficulty">
+                    <option value="1">★☆☆☆☆ (基礎・高校基本)</option>
+                    <option value="2">★★☆☆☆ (標準・共通テスト)</option>
+                    <option value="3" selected>★★★☆☆ (応用・MARCH/地方国公立)</option>
+                    <option value="4">★★★★☆ (難関大・早慶/旧帝大)</option>
+                    <option value="5">★★★★★ (最難関・東大/京大/医学部)</option>
+                  </select>
+                </div>
+
+                <div class="form-group span-2">
+                  <label for="form-tags">タグ (カンマ区切り・解説中の R1〜R84 は自動でルールタグ化されます)</label>
+                  <input type="text" id="form-tags" placeholder="例: 評論文, 科学, 早稲田大">
+                </div>
+              </div>
+
+              <!-- 構文・参考書マークアップ クイックツールバー（プロンプト統一基準準拠） -->
+              <div class="syntax-palette-card">
+                <div class="palette-header">
+                  <span class="palette-title">
+                    <i data-lucide="sparkles"></i> 構文カッコ＆解説ツールバー（プロンプト統一基準：名詞 <code>〈 〉</code> / 形容詞 <code>[ ]</code> / 副詞 <code>( )</code>）
+                  </span>
+                </div>
+                <div class="palette-groups">
+                  <div class="palette-group">
+                    <span class="palette-group-label">カタマリ</span>
+                    <button type="button" class="btn-syntax syn-btn-n" data-wrap-before="〈" data-wrap-after="〉" data-placeholder="名詞句/節" title="名詞のカタマリ 〈 〉">〈 名詞 〉</button>
+                    <button type="button" class="btn-syntax syn-btn-adj" data-wrap-before="[" data-wrap-after="]" data-placeholder="形容詞句/節" title="形容詞のカタマリ [ ]">[ 形容詞 ]</button>
+                    <button type="button" class="btn-syntax syn-btn-adv" data-wrap-before="(" data-wrap-after=")" data-placeholder="副詞句/節" title="副詞のカタマリ ( )">( 副詞 )</button>
+                  </div>
+
+                  <div class="palette-group">
+                    <span class="palette-group-label">文要素</span>
+                    <button type="button" class="btn-syntax syn-btn-s" data-insert=" (S)" title="主語 (S)">(S)</button>
+                    <button type="button" class="btn-syntax syn-btn-v" data-insert=" (V)" title="動詞 (V)">(V)</button>
+                    <button type="button" class="btn-syntax syn-btn-o" data-insert=" (O)" title="目的語 (O)">(O)</button>
+                    <button type="button" class="btn-syntax syn-btn-c" data-insert=" (C)" title="補語 (C)">(C)</button>
+                    <button type="button" class="btn-syntax syn-btn-m" data-insert=" (M)" title="修飾語 (M)">(M)</button>
+                    <button type="button" class="btn-syntax syn-btn-sub" data-insert=" (S')" title="従属主語 (S')">(S')</button>
+                    <button type="button" class="btn-syntax syn-btn-sub" data-insert=" (V')" title="従属動詞 (V')">(V')</button>
+                    <button type="button" class="btn-syntax syn-btn-sub" data-insert=" (O欠け)" title="目的語欠け (O欠け)">(O欠け)</button>
+                  </div>
+
+                  <div class="palette-group">
+                    <span class="palette-group-label">テンプレ・画像</span>
+                    <button type="button" class="btn-syntax" data-insert="#### 問1　［内容一致］&#10;**答え**：&#10;**主ルール**：読解 R22｜対比をつかむ&#10;**根拠**：&#10;**解き方**：&#10;**選択肢を切る**：&#10;" title="設問解説テンプレートを挿入">📝 問テンプレ</button>
+                    <button type="button" class="btn-syntax" data-insert="```passage&#10;Enter English passage here.&#10;```&#10;" title="英文パッセージ枠（音声読み上げ付き）">📖 英文枠</button>
+                    <button type="button" class="btn-syntax" data-insert="```vocab&#10;word | 意味&#10;```&#10;" title="赤シート付き語彙リスト">📚 語彙表</button>
+                    <button type="button" class="btn-syntax btn-syntax-image" id="btn-insert-image" title="画像挿入 (Ctrl+V / D&D可)">🖼️ 画像挿入</button>
+                    <button type="button" class="btn-syntax btn-syntax-pdf" id="btn-insert-pdf" title="PDFファイルから指定したページを画像として貼り付け（ドラッグ＆ドロップも可）">📄 PDFページ挿入</button>
+                    <input type="file" id="editor-image-input" accept="image/*" multiple style="display: none;">
+                    <input type="file" id="pdf-file-input" accept="application/pdf,.pdf" style="display: none;">
+                  </div>
+                </div>
+              </div>
+
+              <!-- 0. 問題文・本文・設問 -->
+              <div class="editor-section">
+                <div class="section-label-bar">
+                  <label for="form-problem" class="required">
+                    <i data-lucide="file-text"></i> 問題本文・設問（演習画面の最初に表示）
+                  </label>
+                  <span class="hint-text">英文枠: <code>```passage</code> ｜ 画像: <strong>Ctrl+V貼付</strong>・D&amp;D可</span>
+                </div>
+                <div class="split-editor">
+                  <div class="editor-pane">
+                    <textarea id="form-problem" rows="7" placeholder="英文パッセージや設問文を入力してください..." required></textarea>
+                  </div>
+                  <div class="preview-pane">
+                    <div class="preview-header"><i data-lucide="eye"></i> プレビュー</div>
+                    <div id="preview-problem" class="preview-content english-render-target"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 1. 解答一覧 -->
+              <div class="editor-section">
+                <div class="section-label-bar">
+                  <label for="form-answer-list">
+                    <i data-lucide="list-checks"></i> 1. 解答一覧
+                  </label>
+                  <span class="hint-text">正答のみを簡潔に記載（ステップ1アコーディオンで表示）</span>
+                </div>
+                <div class="split-editor">
+                  <div class="editor-pane">
+                    <textarea id="form-answer-list" rows="4" placeholder="- 問1：(2)&#10;- 問2：(3)&#10;- 問3：和訳（解説参照）"></textarea>
+                  </div>
+                  <div class="preview-pane">
+                    <div class="preview-header"><i data-lucide="eye"></i> プレビュー</div>
+                    <div id="preview-answer-list" class="preview-content english-render-target"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. 設問解説 -->
+              <div class="editor-section">
+                <div class="section-label-bar">
+                  <label for="form-explanations" class="required">
+                    <i data-lucide="book-open-check"></i> 2. 設問解説（#### 問X ごとに自動でカード分割されます）
+                  </label>
+                  <span class="hint-text"><code>**答え**：</code> <code>**主ルール**：</code> <code>**根拠**：</code> <code>**解き方**：</code> 等を自動装飾</span>
+                </div>
+                <div class="split-editor">
+                  <div class="editor-pane">
+                    <textarea id="form-explanations" rows="11" placeholder="#### 問1　［内容一致］&#10;**答え**：(2)&#10;**主ルール**：読解 R22｜対比をつかむ&#10;**根拠**：...&#10;**解き方**：...&#10;**選択肢を切る**：..." required></textarea>
+                  </div>
+                  <div class="preview-pane">
+                    <div class="preview-header"><i data-lucide="eye"></i> プレビュー</div>
+                    <div id="preview-explanations" class="preview-content english-render-target"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. 全訳・文構造の分析・構文解説ページ -->
+              <div class="editor-section">
+                <div class="section-label-bar">
+                  <label for="form-structure">
+                    <i data-lucide="git-merge"></i> 3. 全訳・文構造の分析・構文解説ページ（3-1 本文文字起こし / 3-2 構造確認）
+                  </label>
+                  <span class="hint-text"><code>〈名詞〉</code> <code>[形容詞]</code> <code>(副詞)</code> と <code>(S)(V)(O)(C)</code> を自動色分け</span>
+                </div>
+                <div class="split-editor">
+                  <div class="editor-pane">
+                    <textarea id="form-structure" rows="10" placeholder="- **3-1. 本文文字起こし**&#10;...&#10;&#10;- **3-2. 構造確認**&#10;1. The book (S) [I (S') read (V')] was (V) great (C)."></textarea>
+                  </div>
+                  <div class="preview-pane">
+                    <div class="preview-header"><i data-lucide="eye"></i> プレビュー</div>
+                    <div id="preview-structure" class="preview-content english-render-target"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. 編集メモ -->
+              <div class="editor-section">
+                <div class="section-label-bar">
+                  <label for="form-editor-memo">
+                    <i data-lucide="clipboard-list"></i> 4. 編集メモ（導入ルール・既出ルール・注意点）
+                  </label>
+                </div>
+                <div class="split-editor">
+                  <div class="editor-pane">
+                    <textarea id="form-editor-memo" rows="4" placeholder="- このLessonで導入する新規ルール：読解 R22, 構文 R75&#10;- 既出として再登場させるルール：解法 R46&#10;- 紙面制作で注意する点：..."></textarea>
+                  </div>
+                  <div class="preview-pane">
+                    <div class="preview-header"><i data-lucide="eye"></i> プレビュー</div>
+                    <div id="preview-editor-memo" class="preview-content english-render-target"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- フォーム送信アクション -->
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="btn-save-question">
+                  <i data-lucide="check"></i> <span id="save-btn-text">保存して一覧に反映</span>
+                </button>
+                <button type="button" class="btn btn-secondary btn-lg" id="btn-cancel-edit">
+                  キャンセル
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- TAB 2: 登録問題の一覧・整理 -->
+          <div id="tab-manage-list" class="tab-pane">
+            <div class="manage-list-header">
+              <h3>登録済み問題の一覧</h3>
+              <p>問題を編集・複製・削除できます。順序の確認にも使えます。</p>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>タイトル</th>
+                    <th>カテゴリ</th>
+                    <th>使用ルール</th>
+                    <th>難易度</th>
+                    <th>更新日時</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="manage-table-body">
+                  <!-- JavaScriptで描画 -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- TAB 3: データ管理・GitHub公開用エクスポート -->
+          <div id="tab-data-transfer" class="tab-pane">
+            <!-- GitHub API 直接連携パネル -->
+            <div class="github-sync-panel">
+              <div class="sync-panel-header">
+                <div class="sync-title">
+                  <i data-lucide="github"></i>
+                  <div>
+                    <h4>GitHub リポジトリと直接紐づけ（自動クラウド同期）</h4>
+                    <p>お持ちのGitHubリポジトリを設定すると、ChatGPT出力を保存した瞬間にGitHub上の <code>questions.json</code> へ直接自動コミット（保存）されます。</p>
+                  </div>
+                </div>
+                <span id="github-sync-status" class="sync-status-badge">未設定</span>
+              </div>
+
+              <div class="sync-form-grid">
+                <div class="form-group">
+                  <label for="gh-repo">GitHub リポジトリ名 (ユーザー名/リポジトリ名)</label>
+                  <input type="text" id="gh-repo" placeholder="例: acky-volley/english-archive">
+                </div>
+                <div class="form-group">
+                  <label for="gh-branch">ブランチ名</label>
+                  <input type="text" id="gh-branch" value="main" placeholder="main">
+                </div>
+                <div class="form-group">
+                  <label for="gh-path">保存先ファイルパス</label>
+                  <input type="text" id="gh-path" value="questions.json" placeholder="例: questions.json">
+                </div>
+                <div class="form-group">
+                  <label for="gh-token">Personal Access Token (repo または contents:write 権限)</label>
+                  <input type="password" id="gh-token" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx (このブラウザ内にのみ安全に保存されます)">
+                </div>
+              </div>
+
+              <div class="sync-options-bar">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="gh-auto-sync" checked>
+                  <span>問題を追加・編集・削除したときに自動でGitHubへ同期（Push）する</span>
+                </label>
+
+                <div class="sync-actions">
+                  <button type="button" id="btn-save-gh-config" class="btn btn-secondary">
+                    <i data-lucide="save"></i> 連携設定を保存
+                  </button>
+                  <button type="button" id="btn-pull-gh" class="btn btn-subtle" title="GitHub上の最新データを読み込みます">
+                    <i data-lucide="cloud-download"></i> GitHubから取得
+                  </button>
+                  <button type="button" id="btn-push-gh" class="btn btn-primary" title="現在の全問題をGitHubへ直接コミットします">
+                    <i data-lucide="cloud-upload"></i> 今すぐGitHubへ同期 (Push)
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="data-transfer-cards">
+              <div class="data-card featured-card">
+                <div class="data-card-icon"><i data-lucide="globe"></i></div>
+                <h4>🌐 手動で questions.json をダウンロード</h4>
+                <p>トークンを使わずに手動でGitHubにアップロードしたい場合は、こちらから最新の <code>questions.json</code> をダウンロードしてリポジトリに上書きしてください。</p>
+                <div class="data-card-actions">
+                  <button id="btn-export-github-json" class="btn btn-primary">
+                    <i data-lucide="download"></i> questions.json をダウンロード
+                  </button>
+                </div>
+              </div>
+
+              <div class="data-card">
+                <div class="data-card-icon"><i data-lucide="archive"></i></div>
+                <h4>💾 データのバックアップ＆復元</h4>
+                <p>現在の全問題データ（理解度ステータス含む）をJSON形式でPCに保存したり、過去のバックアップから復元できます。</p>
+                <div class="data-card-actions">
+                  <button id="btn-backup-export" class="btn btn-secondary">
+                    <i data-lucide="download"></i> バックアップを保存
+                  </button>
+                  <label class="btn btn-secondary file-upload-label">
+                    <i data-lucide="upload"></i> バックアップを復元
+                    <input type="file" id="file-import-json" accept=".json" style="display: none;">
+                  </label>
+                </div>
+              </div>
+
+              <div class="data-card danger-card">
+                <div class="data-card-icon"><i data-lucide="refresh-cw"></i></div>
+                <h4>🔄 サンプルデータに戻す / 初期化</h4>
+                <p>84ルール形式の初期サンプル問題を再読み込みしたり、ブラウザのキャッシュを初期化します。</p>
+                <div class="data-card-actions">
+                  <button id="btn-reload-samples" class="btn btn-secondary">
+                    初期サンプルを読み込む
+                  </button>
+                  <button id="btn-reset-all" class="btn btn-danger">
+                    全データを初期化
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- モーダル: 84ルール＆重要語法コラム辞典 -->
+    <div id="rules-modal" class="modal">
+      <div class="modal-backdrop" id="rules-modal-backdrop"></div>
+      <div class="modal-dialog modal-dialog-lg">
+        <div class="modal-header">
+          <div class="modal-title"><i data-lucide="book-marked"></i> 英語読解 84ルール＆重要語法コラム辞典</div>
+          <button class="modal-close" id="btn-close-rules-modal"><i data-lucide="x"></i></button>
+        </div>
+        <div class="rules-modal-toolbar">
+          <div class="rules-cat-tabs" id="rules-cat-tabs">
+            <button type="button" class="rules-cat-btn active" data-cat="all">すべて</button>
+            <button type="button" class="rules-cat-btn" data-cat="読解">読解 (R1〜R40)</button>
+            <button type="button" class="rules-cat-btn" data-cat="解法">解法 (R41〜R65)</button>
+            <button type="button" class="rules-cat-btn" data-cat="構文">構文 (R66〜R84)</button>
+            <button type="button" class="rules-cat-btn" data-cat="コラム">コラム (A/G/V)</button>
+          </div>
+          <input type="text" id="rules-modal-search" class="rules-search-input" placeholder="番号(R22等)やキーワードで検索...">
+        </div>
+        <div class="modal-body" id="rules-modal-list">
+          <!-- JavaScriptでルール一覧を描画 -->
+        </div>
+      </div>
+    </div>
+
+    <!-- モーダル: PDF指定ページ選択・切り抜きピッカー -->
+    <div id="pdf-picker-modal" class="modal">
+      <div class="modal-backdrop" id="pdf-picker-backdrop"></div>
+      <div class="modal-dialog modal-dialog-xl">
+        <div class="modal-header">
+          <div class="modal-title">
+            <i data-lucide="file-text"></i>
+            <span id="pdf-modal-title">PDFの指定ページを貼り付け</span>
+          </div>
+          <button type="button" class="modal-close" id="btn-close-pdf-modal"><i data-lucide="x"></i></button>
+        </div>
+
+        <!-- ページ選択ビュー -->
+        <div id="pdf-grid-view" class="pdf-modal-view active">
+          <div class="pdf-controls-bar">
+            <div class="pdf-control-group">
+              <label for="pdf-page-range">ページ指定</label>
+              <input type="text" id="pdf-page-range" class="pdf-range-input" placeholder="例: 3 または 2-4 または 1, 3, 5">
+              <button type="button" id="btn-pdf-apply-range" class="btn btn-sm btn-secondary">指定を反映</button>
+              <button type="button" id="btn-pdf-clear-selection" class="btn btn-sm btn-subtle">選択解除</button>
+            </div>
+
+            <div class="pdf-control-group">
+              <label for="pdf-quality-select">画質</label>
+              <select id="pdf-quality-select" class="pdf-select">
+                <option value="standard" selected>標準（軽量・おすすめ）</option>
+                <option value="high">高画質（細かい英文・図表用）</option>
+                <option value="compact">コンパクト（容量優先）</option>
+              </select>
+
+              <label for="pdf-width-select">表示幅</label>
+              <select id="pdf-width-select" class="pdf-select">
+                <option value="680" selected>広め (680px)</option>
+                <option value="520">標準 (520px)</option>
+                <option value="100%">横幅いっぱい (100%)</option>
+              </select>
+
+              <button type="button" id="btn-pdf-change-file" class="btn btn-sm btn-subtle">
+                <i data-lucide="folder-open"></i> 別のPDF
+              </button>
+            </div>
+          </div>
+
+          <div class="pdf-pager-bar" id="pdf-pager-bar" style="display: none;">
+            <button type="button" id="btn-pdf-batch-prev" class="btn btn-sm btn-secondary">← 前のページ群</button>
+            <span id="pdf-batch-info" class="pdf-batch-info">1〜12 / 24 ページを表示中</span>
+            <button type="button" id="btn-pdf-batch-next" class="btn btn-sm btn-secondary">次のページ群 →</button>
+          </div>
+
+          <div class="modal-body pdf-thumbs-body" id="pdf-thumbs-container">
+            <!-- JavaScriptでPDFページサムネイルを描画 -->
+          </div>
+
+          <div class="pdf-modal-footer">
+            <div id="pdf-selection-summary" class="pdf-selection-summary">貼り付けるページをクリックするか、上でページ番号を指定してください</div>
+            <div class="pdf-footer-actions">
+              <button type="button" id="btn-pdf-cancel" class="btn btn-secondary">キャンセル</button>
+              <button type="button" id="btn-pdf-insert-selected" class="btn btn-primary" disabled>
+                <i data-lucide="check"></i> <span id="pdf-insert-btn-text">選択したページを貼り付け</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 範囲切り抜き（トリミング）ビュー -->
+        <div id="pdf-crop-view" class="pdf-modal-view">
+          <div class="pdf-controls-bar">
+            <button type="button" id="btn-pdf-crop-back" class="btn btn-sm btn-secondary">
+              <i data-lucide="arrow-left"></i> ページ一覧に戻る
+            </button>
+            <span id="pdf-crop-page-label" class="pdf-crop-label">p.1 の範囲切り抜き：画像上をドラッグして切り抜く範囲を囲んでください</span>
+            <button type="button" id="btn-pdf-crop-reset" class="btn btn-sm btn-subtle">選択をリセット</button>
+          </div>
+
+          <div class="modal-body pdf-crop-body">
+            <div class="pdf-crop-stage" id="pdf-crop-stage">
+              <canvas id="pdf-crop-canvas"></canvas>
+              <div id="pdf-crop-selection" class="pdf-crop-selection" style="display: none;"></div>
+            </div>
+          </div>
+
+          <div class="pdf-modal-footer">
+            <div id="pdf-crop-hint" class="pdf-selection-summary">ドラッグで囲まずに押すとページ全体を貼り付けます</div>
+            <div class="pdf-footer-actions">
+              <button type="button" id="btn-pdf-crop-insert" class="btn btn-primary">
+                <i data-lucide="scissors"></i> <span id="pdf-crop-insert-text">切り抜いて貼り付け</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- トースト通知 -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>© EnglishArchive - 英語長文読解＆84ルール解説アーカイブ</p>
+        <p class="footer-subtext">読解(R1〜R40)・解法(R41〜R65)・構文(R66〜R84) 完全対応 | 完全サーバーレス・GitHub自動同期対応</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="rules-data.js?v=20261208c"></script>
+  <script src="app.js?v=20261208c"></script>
+</body>
+</html>

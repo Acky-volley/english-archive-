@@ -1024,6 +1024,7 @@ class EnglishArchiveApp {
       structureMode = false,
       enableRuleBadges = true,
       isAdviceField = false,
+      isRuleField = false,
       highlightSentenceNumbers = false
     } = options;
     let out = html;
@@ -1137,27 +1138,28 @@ class EnglishArchiveApp {
     if (enableRuleBadges) {
       const catalog = this.getRulesCatalog();
 
-      // HTMLタグの中身を壊さないよう、タグ同士の間のテキストノード部分のみ置換
+      // HTMLタグの中身を壊さないよう、タグ同士の間のテキストノード部分のみ置換し、
+      // 生成した <button> は protect() で保護してパターンB/Cによる二重置換を完全防止する
       out = out.replace(/(^|>)([^<]+)(?=<|$)/g, (_, prefix, textNode) => {
         let t = textNode;
-        // パターンA: 「読解 R22｜対比をつかむ」形式
-        t = t.replace(
-          /(読解|解法|構文)\s*(R(?:\d{1,2}))(?:\s*[｜|]\s*([^\n。、）」\]]{1,36}))?/g,
-          (m, cat, ruleId, shortLabel) => {
-            const num = parseInt(ruleId.slice(1), 10);
-            if (num < 1 || num > 84) return m;
-            const cls = this.getRuleBadgeClass(ruleId);
-            const label = shortLabel ? `${cat} ${ruleId}｜${shortLabel.trim()}` : `${cat} ${ruleId}`;
-            return `<button type="button" class="rule-badge ${cls}" data-rule-id="${ruleId}" title="クリックして${ruleId}の詳細を辞典で確認">${label}</button>`;
-          }
-        );
+
+        // パターンA: 「読解 R22｜対比をつかむ」「解法 R57｜設問文の求める焦点（main purpose）を正確に把握する」形式
+        const patternA = isRuleField
+          ? /(読解|解法|構文)\s*(R(?:\d{1,2}))(?:\s*[｜|]\s*([^\n<]+))?/g
+          : /(読解|解法|構文)\s*(R(?:\d{1,2}))(?:\s*[｜|]\s*((?:[^（()\n。、）」\]]|（[^）\n]*）|\([^)\n]*\)){1,48}))?/g;
+
+        t = t.replace(patternA, (m, cat, ruleId, shortLabel) => {
+          const num = parseInt(ruleId.slice(1), 10);
+          if (num < 1 || num > 84) return m;
+          const cls = this.getRuleBadgeClass(ruleId);
+          const label = shortLabel ? `${cat} ${ruleId}｜${shortLabel.trim()}` : `${cat} ${ruleId}`;
+          return protect(`<button type="button" class="rule-badge ${cls}" data-rule-id="${ruleId}">${label}</button>`);
+        });
 
         // パターンB: 単独の R1〜R84（直前に読解/解法/構文がないもの）
         t = t.replace(/(?<![A-Za-z0-9])(R(?:[1-9]|[1-7]\d|8[0-4]))(?![0-9])/g, (m, ruleId) => {
-          const info = catalog[ruleId];
           const cls = this.getRuleBadgeClass(ruleId);
-          const titleAttr = info ? `${ruleId}｜${info.title}` : ruleId;
-          return `<button type="button" class="rule-badge ${cls}" data-rule-id="${ruleId}" title="${this.escapeHtml(titleAttr)}">${ruleId}</button>`;
+          return protect(`<button type="button" class="rule-badge ${cls}" data-rule-id="${ruleId}">${ruleId}</button>`);
         });
 
         // パターンC: コラム記号 A1〜A15 / G1〜G16 / V1〜V3
@@ -1168,7 +1170,7 @@ class EnglishArchiveApp {
             (m, lead, colId) => {
               const info = catalog[colId];
               if (!info) return m;
-              return `${lead}<button type="button" class="rule-badge rule-badge-column" data-rule-id="${colId}" title="${this.escapeHtml(colId + '｜' + info.title)}">${colId}</button>`;
+              return `${lead}${protect(`<button type="button" class="rule-badge rule-badge-column" data-rule-id="${colId}">${colId}</button>`)}`;
             }
           );
         } else {
@@ -1179,7 +1181,7 @@ class EnglishArchiveApp {
               const lead = c1 || c2 || '';
               const info = catalog[colId];
               if (!info) return m;
-              return `${lead}<button type="button" class="rule-badge rule-badge-column" data-rule-id="${colId}" title="${this.escapeHtml(colId + '｜' + info.title)}">${colId}</button>`;
+              return `${lead}${protect(`<button type="button" class="rule-badge rule-badge-column" data-rule-id="${colId}">${colId}</button>`)}`;
             }
           );
         }
@@ -1255,6 +1257,7 @@ class EnglishArchiveApp {
       structureMode: Boolean(options.structureMode),
       enableRuleBadges: !isIndexPreview && options.enableRuleBadges !== false,
       isAdviceField: Boolean(options.isAdviceField),
+      isRuleField: Boolean(options.isRuleField),
       highlightSentenceNumbers: Boolean(options.highlightSentenceNumbers)
     });
 
@@ -1569,7 +1572,8 @@ class EnglishArchiveApp {
           `;
           this.renderEnglishMarkdown(contentStr, row.querySelector('.q-field-content'), {
             structureMode: f.key === 'structure',
-            isAdviceField: f.key === 'advice'
+            isAdviceField: f.key === 'advice',
+            isRuleField: f.key === 'rule'
           });
           fieldList.appendChild(row);
         });

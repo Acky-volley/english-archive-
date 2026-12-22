@@ -151,11 +151,11 @@ class EnglishArchiveApp {
   loadTtsPrefs() {
     try {
       const raw = localStorage.getItem(TTS_PREFS_KEY);
-      if (raw) return { rate: 0.95, lang: 'en-US', ...JSON.parse(raw) };
+      if (raw) return { rate: 1.0, lang: 'en-US', voiceURI: '', ...JSON.parse(raw) };
     } catch (e) {
       // ignore
     }
-    return { rate: 0.95, lang: 'en-US' };
+    return { rate: 1.0, lang: 'en-US', voiceURI: '' };
   }
 
   saveTtsPrefs() {
@@ -163,33 +163,123 @@ class EnglishArchiveApp {
   }
 
   initSpeechVoices() {
+    this.speechSessionId = 0;
+    this.speechQueue = [];
     if (!('speechSynthesis' in window)) return;
     const loadVoices = () => {
       this.availableVoices = window.speechSynthesis.getVoices() || [];
+      this.refreshVoiceSelectorsInDom(card);
     };
     loadVoices();
     window.speechSynthesis.onvoiceschanged = loadVoices;
   }
 
-  pickEnglishVoice(langCode = 'en-US') {
-    if (!this.availableVoices || this.availableVoices.length === 0) {
-      if ('speechSynthesis' in window) {
-        this.availableVoices = window.speechSynthesis.getVoices() || [];
-      }
+  scoreEnglishVoice(v, langCode = 'en-US') {
+    if (!v) return -999;
+    const vLang = (v.lang || '').toLowerCase().replace('_', '-');
+    if (!vLang.startsWith('en')) return -999;
+
+    const target = (langCode || 'en-US').toLowerCase().replace('_', '-');
+    const name = v.name || '';
+    let score = 0;
+
+    if (vLang === target) score += 120;
+    else if (vLang.startsWith('en-us') || vLang.startsWith('en-gb') || vLang.startsWith('en-au')) score += 40;
+    else score += 10;
+
+    // 最優先: Edge の Azure Neural Natural / Multilingual 音声
+    if (/online\s*\(natural\)|natural|neural/i.test(name)) score += 90;
+    if (/aria|andrew|ava|emma|brian|jenny|guy|sonia|ryan|libby|natasha|william/i.test(name)) score += 20;
+
+    // 高品質: Chrome の Google クラウド音声 / Apple の Siri・Enhanced・Premium
+    if (/google\s+(us|uk)\s+english/i.test(name)) score += 75;
+    else if (/google/i.test(name)) score += 60;
+    if (/premium|enhanced|siri/i.test(name)) score += 70;
+    if (/samantha|daniel|karen|moira|tessa|alex|allison|ava/i.test(name)) score += 35;
+
+    // クラウド音声はローカル旧音声より優先
+    if (v.localService === false) score += 25;
+
+    // 旧世代の機械的な Windows SAPI5 Desktop 音声は大きく減点
+    if (/desktop/i.test(name)) score -= 50;
+    if (/\b(zira|david|mark|hazel|george|susan|heera|ravi)\b/i.test(name) && !/natural|neural/i.test(name)) {
+      score -= 40;
     }
-    const targetPrefix = langCode.toLowerCase();
-    const exactMatches = this.availableVoices.filter(
-      v => (v.lang || '').toLowerCase().replace('_', '-') === targetPrefix
-    );
-    const preferred = exactMatches.find(v =>
-      /natural|neural|google|samantha|daniel|aria|jenny|libby/i.test(v.name)
-    );
-    if (preferred) return preferred;
-    if (exactMatches.length > 0) return exactMatches[0];
-    return this.availableVoices.find(v => (v.lang || '').toLowerCase().startsWith('en')) || null;
+    return score;
+  }
+
+  getRankedEnglishVoices(langCode = 'en-US') {
+    if ((!this.availableVoices || this.availableVoices.length === 0) && 'speechSynthesis' in window) {
+      this.availableVoices = window.speechSynthesis.getVoices() || [];
+    }
+    return (this.availableVoices || [])
+      .filter(v => (v.lang || '').toLowerCase().replace('_', '-').startsWith('en'))
+      .map(v => ({ voice: v, score: this.scoreEnglishVoice(v, langCode) }))
+      .sort((a, b) => b.score - a.score)
+      .map(x => x.voice);
+  }
+
+  isLegacyRoboticVoice(voice) {
+    if (!voice) return true;
+    const name = voice.name || '';
+    if (/natural|neural|google|premium|enhanced|siri/i.test(name)) return false;
+    if (voice.localService === false) return false;
+    return /desktop|\b(zira|david|mark|hazel|george|susan)\b/i.test(name);
+  }
+
+  formatVoiceLabel(v) {
+    if (!v) return '自動選択';
+    let short = (v.name || '')
+      .replace(/^Microsoft\s+/i, '')
+      .replace(/\s*Online\s*\(Natural\)\s*-\s*English\s*\([^)]+\)/i, ' (AI自然)')
+      .replace(/\s*-\s*English\s*\([^)]+\)/i, '')
+      .replace(/\s*Desktop$/i, ' (旧機械音)');
+    if (short.length > 26) short = short.slice(0, 25) + '…';
+    return `${short} [${v.lang}]`;
+  }
+
+  pickEnglishVoice(langCode = 'en-US') {
+    const ranked = this.getRankedEnglishVoices(langCode);
+    if (ranked.length === 0) return null;
+
+    if (this.ttsPrefs.voiceURI) {
+      const manual = ranked.find(v => v.voiceURI === this.ttsPrefs.voiceURI || v.name === this.ttsPrefs.voiceURI);
+      if (manual) return manual;
+    }
+    return ranked[0];
+  }
+
+  refreshVoiceSelectorsInDom(root = document) {
+    const scope = root || document;
+    const lang = this.ttsPrefs.lang || 'en-US';
+    const ranked = this.getRankedEnglishVoices(lang);
+    const chosen = this.pickEnglishVoice(lang);
+    const isRobotic = this.isLegacyRoboticVoice(chosen);
+
+    scope.querySelectorAll('.tts-voice-select').forEach(sel => {
+      const currentVal = this.ttsPrefs.voiceURI || '';
+      const opts = [`<option value="">自動 (${chosen ? this.formatVoiceLabel(chosen) : '英語音声なし'})</option>`];
+      ranked.slice(0, 15).forEach(v => {
+        const selected = currentVal && (v.voiceURI === currentVal || v.name === currentVal) ? 'selected' : '';
+        opts.push(`<option value="${this.escapeHtml(v.voiceURI || v.name)}" ${selected}>${this.escapeHtml(this.formatVoiceLabel(v))}</option>`);
+      });
+      sel.innerHTML = opts.join('');
+    });
+
+    scope.querySelectorAll('.tts-voice-notice').forEach(el => {
+      if (isRobotic) {
+        el.style.display = 'inline-flex';
+        el.innerHTML = `<i data-lucide="info"></i> このブラウザは旧機械音声のみ対応です。<strong>Microsoft Edge</strong> または <strong>Chrome</strong> で開くと自然なAIネイティブ音声で再生できます。`;
+      } else {
+        el.style.display = 'none';
+      }
+    });
+    this.refreshIcons();
   }
 
   stopSpeech() {
+    this.speechSessionId = (this.speechSessionId || 0) + 1;
+    this.speechQueue = [];
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
@@ -201,6 +291,38 @@ class EnglishArchiveApp {
       }
       this.currentSpeakBtn = null;
     }
+  }
+
+  splitSpeechChunks(text, maxLen = 175) {
+    if (!text) return [];
+    // 文末 (. ! ?) や改行で自然に分割し、Chrome の長文途切れ＆単調読みを防止
+    const rawParts = text
+      .split(/(?<=[.!?]["”’']?)\s+|\n+/)
+      .map(s => s.trim())
+      .filter(Boolean);
+
+    const chunks = [];
+    for (const part of rawParts) {
+      if (part.length <= maxLen) {
+        chunks.push(part);
+        continue;
+      }
+      // 長すぎる1文はカンマ・セミコロン・コロンで安全分割
+      const subParts = part.split(/(?<=[,;:])\s+/);
+      let buf = '';
+      for (const sp of subParts) {
+        if (!buf) {
+          buf = sp;
+        } else if ((buf + ' ' + sp).length <= maxLen) {
+          buf += ' ' + sp;
+        } else {
+          chunks.push(buf);
+          buf = sp;
+        }
+      }
+      if (buf) chunks.push(buf);
+    }
+    return chunks;
   }
 
   speakEnglish(text, triggerBtn = null) {
@@ -221,12 +343,18 @@ class EnglishArchiveApp {
     }
 
     this.stopSpeech();
+    const sessionId = ++this.speechSessionId;
+    const chunks = this.splitSpeechChunks(cleaned);
+    if (chunks.length === 0) return;
 
-    const utterance = new SpeechSynthesisUtterance(cleaned);
-    utterance.lang = this.ttsPrefs.lang || 'en-US';
-    utterance.rate = Number(this.ttsPrefs.rate) || 0.95;
-    const voice = this.pickEnglishVoice(utterance.lang);
-    if (voice) utterance.voice = voice;
+    const lang = this.ttsPrefs.lang || 'en-US';
+    const rate = Number(this.ttsPrefs.rate) || 1.0;
+    const voice = this.pickEnglishVoice(lang);
+
+    if (this.isLegacyRoboticVoice(voice) && !this._roboticNoticeShown) {
+      this._roboticNoticeShown = true;
+      this.showToast('💡 より自然な発音で聴くには Edge または Chrome で開いてください');
+    }
 
     if (triggerBtn) {
       this.currentSpeakBtn = triggerBtn;
@@ -240,14 +368,34 @@ class EnglishArchiveApp {
       }
     }
 
-    utterance.onend = () => {
-      if (this.currentSpeakBtn === triggerBtn) this.stopSpeech();
-    };
-    utterance.onerror = () => {
-      if (this.currentSpeakBtn === triggerBtn) this.stopSpeech();
+    let idx = 0;
+    const speakNext = () => {
+      if (sessionId !== this.speechSessionId) return;
+      if (idx >= chunks.length) {
+        if (this.currentSpeakBtn === triggerBtn) this.stopSpeech();
+        return;
+      }
+
+      const utterance = new SpeechSynthesisUtterance(chunks[idx]);
+      utterance.lang = voice ? voice.lang : lang;
+      utterance.rate = rate;
+      utterance.pitch = 1.0;
+      if (voice) utterance.voice = voice;
+
+      utterance.onend = () => {
+        if (sessionId !== this.speechSessionId) return;
+        idx++;
+        speakNext();
+      };
+      utterance.onerror = () => {
+        if (sessionId !== this.speechSessionId) return;
+        if (this.currentSpeakBtn === triggerBtn) this.stopSpeech();
+      };
+
+      window.speechSynthesis.speak(utterance);
     };
 
-    window.speechSynthesis.speak(utterance);
+    speakNext();
   }
 
   stripSyntaxMarkup(raw) {
@@ -264,11 +412,17 @@ class EnglishArchiveApp {
     // 文要素タグや文章番号 (A1, A2, B1, [A1], (1) 等) を除去
     s = s.replace(/\((?:S|V|O|C|M|S'|V'|O'|C'|M'|O1|O2|仮S|真S|仮O|真O|O欠け|S欠け|S→M'?|O→S'?|C→V'?)\)/g, '');
     s = this.stripSentenceNumbersFromPassage(s);
+    // 見出しラベル・装飾記号・チェックボックス・メールアドレス等の誤読要因を除去
+    s = s.replace(/[◆◇■□●○★☆※・•]/g, ' ');
+    s = s.replace(/\[\s*(?:Book\s*\d+|Step\s*\d+|Note|●| )?\s*\]/gi, ' ');
+    s = s.replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.*-]+\.[A-Za-z]{2,}/g, '');
     s = s.replace(/[〈〉\[\]]/g, '');
     s = s.replace(/==([^=]+)==/g, '$1');
     s = s.replace(/(^|\s)\/\/(\s|$)/g, ' ');
     s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '');
     s = s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+    s = s.replace(/\s*[—–]\s*/g, ', ');
+    s = s.replace(/\s*[|｜]\s*/g, '. ');
     s = s.replace(/[*_`#>~]/g, '');
     return s;
   }
@@ -277,8 +431,13 @@ class EnglishArchiveApp {
     if (!raw) return '';
     let s = this.stripSyntaxMarkup(raw);
     s = s.replace(/[（(][\s　_＿]+[)）]/g, ' ... ');
-    s = s.replace(/\s+/g, ' ').trim();
-    return s;
+    s = s.replace(/\r\n?/g, '\n');
+    s = s
+      .split('\n')
+      .map(line => line.replace(/[ \t]+/g, ' ').trim())
+      .filter(Boolean)
+      .join('\n');
+    return s.trim();
   }
 
   extractEnglishFromMarkdown(markdown) {
@@ -2530,20 +2689,24 @@ class EnglishArchiveApp {
               <select class="tts-select tts-rate-select" title="再生速度">
                 <option value="0.75" ${this.ttsPrefs.rate == 0.75 ? 'selected' : ''}>0.75x</option>
                 <option value="0.85" ${this.ttsPrefs.rate == 0.85 ? 'selected' : ''}>0.85x</option>
-                <option value="0.95" ${this.ttsPrefs.rate == 0.95 ? 'selected' : ''}>標準</option>
-                <option value="1.1" ${this.ttsPrefs.rate == 1.1 ? 'selected' : ''}>1.1x</option>
-                <option value="1.25" ${this.ttsPrefs.rate == 1.25 ? 'selected' : ''}>1.25x</option>
+                <option value="1" ${this.ttsPrefs.rate == 1 || this.ttsPrefs.rate == 0.95 ? 'selected' : ''}>標準 (1.0x)</option>
+                <option value="1.15" ${this.ttsPrefs.rate == 1.15 ? 'selected' : ''}>1.15x</option>
+                <option value="1.3" ${this.ttsPrefs.rate == 1.3 ? 'selected' : ''}>1.3x</option>
               </select>
               <select class="tts-select tts-lang-select" title="発音アクセント">
                 <option value="en-US" ${this.ttsPrefs.lang === 'en-US' ? 'selected' : ''}>US</option>
                 <option value="en-GB" ${this.ttsPrefs.lang === 'en-GB' ? 'selected' : ''}>UK</option>
                 <option value="en-AU" ${this.ttsPrefs.lang === 'en-AU' ? 'selected' : ''}>AU</option>
               </select>
+              <select class="tts-select tts-voice-select" title="読み上げ話者を選択">
+                <option value="">音声読込中...</option>
+              </select>
               <button type="button" class="tts-btn tts-btn-stop" title="読み上げを停止">
                 <i data-lucide="square"></i>
               </button>
             </div>
           </div>
+          <div class="tts-voice-notice" style="display: none;"></div>
           ${
             hasOriginals
               ? `
@@ -2837,10 +3000,23 @@ class EnglishArchiveApp {
     if (langSelect) {
       langSelect.addEventListener('change', e => {
         this.ttsPrefs.lang = e.target.value;
+        this.ttsPrefs.voiceURI = '';
         this.saveTtsPrefs();
+        this.refreshVoiceSelectorsInDom(card);
         this.showToast(`発音を ${e.target.options[e.target.selectedIndex].text} 英語に変更しました`);
       });
     }
+
+    const voiceSelect = card.querySelector('.tts-voice-select');
+    if (voiceSelect) {
+      voiceSelect.addEventListener('change', e => {
+        this.ttsPrefs.voiceURI = e.target.value || '';
+        this.saveTtsPrefs();
+        this.refreshVoiceSelectorsInDom(card);
+        this.showToast(`読み上げ音声を変更しました`);
+      });
+    }
+    this.refreshVoiceSelectorsInDom(card);
 
     card.querySelector('.tts-btn-stop')?.addEventListener('click', () => this.stopSpeech());
 

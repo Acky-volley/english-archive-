@@ -3907,3 +3907,33 @@ body.theme-dark .q-field-row.field-advice {
     height: 38px;
   }
 }
+
+
+/* ==========================================================
+   TTS VOICE SELECTOR & QUALITY NOTICE
+   ========================================================== */
+.tts-voice-select {
+  max-width: 175px;
+  text-overflow: ellipsis;
+}
+
+.tts-voice-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.45rem;
+  margin-bottom: 0.35rem;
+  padding: 0.4rem 0.72rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+}
+.tts-voice-notice svg {
+  width: 14px;
+  height: 14px;
+  color: #d97706;
+  flex-shrink: 0;
+}

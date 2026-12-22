@@ -1440,33 +1440,38 @@ body.theme-dark .hint-accordion .step-accordion-header {
   color: #ffffff;
 }
 
-/* 節・句カッコ */
+/* 節・句カッコ（背景マーキングなし・文字色とカッコのみでスッキリ表示） */
 .syn-clause {
   display: inline;
-  padding: 0.05rem 0.18rem;
-  border-radius: 4px;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+  padding: 0;
+  background: transparent;
 }
 .syn-bracket {
   font-weight: 800;
   font-family: var(--font-mono);
-  margin: 0 0.08em;
+  margin: 0 0.04em;
 }
 .syn-clause-n {
-  background: var(--syn-n-bg);
+  background: transparent;
+  color: #1d4ed8;
 }
 .syn-clause-n > .syn-bracket { color: var(--syn-n); }
 
 .syn-clause-adj {
-  background: var(--syn-adj-bg);
+  background: transparent;
+  color: #b45309;
 }
 .syn-clause-adj > .syn-bracket { color: var(--syn-adj); }
 
 .syn-clause-adv {
-  background: var(--syn-adv-bg);
+  background: transparent;
+  color: #0f766e;
 }
 .syn-clause-adv > .syn-bracket { color: var(--syn-adv); }
+
+body.theme-dark .syn-clause-n { color: #93c5fd; }
+body.theme-dark .syn-clause-adj { color: #fcd34d; }
+body.theme-dark .syn-clause-adv { color: #5eead4; }
 
 /* マーカーハイライト */
 .syn-highlight {
@@ -2797,28 +2802,31 @@ body.theme-dark .rule-badge-column {
   border-color: rgba(192, 132, 252, 0.35);
 }
 
-/* インライン文要素ピル (S) (V) (O) (C) (M) (O欠け) */
+/* インライン文要素表記 (S) (V) (O) (C) (M) (O欠け)（背景マーキングなし・色付きカッコ表記） */
 .svoc-pill {
-  display: inline-block;
+  display: inline;
   font-family: var(--font-main);
-  font-size: 0.72em;
+  font-size: 0.8em;
   font-weight: 800;
-  line-height: 1.15;
-  padding: 0.12em 0.36em;
-  border-radius: 4px;
-  margin: 0 0.12em;
-  vertical-align: 0.12em;
+  line-height: 1;
+  padding: 0;
+  margin: 0 0.16em 0 0.12em;
+  background: transparent;
+  border: none;
+  vertical-align: 0.04em;
   user-select: none;
 }
-.svoc-s { background: var(--syn-s); color: #ffffff; }
-.svoc-v { background: var(--syn-v); color: #ffffff; }
-.svoc-o { background: var(--syn-o); color: #ffffff; }
-.svoc-c { background: var(--syn-c); color: #ffffff; }
-.svoc-m { background: var(--syn-m); color: #ffffff; }
+.svoc-pill::before { content: '('; font-weight: 700; opacity: 0.85; }
+.svoc-pill::after { content: ')'; font-weight: 700; opacity: 0.85; }
+.svoc-s { background: transparent; color: var(--syn-s); }
+.svoc-v { background: transparent; color: var(--syn-v); }
+.svoc-o { background: transparent; color: var(--syn-o); }
+.svoc-c { background: transparent; color: var(--syn-c); }
+.svoc-m { background: transparent; color: var(--syn-m); }
 .svoc-meta {
-  background: rgba(244, 63, 94, 0.14);
+  background: transparent;
   color: #e11d48;
-  border: 1px solid rgba(244, 63, 94, 0.35);
+  border: none;
 }
 body.theme-dark .svoc-meta {
   color: #fda4af;

@@ -1795,20 +1795,128 @@ class EnglishArchiveApp {
     });
   }
 
-  openImageLightbox(src, caption = '') {
-    if (!src) return;
+  getNormalizedOriginals(q) {
+    if (!q || !Array.isArray(q.originals) || q.originals.length === 0) return [];
+    return q.originals
+      .map((item, idx) => {
+        if (typeof item === 'string') {
+          const src = item.startsWith('img:') ? this.getImageDataUrl(item.slice(4).trim()) : item;
+          return src ? { label: `原本ページ ${idx + 1}`, src } : null;
+        }
+        if (item && typeof item === 'object' && item.src) {
+          const raw = String(item.src);
+          const src = raw.startsWith('img:') ? this.getImageDataUrl(raw.slice(4).trim()) : raw;
+          return src ? { label: item.label || `原本ページ ${idx + 1}`, src } : null;
+        }
+        return null;
+      })
+      .filter(Boolean);
+  }
+
+  openImageLightbox(src, caption = '', gallery = null, startIndex = 0) {
+    const items =
+      Array.isArray(gallery) && gallery.length > 0
+        ? gallery
+        : src
+          ? [{ src, label: caption }]
+          : [];
+    if (items.length === 0) return;
+
+    let currentIdx = Math.max(0, Math.min(startIndex || 0, items.length - 1));
+    const hasMulti = items.length > 1;
+
     const overlay = document.createElement('div');
     overlay.className = 'image-lightbox-overlay';
     overlay.innerHTML = `
-      <img src="${this.escapeHtml(src)}" alt="${this.escapeHtml(caption || '拡大画像')}">
+      <button type="button" class="lightbox-close-btn" title="閉じる (Esc)" aria-label="閉じる">
+        <i data-lucide="x"></i>
+      </button>
       ${
-        caption && caption !== '図' && caption !== '画像'
-          ? `<div class="image-lightbox-caption">${this.escapeHtml(caption)}</div>`
+        hasMulti
+          ? `<button type="button" class="lightbox-nav-btn lightbox-prev" title="前のページ (←)" aria-label="前のページ"><i data-lucide="chevron-left"></i></button>
+             <button type="button" class="lightbox-nav-btn lightbox-next" title="次のページ (→)" aria-label="次のページ"><i data-lucide="chevron-right"></i></button>`
           : ''
       }
+      <div class="lightbox-stage">
+        <img class="lightbox-img" src="" alt="拡大画像">
+      </div>
+      <div class="image-lightbox-caption"></div>
     `;
-    overlay.addEventListener('click', () => overlay.remove());
+
+    const imgEl = overlay.querySelector('.lightbox-img');
+    const capEl = overlay.querySelector('.image-lightbox-caption');
+    const prevBtn = overlay.querySelector('.lightbox-prev');
+    const nextBtn = overlay.querySelector('.lightbox-next');
+    const closeBtn = overlay.querySelector('.lightbox-close-btn');
+
+    const updateView = () => {
+      const cur = items[currentIdx];
+      imgEl.src = cur.src;
+      imgEl.alt = cur.label || '拡大画像';
+      const capText = cur.label && cur.label !== '図' && cur.label !== '画像' ? cur.label : '';
+      if (hasMulti) {
+        capEl.textContent = capText ? `${currentIdx + 1} / ${items.length} — ${capText}` : `${currentIdx + 1} / ${items.length} ページ`;
+        capEl.style.display = 'block';
+        if (prevBtn) prevBtn.disabled = currentIdx === 0;
+        if (nextBtn) nextBtn.disabled = currentIdx === items.length - 1;
+      } else if (capText) {
+        capEl.textContent = capText;
+        capEl.style.display = 'block';
+      } else {
+        capEl.style.display = 'none';
+      }
+    };
+
+    const cleanup = () => {
+      document.removeEventListener('keydown', onKeyDown);
+      overlay.remove();
+    };
+
+    const onKeyDown = e => {
+      if (e.key === 'Escape') {
+        cleanup();
+      } else if (hasMulti && e.key === 'ArrowLeft' && currentIdx > 0) {
+        currentIdx--;
+        updateView();
+      } else if (hasMulti && e.key === 'ArrowRight' && currentIdx < items.length - 1) {
+        currentIdx++;
+        updateView();
+      }
+    };
+
+    document.addEventListener('keydown', onKeyDown);
+
+    closeBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      cleanup();
+    });
+    if (prevBtn) {
+      prevBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        if (currentIdx > 0) {
+          currentIdx--;
+          updateView();
+        }
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        if (currentIdx < items.length - 1) {
+          currentIdx++;
+          updateView();
+        }
+      });
+    }
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay || e.target.classList.contains('lightbox-stage') || e.target === imgEl) {
+        cleanup();
+      }
+    });
+
+    updateView();
     document.body.appendChild(overlay);
+    this.refreshIcons();
   }
 
   compressImageFileToDataUrl(file, maxDim = 1000, quality = 0.85) {
@@ -2180,6 +2288,7 @@ class EnglishArchiveApp {
     card.className = 'index-card';
 
     const f = this.getNormalizedFields(q);
+    const originals = this.getNormalizedOriginals(q);
     const stars = '★'.repeat(q.difficulty || 1) + '☆'.repeat(5 - (q.difficulty || 1));
     const currentStatus = this.statusMap[q.id] || 'unlearned';
     const statusLabels = {
@@ -2204,6 +2313,11 @@ class EnglishArchiveApp {
           <div class="index-card-meta">
             <span class="category-badge">${this.escapeHtml(q.category || '長文読解')}</span>
             <span class="difficulty-stars" title="難易度: ${q.difficulty}">${stars}</span>
+            ${
+              originals.length > 0
+                ? `<span class="originals-pill" title="問題原本ページ画像あり"><i data-lucide="file-image"></i> 原本 ${originals.length}P</span>`
+                : ''
+            }
           </div>
           <span class="status-pill ${currentStatus}">${statusLabels[currentStatus]}</span>
         </div>
@@ -2354,6 +2468,8 @@ class EnglishArchiveApp {
     card.id = `card-${q.id}`;
 
     const f = this.getNormalizedFields(q);
+    const originals = this.getNormalizedOriginals(q);
+    const hasOriginals = originals.length > 0;
     const stars = '★'.repeat(q.difficulty || 1) + '☆'.repeat(5 - (q.difficulty || 1));
     const currentStatus = this.statusMap[q.id] || 'unlearned';
     const problemEnglish = this.extractEnglishFromMarkdown(f.problem);
@@ -2383,7 +2499,25 @@ class EnglishArchiveApp {
       <div class="card-body">
         <div class="problem-box">
           <div class="problem-header-row">
-            <div class="problem-label"><i data-lucide="file-text"></i> 本文・設問</div>
+            <div class="problem-header-left">
+              <div class="problem-label"><i data-lucide="file-text"></i> 本文・設問</div>
+              ${
+                hasOriginals
+                  ? `
+              <div class="problem-mode-switch" role="tablist" aria-label="問題文の表示切替">
+                <button type="button" class="problem-mode-btn active" data-view="originals">
+                  <i data-lucide="file-image"></i> 原本 (${originals.length}P)
+                </button>
+                <button type="button" class="problem-mode-btn" data-view="text">
+                  <i data-lucide="align-left"></i> テキスト
+                </button>
+                <button type="button" class="problem-mode-btn" data-view="both">
+                  <i data-lucide="columns-2"></i> 両方
+                </button>
+              </div>`
+                  : ''
+              }
+            </div>
             <div class="tts-bar" title="英文を音声で読み上げます（ドラッグ選択した箇所だけ読むことも可能）">
               <button type="button" class="tts-btn btn-tts-problem" ${!problemEnglish ? 'style="display:none;"' : ''}>
                 <i data-lucide="volume-2"></i>
@@ -2410,7 +2544,78 @@ class EnglishArchiveApp {
               </button>
             </div>
           </div>
-          <div class="problem-content english-render-target"></div>
+          ${
+            hasOriginals
+              ? `
+          <div class="originals-viewer-wrap">
+            <div class="originals-toolbar">
+              <div class="originals-page-meta">
+                <span class="originals-counter">1 / ${originals.length}</span>
+                <span class="originals-label">${this.escapeHtml(originals[0].label)}</span>
+              </div>
+              <div class="originals-controls">
+                <div class="originals-layout-toggle">
+                  <button type="button" class="originals-layout-btn active" data-layout="single" title="1ページずつめくって表示">
+                    <i data-lucide="book-open"></i> 1ページずつ
+                  </button>
+                  <button type="button" class="originals-layout-btn" data-layout="scroll" title="全ページを縦に並べて表示">
+                    <i data-lucide="gallery-vertical"></i> 縦に全ページ
+                  </button>
+                </div>
+                <button type="button" class="originals-zoom-btn" title="全画面で拡大表示（←→キーでページ送り可能）">
+                  <i data-lucide="maximize-2"></i> 拡大
+                </button>
+              </div>
+            </div>
+
+            <div class="originals-single-stage">
+              <div class="originals-stage-frame">
+                <img class="originals-main-img" src="${this.escapeHtml(originals[0].src)}" alt="${this.escapeHtml(originals[0].label)}" title="クリックで全画面拡大表示">
+              </div>
+              ${
+                originals.length > 1
+                  ? `
+              <div class="originals-pager">
+                <button type="button" class="btn btn-subtle originals-prev-btn" disabled>
+                  <i data-lucide="chevron-left"></i> 前のページ
+                </button>
+                <div class="originals-thumbs">
+                  ${originals
+                    .map(
+                      (orig, idx) => `
+                    <button type="button" class="originals-thumb-btn ${idx === 0 ? 'active' : ''}" data-index="${idx}" title="${this.escapeHtml(orig.label)}">
+                      <img src="${this.escapeHtml(orig.src)}" alt="${this.escapeHtml(orig.label)}" loading="lazy">
+                      <span>${idx + 1}</span>
+                    </button>`
+                    )
+                    .join('')}
+                </div>
+                <button type="button" class="btn btn-subtle originals-next-btn">
+                  次のページ <i data-lucide="chevron-right"></i>
+                </button>
+              </div>`
+                  : ''
+              }
+            </div>
+
+            <div class="originals-scroll-stage" style="display: none;">
+              ${originals
+                .map(
+                  (orig, idx) => `
+                <figure class="originals-scroll-item">
+                  <figcaption class="originals-scroll-caption">
+                    <span class="originals-scroll-num">${idx + 1} / ${originals.length}</span>
+                    <span>${this.escapeHtml(orig.label)}</span>
+                  </figcaption>
+                  <img class="originals-scroll-img" data-index="${idx}" src="${this.escapeHtml(orig.src)}" alt="${this.escapeHtml(orig.label)}" loading="lazy" title="クリックで全画面拡大表示">
+                </figure>`
+                )
+                .join('')}
+            </div>
+          </div>`
+              : ''
+          }
+          <div class="problem-content english-render-target" ${hasOriginals ? 'style="display: none;"' : ''}></div>
         </div>
 
         ${
@@ -2492,6 +2697,92 @@ class EnglishArchiveApp {
     this.renderEnglishMarkdown(f.problem, card.querySelector('.problem-content'), {
       stripPassageSentenceNumbers: true
     });
+
+    // 原本ページビューアのイベント設定
+    if (hasOriginals) {
+      const origWrap = card.querySelector('.originals-viewer-wrap');
+      const probContentEl = card.querySelector('.problem-content');
+      const modeBtns = card.querySelectorAll('.problem-mode-btn');
+      const layoutBtns = card.querySelectorAll('.originals-layout-btn');
+      const singleStage = card.querySelector('.originals-single-stage');
+      const scrollStage = card.querySelector('.originals-scroll-stage');
+      const mainImg = card.querySelector('.originals-main-img');
+      const counterEl = card.querySelector('.originals-counter');
+      const labelEl = card.querySelector('.originals-label');
+      const prevBtn = card.querySelector('.originals-prev-btn');
+      const nextBtn = card.querySelector('.originals-next-btn');
+      const thumbBtns = card.querySelectorAll('.originals-thumb-btn');
+      const zoomBtn = card.querySelector('.originals-zoom-btn');
+
+      let activeOrigIdx = 0;
+
+      const setOriginalPage = idx => {
+        activeOrigIdx = Math.max(0, Math.min(idx, originals.length - 1));
+        const item = originals[activeOrigIdx];
+        if (mainImg) {
+          mainImg.src = item.src;
+          mainImg.alt = item.label;
+        }
+        if (counterEl) counterEl.textContent = `${activeOrigIdx + 1} / ${originals.length}`;
+        if (labelEl) labelEl.textContent = item.label;
+        if (prevBtn) prevBtn.disabled = activeOrigIdx === 0;
+        if (nextBtn) nextBtn.disabled = activeOrigIdx === originals.length - 1;
+        thumbBtns.forEach((b, i) => b.classList.toggle('active', i === activeOrigIdx));
+      };
+
+      modeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const view = btn.getAttribute('data-view');
+          modeBtns.forEach(b => b.classList.toggle('active', b === btn));
+          if (view === 'originals') {
+            origWrap.style.display = 'block';
+            probContentEl.style.display = 'none';
+          } else if (view === 'text') {
+            origWrap.style.display = 'none';
+            probContentEl.style.display = 'block';
+          } else {
+            origWrap.style.display = 'block';
+            probContentEl.style.display = 'block';
+          }
+        });
+      });
+
+      layoutBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const layout = btn.getAttribute('data-layout');
+          layoutBtns.forEach(b => b.classList.toggle('active', b === btn));
+          if (layout === 'scroll') {
+            singleStage.style.display = 'none';
+            scrollStage.style.display = 'flex';
+          } else {
+            singleStage.style.display = 'block';
+            scrollStage.style.display = 'none';
+          }
+        });
+      });
+
+      prevBtn?.addEventListener('click', () => setOriginalPage(activeOrigIdx - 1));
+      nextBtn?.addEventListener('click', () => setOriginalPage(activeOrigIdx + 1));
+      thumbBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = parseInt(btn.getAttribute('data-index'), 10) || 0;
+          setOriginalPage(idx);
+        });
+      });
+
+      mainImg?.addEventListener('click', () => {
+        this.openImageLightbox(originals[activeOrigIdx].src, originals[activeOrigIdx].label, originals, activeOrigIdx);
+      });
+      zoomBtn?.addEventListener('click', () => {
+        this.openImageLightbox(originals[activeOrigIdx].src, originals[activeOrigIdx].label, originals, activeOrigIdx);
+      });
+      card.querySelectorAll('.originals-scroll-img').forEach(img => {
+        img.addEventListener('click', () => {
+          const idx = parseInt(img.getAttribute('data-index'), 10) || 0;
+          this.openImageLightbox(originals[idx].src, originals[idx].label, originals, idx);
+        });
+      });
+    }
 
     if (f.answerList && f.answerList.trim()) {
       this.renderEnglishMarkdown(f.answerList, card.querySelector('.answer-list-content'));

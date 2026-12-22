@@ -1194,8 +1194,10 @@ class EnglishArchiveApp {
     out = out.replace(/==([^=\n][^\n]*?[^=\n]|[^=\n])==/g, '<mark class="syn-highlight">$1</mark>');
     out = out.replace(/(^|[\s>])\/\/(?=[\s<]|$)/g, '$1<span class="syn-slash">/</span>');
 
-    // 8. 保護ブロック復元
-    out = out.replace(/%%PROTBLOCK(\d+)%%/g, (_, idx) => protectedBlocks[Number(idx)] || '');
+    // 8. 保護ブロック復元（ネスト対応）
+    for (let pass = 0; pass < 6 && /%%PROTBLOCK\d+%%/.test(out); pass++) {
+      out = out.replace(/%%PROTBLOCK(\d+)%%/g, (_, idx) => protectedBlocks[Number(idx)] || '');
+    }
 
     return out;
   }

@@ -1,5 +1,5 @@
 /* ==========================================================
-   EnglishArchive - スタイルシート (ライト/ダーク & レスポンシブ)
+   共通テスト英語Rデータベース - スタイルシート (ライト/ダーク & レスポンシブ)
    ========================================================== */
 
 :root {
@@ -194,9 +194,10 @@ body {
 }
 
 .logo-title {
-  font-size: 1.25rem;
+  font-size: 1.12rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  white-space: nowrap;
   background: linear-gradient(90deg, var(--text-main), var(--primary));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

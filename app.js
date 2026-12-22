@@ -1,5 +1,5 @@
 /**
- * EnglishArchive - 英語長文読解・84ルール解説アーカイブ
+ * 共通テスト英語Rデータベース - 英語長文読解・84ルール解説アーカイブ
  * Application Logic (steave 4-section format + 84-rule catalog native support)
  */
 
@@ -4597,7 +4597,7 @@ class EnglishArchiveApp {
       const base64Content = btoa(unescape(encodeURIComponent(jsonStr)));
 
       const body = {
-        message: `Update ${path} (${this.questions.length} questions) via EnglishArchive`,
+        message: `Update ${path} (${this.questions.length} questions) via 共通テスト英語Rデータベース`,
         content: base64Content,
         branch
       };

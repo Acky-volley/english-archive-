@@ -1,5 +1,450 @@
 [
     {
+        "id":  "en-1797905646072",
+        "title":  "2024共通テスト 第1問A｜International Night（語学学校の国際交流イベントチラシ）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "チラシ・告知",
+                     "情報検索"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R71",
+                      "R82"
+                  ],
+        "problem":  "You are studying English at a language school in the US. The school is planning an event. You want to attend, so you are reading the flyer.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nThe Thorpe English Language School — International Night\nFriday, May 24, 5 p.m.–8 p.m. | Entrance Fee: $5\n\nTELS is organizing an international exchange event. TELS students do not have to pay the entrance fee if they show their student ID at the reception desk in the Student Lobby.\n\nActivities:\n- Enjoy foods from around the world: taste hummus (Middle East), tacos (Mexico), and couscous (North Africa).\n- Experience different languages and communication: write greetings like \"hello\" and \"thank you\" in Arabic, Italian, Japanese, and Spanish, and learn how people from these cultures use facial expressions and hands to communicate.\n- Watch dance performances: from 7 p.m., enjoy flamenco, hula, and samba on stage; afterward, performers will teach basic steps for attendees to join.\n\nPictures, flags, maps, textiles, crafts, and games will also be displayed in the hall; students with items from their home countries to display should notify staff by May 17.\n```\n\n**問1**　To join the event free of charge, you must [ 1 ].\n① bring pictures from your home country\n② consult a staff member about the display\n③ fill out a form in the Student Lobby\n④ show proof that you are a TELS student\n\n**問2**　At the event, you can [ 2 ].\n① learn about gestures in various cultures\n② participate in a dance competition\n③ read short stories in foreign languages\n④ try cooking international dishes",
+        "answerList":  "- 問1 [1]：④\n- 問2 [2]：①",
+        "explanations":  "#### 問1　［無料参加の条件確認］\n**答え**：④\n**主ルール**：読解 R15｜`don\u0027t need to pay the entrance fee` → `free of charge`、`present your student ID` → `show proof that you are a TELS student` の言い換えを押さえる\n**根拠**：導入部 `TELS students don\u0027t need to pay the entrance fee. Please present your student ID at the reception desk in the Student Lobby.`。\n**解き方**：無料（`free of charge`）で参加する条件は、TELS の学生であることの証明（学生証＝`student ID`）を学生ロビーの受付で提示すること（`present`＝`show`）です。したがって ④（`show proof that you are a TELS student`）が正答です。\n**選択肢を切る**：\n- ①・② ×：母国の写真や展示品についてスタッフに知らせるのは任意（`If you have...`）であり、無料参加の条件ではありません。\n- ③ ×：学生ロビーで申込用紙に記入する（`fill out a form`）とは書かれていません。\n\n#### 問2　［イベント内容の一致］\n**答え**：①\n**主ルール**：読解 R15｜具体描写（`use facial expressions and their hands to communicate`）を抽象語（`gestures`）に言い換える\n**根拠**：2つ目の箇条書き `Learn how people from these cultures use facial expressions and their hands to communicate.`。\n**解き方**：アラビア語・イタリア語・日本語・スペイン語圏の人々が「表情や手を使ってどのようにコミュニケーションをとるか」を学べる、とあるため「さまざまな文化のジェスチャーについて学ぶ（`learn about gestures in various cultures`）」の ① が正答です。\n**選択肢を切る**：\n- ② ×：ダンスショーを見て基本ステップを教わるのであり、競技会（`dance competition`）ではありません。\n- ③ ×：書くのは「こんにちは」「ありがとう」などの基本表現であり、短編小説（`short stories`）を読むのではありません。\n- ④ ×：世界各国の料理を味わう（`tasted` / `Try them all`）のであり、自分で料理する（`cooking`）のではありません。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4 対応）**\nA1 ソープ英語語学学校（TELS）は国際交流イベントを開催します。\nA2 TELS の生徒は入場料（5ドル）を支払う必要はありません。\nA3 学生ロビーの受付で学生証を提示してください。\nB1 世界各地の料理を楽しもう：中東のフムス、メキシコのタコス、北アフリカのクスクスを味わったことはありますか？全部試してみよう！\nC1 さまざまな言語と新しいコミュニケーション方法を体験しよう：アラビア語・イタリア語・日本語・スペイン語で「こんにちは」「ありがとう」などの基本表現を書いてみよう。\nC2 これらの文化の人々がコミュニケーションのために表情や手をどのように使うのかを学ぼう。\nD1 ダンスパフォーマンスを観よう：午後7時からステージでフラメンコ・フラ・サンバのショーがあります！各ダンスの後、演者が基本ステップを教えてくれます。ぜひご参加ください。\nE1 ホールにはたくさんの写真・国旗・地図・織物・工芸品・ゲームが展示されます。\nE2 イベントで展示できる母国の写真や品物をお持ちの方は、5月17日までに学校スタッフにお知らせください。\n\n- **3-2. 構造確認**\nA2 TELS students (S) don\u0027t need (V) to pay the entrance fee (O). ※don\u0027t need to V ＝ free of charge の言い換え\nC2 Learn (V) 〈how people [from these cultures] (S\u0027) use (V\u0027) facial expressions and their hands (O\u0027) (to communicate)〉 (O). ※構文 R71｜間接疑問文 how S\u0027 V\u0027\nE2 (If you (S\u0027) have (V\u0027) some pictures or items [from your home country] [which can be displayed at the event] (O\u0027)), let (V) a school staff member (O) know (C) (by May 17)! ※構文 R82｜使役動詞 let O V原形",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R15｜日常フライヤーにおける具体語→抽象語の言い換え（student ID→proof / hands→gestures）\n- 既出として再登場させるルール：構文 R71・R82\n- 紙面制作で注意する点：問2の `tasted`（試食）と `cooking`（調理）のすり替えは共通テスト第1問の定番トラップとして明示する。",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜International Night チラシ）",
+                              "src":  "assets/originals/2024-kyotsu-q1a/p01.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜問1・問2）",
+                              "src":  "assets/originals/2024-kyotsu-q1a/p02.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:20:00.000Z",
+        "updatedAt":  "2026-12-22T02:14:06.064Z"
+    },
+    {
+        "id":  "en-1797905649883",
+        "title":  "2024共通テスト 第1問B｜Tours of Yentonville（3つの市内観光ツアー比較）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "観光案内",
+                     "複数情報比較"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R67",
+                      "R77",
+                      "R78",
+                      "R84",
+                      "A7"
+                  ],
+        "problem":  "You are an exchange student in the US and next week your class will go on a day trip. The teacher has provided some information.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nTours of Yentonville (Yentonville Tourist Office, January, 2024)\n\nThe History Tour:\nStarts at St. Patrick\u0027s Church (built when the city was founded in the mid-1800s). Across from it stands the early-20th-century Mayor\u0027s House, with a tour of the house and garden. Finally, take a public bus across town to Peace Park, opened soon after World War II and the site of 1960s demonstrations.\n\nThe Arts Tour:\nSpend the morning in the Yentonville Arts District, starting at the Art Gallery (European and US paintings). After lunch, attend a concert across the street at Bruton Concert Hall, then walk to Artists\u0027 Avenue, developed several years ago with new studios and nearby Sculpture Park. Watch artists working in studios and stroll among outdoor tree-lined sculptures.\n\nThe Sports Tour:\nIn the morning, watch the Yentonville Lions football team train at their open-air suburban facility. In the afternoon, ride the subway to Yentonville Hockey Arena (completed last fall), visit its exhibition hall on the arena\u0027s unique design, and watch a pro hockey game.\n```\n\n**問1**　Yentonville has [ 3 ].\n① a church built 250 years ago when the city was constructed\n② a unique football training facility in the center of the town\n③ an art studio where visitors can create original works of art\n④ an arts area with both an art gallery and a concert hall\n\n**問2**　On all three tours, you will [ 4 ].\n① learn about historic events in the city\n② see people demonstrate their skills\n③ spend time both indoors and outdoors\n④ use public transportation to get around\n\n**問3**　Which is the newest place in Yentonville you can visit on the tours? [ 5 ]\n① The Hockey Arena\n② The Mayor\u0027s House\n③ The Peace Park\n④ The Sculpture Park",
+        "answerList":  "- 問1 [3]：④\n- 問2 [4]：③\n- 問3 [5]：①",
+        "explanations":  "#### 問1　［都市の施設に関する事実照合］\n**答え**：④\n**主ルール**：読解 R15｜年数計算・場所・動作主体（見るだけ vs 作る）の細部エラーを正確に切る\n**根拠**：The Arts Tour `The morning will be spent in the Yentonville Arts District. We will begin in the Art Gallery ... After lunch, enjoy a concert across the street at the Bruton Concert Hall`。\n**解き方**：Yentonville Arts District（芸術地区）の中に美術館（`Art Gallery`）とその通りの向かいにコンサートホール（`Bruton Concert Hall`）があるため、④（`an arts area with both an art gallery and a concert hall`）が正答です。\n**選択肢を切る**：\n- ① ×：発行日は **2024年1月** で、教会は `mid-1800s`（1850年頃）建造なので約170年前です。250年前（1774年頃）ではありません。\n- ② ×：フットボール練習施設は街の中心ではなく郊外（`in the suburbs`）にあり、`unique` なのはホッケーアリーナの設計です。\n- ③ ×：スタジオでは芸術家が制作する様子を見る（`Watch artists at work`）のであり、訪問者がオリジナル作品を作るわけではありません。\n\n#### 問2　［3ツアーすべての共通点］\n**答え**：③\n**主ルール**：解法 A7｜「3つすべてに共通（all three）」は1つでも欠ける選択肢を即消去し、残る共通構造を3箇所で確認する\n**根拠**：\n- History：屋内（Church / Mayor\u0027s House）＋屋外（garden / Peace Park）\n- Arts：屋内（Art Gallery / Concert Hall / studios）＋屋外（Sculpture Park）\n- Sports：屋外（open-air facility）＋屋内（exhibition hall / Hockey Arena）\n**解き方**：3つのツアーすべてに屋内施設と屋外スポットの両方が含まれているため、③（`spend time both indoors and outdoors`）が正答です。\n**選択肢を切る**：\n- ① ×：歴史的事件を学ぶのは History Tour のみ。\n- ② ×：人の技を見るのは Arts（画家・演奏家）と Sports（選手）のみで、History には該当しません。\n- ④ ×：公共交通（バス・地下鉄）を使う記述があるのは History（public bus）と Sports（subway）のみで、Arts は徒歩移動（`across the street` / `walking a short distance`）です。\n\n#### 問3　［建設時期の最新判定］\n**答え**：①\n**主ルール**：解法 R67｜文末の発行日（`January, 2024`）を基準に4施設の完成時期を年代順に並べる\n**根拠**：末尾 `January, 2024`、Sports Tour `the Yentonville Hockey Arena, completed last fall`（＝2023年秋）。\n**解き方**：4つの施設を新しい順に並べると：\n1. **The Hockey Arena**：`completed last fall`（**2023年秋**＝最も新しい！）\n2. The Sculpture Park：`several years ago`（数年前）\n3. The Peace Park：`soon after World War II`（1940年代後半）\n4. The Mayor\u0027s House：`early-20th-century`（20世紀初頭）\nよって ① が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6 対応）**\n【The History Tour（歴史ツアー）】\nA1 1日は1800年代半ばの市設立時に建てられた聖パトリック教会訪問から始まります。\nA2 教会の向かいには20世紀初頭の市長公邸があり、屋敷と美しい庭園を見学します。\nA3 最後に市営バスで市内を横断し平和公園を訪れます。第二次世界大戦直後に開園し、1960年代には多くのデモの舞台となりました。\n\n【The Arts Tour（芸術ツアー）】\nB1 午前中はイェントンビル芸術地区で過ごし、欧米の絵画が多数ある美術館から始めます。\nB2 昼食後、通りの向かいのブルートン・コンサートホールで演奏を楽しみ、少し歩いてアーティスト通りへ向かいます。\nB3 この一帯は数年前に新しいアトリエ群と近隣の彫刻公園が造られた際に整備されました。\nB4 アトリエで制作中の芸術家を見学し、その後は木々の間の彫刻を探しながら公園を散策します。\n\n【The Sports Tour（スポーツツアー）】\nC1 朝一番に郊外の屋外施設でフットボールチーム「ライオンズ」の練習を見学できます。\nC2 午後は地下鉄で昨秋完成したイェントンビル・ホッケーアリーナへ移動します。\nC3 展示ホールでアリーナの独創的な設計について学び、最後にプロのホッケー試合を観戦します。\n\n- **3-2. 構造確認**\nA2 Opposite the church (C/M) is (V) the early-20th-century Mayor\u0027s House (S). ※構文 R84｜場所の副詞句が文頭に出た完全倒置（M + V + S）\nA3 (Opened soon after World War II), it (S) was (V) the site [of many demonstrations (in the 1960s)] (C). ※構文 R77｜過去分詞から始まる分詞構文（受動）\nC2 (In the afternoon), travel (V) (by subway) (to the Yentonville Hockey Arena, [completed last fall]). ※構文 R78｜過去分詞句による後置修飾（問3の直結根拠）",
+        "editorMemo":  "- このLessonで導入する新規ルール：構文 R84｜場所句の文頭移動による倒置（Opposite the church is ...）\n- 既出として再登場させるルール：読解 R15、解法 A7・R67、構文 R77・R78\n- 紙面制作で注意する点：問1①の「1850年頃→2024年＝約170年（250年ではない）」と問3の「January, 2024 基準の last fall」は、必ず文末日付に丸を付ける習慣を解説する。",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜Tours of Yentonville 3ツアー案内）",
+                              "src":  "assets/originals/2024-kyotsu-q1b/p03.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-q1b/p04.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:19:00.000Z",
+        "updatedAt":  "2026-12-22T02:14:09.876Z"
+    },
+    {
+        "id":  "en-1797905654053",
+        "title":  "2024共通テスト 第2問A｜Invitation to the Strategy Game Club（戦略ゲーム部チラシと部員コメント）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "事実と意見",
+                     "チラシ・コメント比較"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R65",
+                      "R69",
+                      "R75",
+                      "A7"
+                  ],
+        "problem":  "You are an exchange student at a high school in the UK and find this flyer.\n（※原本レイアウトは「原本」タブの冊子 p.8–10 をご確認ください）\n\n```passage\nInvitation to the Strategy Game Club\n\nChess, shogi, and go are more than games—they teach deep, logical thinking without distractions and are fun. The club is open to all students of our school regardless of skill level.\n\nActivities:\n- Learn basic moves from demonstrations by club members\n- Play online against club friends\n- Share tips on our club webpage\n- Learn the history and etiquette of each game\n- Analyse games using computer software\n- Participate in local and national tournaments\nRegular meetings: Wednesday afternoons in Room 301, Student Centre.\n\nMember Comments:\n- My mind is clearer, calmer, and more focused in class.\n- It\u0027s cool to learn how some games have certain similarities.\n- At tournaments, I like discussing strategies with other participants.\n- Members share Internet videos that explain practical strategies for chess.\n- It\u0027s nice to have friends who give good advice about go.\n- I was a complete beginner when I joined, and I had no problem!\n```\n\n**問1**　According to the flyer, which is true about the club? [ 6 ]\n① Absolute beginners are welcome.\n② Members edit computer programs.\n③ Professional players give formal demonstrations.\n④ Students from other schools can join.\n\n**問2**　Which of the following is **not** mentioned as a club activity? [ 7 ]\n① Having games with non-club members\n② Playing matches against computers\n③ Sharing game-playing ideas on the Internet\n④ Studying the backgrounds of strategy games\n\n**問3**　One **opinion** stated by a member is that [ 8 ].\n① comparing different games is interesting\n② many videos about *go* are useful\n③ members learn tips at competitions\n④ regular meetings are held off campus\n\n**問4**　The club invitation and a member\u0027s comment both mention that [ 9 ].\n① new members must demonstrate experience\n② online support is necessary to be a good player\n③ *shogi* is a logical and stimulating game\n④ strategy games help improve one\u0027s concentration\n\n**問5**　This club is most likely suitable for students who want to [ 10 ].\n① create their own computer strategy games\n② improve their skill level of playing strategy games\n③ learn proper British etiquette through playing strategy games\n④ spend weekends playing strategy games in the club room",
+        "answerList":  "- 問1 [6]：①\n- 問2 [7]：②\n- 問3 [8]：①\n- 問4 [9]：④\n- 問5 [10]：②",
+        "explanations":  "#### 問1　［部の特徴に関する事実一致］\n**答え**：①\n**主ルール**：読解 R15｜`Regardless of skill level, you are welcome to join.`＋`I was a complete beginner` を `Absolute beginners are welcome.` へ言い換える\n**根拠**：導入部 `Regardless of skill level, you are welcome to join.`、部員コメント最終行 `I was a complete beginner when I joined, and I had no problem!`。\n**解き方**：技能レベルに関係なく歓迎され、全くの初心者（`complete beginner`＝`Absolute beginners`）でも問題なく参加できるため、① が正答です。\n**選択肢を切る**：\n- ② ×：コンピュータソフトを使って対局を「分析する（`analyse games`）」のであり、プログラムを編集する（`edit`）わけではありません。\n- ③ ×：実演するのはプロではなく部員（`club members`）です。\n- ④ ×：参加できるのは「本校の全生徒（`all students of our school`）」であり、他校の生徒ではありません。\n\n#### 問2　［記載のない活動（NOT問題）］\n**答え**：②\n**主ルール**：解法 R65｜活動リスト6項目を1つずつ選択肢と照合し、すり替え（ソフトで分析 ≠ コンピュータと対戦）を見抜く\n**根拠**：活動リスト `analyse games using computer software`（ソフトで対局を分析する）。\n**解き方**：\n- ① ○：地域・全国大会への参加（`participate in local and national tournaments`）＝部員以外との対局。\n- ③ ○：`share tips on our club webpage`＝インターネット上で戦術アイデアを共有。\n- ④ ○：`learn the history and etiquette of each game`＝各ゲームの背景（歴史・礼儀）を学ぶ。\n- ② ×：コンピュータソフトは「分析」に使うだけで、コンピュータと「対戦（`Playing matches against computers`）」するとは書かれていないため、② が正答です。\n\n#### 問3　［部員の意見（Opinion）の特定］\n**答え**：①\n**主ルール**：解法 R57｜「意見（opinion）」を問う設問では、主観的評価語（`It\u0027s cool`＝`interesting`）を含むコメントを最優先で探す\n**根拠**：部員コメント2つ目 `It\u0027s cool to learn how some games have certain similarities.`。\n**解き方**：`cool`（かっこいい・面白い）は明確な主観的評価であり、「いくつかのゲームに共通点があることを知るのは面白い」→「異なるゲームを比較するのは面白い（`comparing different games is interesting`）」の ① が正答です。\n**選択肢を切る**：\n- ② ×：動画共有は囲碁（`go`）ではなくチェス（`chess`）についての話で、さらに事実記述です。\n- ③ ×：大会では戦略を議論するのが好きと述べており、「コツを学ぶ」とは言っていません。\n- ④ ×：定例会は学内の学生センター301号室であり、学外（`off campus`）ではありません。\n\n#### 問4　［勧誘文と部員コメントの共通点］\n**答え**：④\n**主ルール**：解法 A7｜双方の言い換え（`without distractions` ⇔ `more focused in class`）を `improve one\u0027s concentration` で結ぶ\n**根拠**：勧誘文 `thinking logically and deeply without distractions`、部員コメント1つ目 `My mind is clearer, calmer, and more focused in class.`。\n**解き方**：勧誘文の「気を散らさずに深く論理的に考える（`without distractions`）」と、部員の「授業中により集中できるようになった（`more focused`）」は、いずれも「集中力を高めるのに役立つ（`help improve one\u0027s concentration`）」と一致するため、④ が正答です。\n**選択肢を切る**：\n- ① ×：経験は不要（初心者歓迎）です。\n- ② ×：オンライン支援が「必須（`necessary`）」とは言っていません。\n- ③ ×：将棋を単独で取り上げて「刺激的」とは述べていません。\n\n#### 問5　［この部に向いている生徒の推論］\n**答え**：②\n**主ルール**：読解 R1｜活動全体（基本習得・オンライン対局・コツ共有・ソフト分析・大会参加）の共通目的から最適な人物像を選ぶ\n**根拠**：活動リスト全体および部員コメント（戦術動画・アドバイス・戦略議論）。\n**解き方**：基本から学べて、対局・ソフト分析・アドバイス共有・大会参加と上達のための活動が充実しているため、②（`improve their skill level of playing strategy games`＝戦略ゲームの腕前を上げたい生徒）が正答です。\n**選択肢を切る**：\n- ① ×：コンピュータゲームを自作する部ではありません。\n- ③ ×：学ぶのは各ゲームの礼儀（`etiquette of each game`）であり、英国式のマナー（`British etiquette`）ではありません。\n- ④ ×：定例会は週末ではなく水曜日の午後（`Wednesday afternoons`）です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.8 対応）**\n【勧誘文】\nA1 チェス、将棋、囲碁などの戦略ゲームを学んでみたいと思ったことはありますか？\nA2 それらは実際には単なるゲーム以上のものです。\nA3 気を散らさずに論理的かつ深く考えるといったスキルを学べます。しかも本当に楽しいのです！\nA4 この部は本校の全生徒に開かれています。腕前に関係なく入部を歓迎します。\nA5 私たちは一緒に戦略ゲームをして、次のような活動をします：部員の実演から基本手を学ぶ／部員仲間とオンライン対局する／部のウェブページでコツを共有する／各ゲームの歴史と礼儀作法を学ぶ／コンピュータソフトで対局を分析する／地域大会や全国大会に参加する。\nA6 定例会：毎週水曜日の午後、学生センター301号室。\n\n【部員コメント】\nB1 授業中に頭がより冴え、落ち着いて、集中できるようになった。\nB2 いくつかのゲームにある種の共通点があると知るのは面白い。\nB3 大会では他の参加者と戦略について話し合うのが好きだ。\nB4 部員たちはチェスの実践的な戦略を説明するインターネット動画を共有している。\nB5 囲碁について良いアドバイスをくれる仲間がいるのはうれしい。\nB6 入部したときは全くの初心者だったが、何の問題もなかった！\n\n- **3-2. 構造確認**\nA4 (Regardless of skill level), you (S) are (V) welcome (C) (to join). ※重要表現 regardless of 〜（〜にかかわらず）\nB2 It (仮S) \u0027s (V) cool (C) 〈to learn 〈how some games (S\u0027) have (V\u0027) certain similarities (O\u0027)〉〉 (真S). ※構文 R75｜It is C to V（意見のシグナル）\nB4 Members (S) share (V) Internet videos [that explain practical strategies for chess] (O). ※構文 R69｜主格関係代名詞 that の限定修飾",
+        "editorMemo":  "- このLessonで導入する新規ルール：解法 R57｜主観評価語（cool / nice）による「意見（opinion）」の即判別\n- 既出として再登場させるルール：読解 R1・R15、解法 R65・A7、構文 R69・R75\n- 紙面制作で注意する点：問2の `analyse games using computer software`（ソフトで分析）と `Playing matches against computers`（PCと対戦）の違いは受験生が最も落としやすいポイントとして強調する。",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/3（冊子 p.8｜Strategy Game Club チラシ・部員コメント）",
+                              "src":  "assets/originals/2024-kyotsu-q2a/p05.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/3（冊子 p.9｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-q2a/p06.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/3（冊子 p.10｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-q2a/p07.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:18:00.000Z",
+        "updatedAt":  "2026-12-22T02:14:14.046Z"
+    },
+    {
+        "id":  "en-1797905658028",
+        "title":  "2024共通テスト 第2問B｜TravSafer International（海外旅行保険の体験レビュー）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "レビュー読解",
+                     "プラン比較",
+                     "事実と意見"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R65",
+                      "R71",
+                      "R75",
+                      "R77"
+                  ],
+        "problem":  "You are a college student going to study in the US and need travel insurance. You find this review of an insurance plan written by a female international student who studied in the US for six months.\n（※原本レイアウトは「原本」タブの冊子 p.11–13 をご確認ください）\n\n```passage\nReview of TravSafer International Travel Insurance\n\nBefore going abroad, consider clothes, travel expenses, medication, and travel insurance.\n\nWhile studying at Fairville University in California, I bought TravSafer International insurance online in under 15 minutes with immediate coverage. Any payment method is accepted, usually monthly. All three plans include a one-time health check-up.\n\n- Premium Plan ($100/month): 24-hour medical support via smartphone app and telephone, plus immediate authorized financial support for hospital stays.\n- Standard Plan ($75/month, my choice): 24-hour phone assistance and a weekly email with health tips abroad. Though not cheap, paying six months in advance gave a nice optional 15% discount.\n- Economy Plan ($25/month): 24-hour phone support, emergency care only, and reduced-cost hospital taxi arrangement if deemed necessary by the support center.\n\nBecause I never fell ill or got hurt, I initially thought insurance was a waste of money. Then my Brazilian friend broke his leg playing soccer and spent days hospitalized—his Premium Plan covered everything! That made me realize how vital insurance is for support in trouble.\n```\n\n**問1**　According to the review, which of the following is true? [ 11 ]\n① Day and night medical assistance is available with the most expensive plan.\n② The cheapest plan includes free hospitalization for any reason.\n③ The mid-level plan does not include the one-time health check-up.\n④ The writer\u0027s plan cost her over $100 every month.\n\n**問2**　Which is **not** included in the cheapest option? [ 12 ]\n① Email support\n② Emergency treatment\n③ Telephone help desk\n④ Transport assistance\n\n**問3**　Which is the best combination that describes TravSafer International? [ 13 ]\n- A: They allow monthly payments.\n- B: They design scholarship plans for students.\n- C: They help you remember your medication.\n- D: They offer an Internet-based registration system.\n- E: They require a few days to process the application form.\n① A and D　② A and E　③ B and D　④ B and E　⑤ C and D\n\n**問4**　The writer\u0027s **opinion** of her chosen plan is that [ 14 ].\n① it prevented her from being health conscious\n② she was not satisfied with the telephone assistance\n③ the option for cost reduction was attractive\n④ the treatment for her broken leg was covered\n\n**問5**　Which of the following best describes the writer\u0027s attitude? [ 15 ]\n① She believes the smartphone app is useful.\n② She considers travel preparation to be important.\n③ She feels the US medical system is unique in the world.\n④ She thinks a different hospital would have been better for her friend.",
+        "answerList":  "- 問1 [11]：①\n- 問2 [12]：①\n- 問3 [13]：①\n- 問4 [14]：③\n- 問5 [15]：②",
+        "explanations":  "#### 問1　［3プランの条件照合］\n**答え**：①\n**主ルール**：読解 R15｜`24-hour medical support` → `Day and night medical assistance`、`Premium Plan ($100/month)` → `the most expensive plan` の言い換えを確認する\n**根拠**：第3段落 `The Premium Plan is $100/month. The plan provides 24-hour medical support through a smartphone app and telephone service.`。\n**解き方**：最高額の Premium Plan（月100ドル）では24時間体制（昼夜問わず＝`Day and night`）の医療サポートが利用できるため、① が正答です。\n**選択肢を切る**：\n- ② ×：最安の Economy Plan は緊急治療のみ（`only covers emergency care`）で、「あらゆる理由での無料入院」は含まれません。\n- ③ ×：第2段落に `All plans include a one-time health check-up.` とあるため、中間の Standard Plan にも健康診断は含まれます。\n- ④ ×：筆者が選んだのは月75ドルの Standard Plan（しかも15%割引）であり、100ドル超ではありません。\n\n#### 問2　［Economy Plan に含まれないもの（NOT問題）］\n**答え**：①\n**主ルール**：解法 R65｜3プランの差異（週1メールは Standard のみ）を一覧化して照合する\n**根拠**：第5段落（Economy Plan）には `24-hour telephone support`（③）・`emergency care`（②）・`arrange a taxi to a hospital`（④）があり、メール配信（`weekly email`）は第4段落の Standard Plan のみの特典です。\n**解き方**：したがって Economy Plan に含まれない ①（`Email support`）が正答です。\n\n#### 問3　［保険会社の特徴2つの組合せ］\n**答え**：①（A and D）\n**主ルール**：読解 R15｜第2段落の契約手続き・支払方法の事実を正確に拾う\n**根拠**：第2段落 `I signed up online in less than 15 minutes and was immediately covered. They accept any form of payment, usually on a monthly basis.`。\n**解き方**：\n- **A ○**：通常は月払い（`usually on a monthly basis`）→ 月払いが可能。\n- **D ○**：15分未満でオンライン申込（`signed up online`）→ ネット登録システムあり。\n- B（奨学金）・C（服薬リマインド）・E（処理に数日かかる ← `immediately covered` と矛盾）はいずれも誤り。よって ① が正答です。\n\n#### 問4　［筆者が選んだプランに対する意見（Opinion）］\n**答え**：③\n**主ルール**：解法 R57｜感情・評価を表す形容詞 `it was nice to get ...` に注目する\n**根拠**：第4段落 `However, it was nice to get the optional 15% discount because I paid for six months of coverage in advance.`。\n**解き方**：6か月分前払いによる15%割引オプション（`optional 15% discount`）を「嬉しかった・良かった（`it was nice`）」と評価しているため、③（`the option for cost reduction was attractive`）が正答です。\n**選択肢を切る**：\n- ① ×：健康意識を妨げたとは述べていません（むしろ健康のコツメールを受信）。\n- ② ×：電話サポートに不満があったとは書かれていません。\n- ④ ×：脚を骨折したのは筆者ではなくブラジル人の友人であり、その友人は Premium Plan です。\n\n#### 問5　［筆者の全体的な態度・主張］\n**答え**：②\n**主ルール**：読解 R1｜第1段落（渡航前の準備事項）と最終段落（保険の重要性の再認識）を貫く筆者の立場を捉える\n**根拠**：第1段落 `There are many things to consider before traveling abroad: pack appropriate clothes, prepare your travel expenses, and don\u0027t forget medication (if necessary). Also, you should purchase travel insurance.`、最終段落 `I realized how important insurance is`。\n**解き方**：服装・旅費・常備薬・旅行保険といった渡航前の事前準備の大切さを冒頭と結論で一貫して述べているため、②（`She considers travel preparation to be important.`）が正答です。\n**選択肢を切る**：\n- ① ×：筆者は Standard Plan 利用者で、スマホアプリ（Premium 限定）の使い勝手は評価していません。\n- ③・④ ×：米国医療制度の独自性や、別の病院の方が良かったという記述は本文にありません。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.11 対応）**\nA1 海外渡航前には考えるべきことがたくさんある。適切な服装の荷造り、旅費の準備、必要なら常備薬も忘れてはならない。そして旅行保険にも加入すべきだ。\nB1 カリフォルニアのフェアビル大学に留学した際、私は TravSafer International の旅行保険を購入した。\nB2 15分未満でオンライン登録が完了し、即座に補償対象となった。\nB3 あらゆる支払方法に対応しており、通常は月払いである。3つのプランがあり、すべてのプランに1回の健康診断が含まれる。\nC1 プレミアムプランは月100ドルで、スマホアプリと電話による24時間医療サポートを提供する。入院が必要な場合は即時の経済的支援が承認される。\nD1 スタンダードプランが私に最も合っていた。24時間電話サポートに加え、海外で健康を保つコツを届ける週刊メールが含まれていた。\nD2 月75ドルと安くはなかったが、6か月分を前払いしたことで任意オプションの15%割引を受けられたのは嬉しかった。\nE1 予算が限られているなら月25ドルのエコノミープランを選べる。他プラン同様の24時間電話サポートはあるが、緊急治療のみの補償だ。またサポートセンターが必要と判断すれば割引料金で病院へのタクシーを手配してくれる。\nF1 私は一度も病気もけがもしなかったので保険料が無駄に思えていたが、ブラジル人の友人がサッカー中に脚を骨折して数日入院した。彼が選んでいたプレミアムプランがすべてを補償したのだ！困ったときに支えてもらえる保険の大切さを痛感した。\n\n- **3-2. 構造確認**\nD3 (However), it (仮S) was (V) nice (C) 〈to get the optional 15% discount (because I (S\u0027) paid (V\u0027) (for six months of coverage) (in advance))〉 (真S). ※構文 R75｜It was nice to V（問4「意見」の根拠）\nE3 (Also), they (S) can arrange (V) a taxi [to a hospital] (O) (at a reduced cost) (if (it is) considered necessary (by the support center)). ※構文 R77｜接続詞 if の後ろの主語＋be動詞省略\nF4 I (S) realized (V) 〈how important insurance (S\u0027) is (V\u0027)〉 (O). ※構文 R71｜間接疑問文 how + 形容詞 + S\u0027 V\u0027",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R15｜プラン比較表を頭の中で3列（Premium / Standard / Economy）に整理して NOT 問題・真偽問題を即答する手順\n- 既出として再登場させるルール：読解 R1、解法 R57・R65、構文 R71・R75・R77\n- 紙面制作で注意する点：問4④の「骨折したのは筆者本人ではなく友人」という主語のすり替えを赤字で注意喚起する。",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/3（冊子 p.11｜TravSafer International 保険レビュー本文）",
+                              "src":  "assets/originals/2024-kyotsu-q2b/p08.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/3（冊子 p.12｜問1・問2）",
+                              "src":  "assets/originals/2024-kyotsu-q2b/p09.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 3/3（冊子 p.13｜問3〜問5）",
+                              "src":  "assets/originals/2024-kyotsu-q2b/p10.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:17:00.000Z",
+        "updatedAt":  "2026-12-22T02:14:18.020Z"
+    },
+    {
+        "id":  "en-1797905768674",
+        "title":  "2024共通テスト 第3問A｜Sakura City Photo Rally（ブログ記事・ルール照合と写真選択）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "ブログ記事",
+                     "イラスト問題",
+                     "ルール照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R65",
+                      "R66",
+                      "R77"
+                  ],
+        "problem":  "Susan, your English ALT\u0027s sister, visited your class last month. Now back in the UK, she wrote on her blog about an event she took part in.\n（※原本レイアウト・写真イラストは「原本」タブの冊子 p.14–15 をご確認ください）\n\n```passage\nSakura City Photo Rally Rules:\n- Use only the provided camera and paper map.\n- Photograph as many of 25 checkpoints as possible within a 3-hour limit.\n- Photos must include all 3 team members; all members must move together.\n- No mobile phones; no transport.\n\nSusan\u0027s Blog:\nI joined a foreign-tourist photo rally with my friends. As beginners, we aimed for just five checkpoints. We quickly reached the first target (the city museum) in three minutes, then the second, third, and fourth smoothly. On the way to the fifth target—the statue of a famous samurai—we got lost, running short of time with sore feet after walking over two hours. We asked a man with a pet monkey for directions, and although neither our Japanese nor his English was strong, he explained with gestures. Realizing we lacked time to reach the statue, we gave up, took a photo with him, and said goodbye. Back at Sakura City Hall, we were amazed the winning team had finished 19 checkpoints. One of our photos was chosen for the event website (click here); it reminds me of that man\u0027s warmth and kindness—our own \"gold medal.\"\n```\n\n**問1**　You click the link in the blog. Which picture appears? [ 16 ]\n（原本 p.15 のイラスト4択：① 侍の銅像前・3人／② 山と木々の屋外・ペットの猿を連れた男性＋3人／③ GOAL! の横断幕と市役所前・猿を連れた男性＋3人／④ さくら市博物館前・3人）\n\n**問2**　You are asked to comment on Susan\u0027s blog. Which would be an appropriate comment to her? [ 17 ]\n① I want to see a picture of you wearing the gold medal!\n② You did your best. Come back to Japan and try again!\n③ You reached 19 checkpoints in three hours? Really? Wow!!\n④ Your photo is great! Did you upgrade your phone?",
+        "answerList":  "- 問1 [16]：②\n- 問2 [17]：②",
+        "explanations":  "#### 問1　［リンク先の写真イラスト特定］\n**答え**：②\n**主ルール**：読解 R15｜代名詞 `It`（＝`One of our photos`）の内容と場所の条件を突き合わせてイラストを絞り込む\n**根拠**：`We took a photo with him and said goodbye.`、`One of our photos was selected to be on the event website (click here). It reminds me of the man\u0027s warmth and kindness: our own \"gold medal.\"`。\n**解き方**：イベントサイトに選ばれた写真は「ペットの猿を連れた親切な男性の温かさを思い出させてくれる写真」なので、男性と猿が一緒に写っている ② か ③ に絞られます。さらに本文に `We took a photo with him and said goodbye. When we got back to Sakura City Hall...` とあるため、写真を撮ったのはゴールの市役所（③ `GOAL!`）に戻る前の道中（屋外の ②）です。よって ② が正答です。\n**選択肢を切る**：\n- ① ×：侍の銅像（5つ目の目標）には時間切れで到達できませんでした（`would have to give up`）。\n- ③ ×：男性と別れてからゴールの市役所（Sakura City Hall）に戻っています。\n- ④ ×：市博物館は1つ目のチェックポイントで、親切な男性は写っていません。\n\n#### 問2　［ブログへの適切な返信コメント］\n**答え**：②\n**主ルール**：解法 R65｜比喩表現（`\"gold medal\"`）・動作主（19か所は優勝チーム）・ルール（`No mobile phones`）の3つの誤認トラップを切る\n**根拠**：冒頭設定 `Now back in the UK`、ルール `No mobile phones`、本文 `the winning team had completed 19 checkpoints`、`our own \"gold medal.\"`。\n**解き方**：現在イギリスに帰国している Susan に対し、健闘をねぎらい「また日本に来て再挑戦してね！」と返す ②（`You did your best. Come back to Japan and try again!`）が唯一矛盾のない適切なコメントです。\n**選択肢を切る**：\n- ① ×：`\"gold medal\"` は引用符付きの比喩（男性の優しさの思い出）であり、本物の金メダルをもらったわけではありません。\n- ③ ×：19か所を回ったのは優勝チーム（`the winning team`）であり、Susan たちのチーム（4か所）ではありません。\n- ④ ×：ルールに `No mobile phones`（スマホ使用禁止・配布カメラのみ使用）とあるため、スマホを買い替えたか尋ねるのは不適切です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.14 対応）**\nA1 やあ！私は友人たちと外国人観光客向けのフォトラリーに参加したよ。右のルールを見てね（支給されたカメラと紙地図のみ使用／25か所のチェックポイントを制限時間3時間でできるだけ多く撮影／3人全員が写り一緒に行動／携帯電話・交通機関は禁止）。\nA2 フォトラリー初心者だったので、チェックポイントは5か所だけを目指すことにした。\nA3 3分で最初の目標である市博物館に到着し、立て続けに2・3・4か所目も達成した。順調だった！\nA4 ところが最後の目標である地元の有名な侍の銅像へ向かう途中で道に迷ってしまった。時間は迫り、2時間以上歩いて足も痛かった。\nA5 ペットの猿を連れた男性を呼び止めて道を尋ねたが、私たちの日本語も彼の英語も十分ではなかった。\nA6 彼がジェスチャーで道順を説明してくれた後、たどり着く時間が足りず諦めざるを得ないと悟った。\nA7 私たちは彼と一緒に写真を撮って別れを告げた。\nA8 桜市役所に戻ると、優勝チームが19か所も達成したと聞いて驚いた。\nA9 私たちの写真の1枚がイベントのウェブサイトに掲載されることになった（ここをクリック）。それはあの男性の温かさと優しさを思い出させてくれる、私たちだけの「金メダル」だ。\n\n- **3-2. 構造確認**\nA5 We (S) stopped (V) a man [with a pet monkey] (O) (for help), but neither our Japanese nor his English (S\u0027) were (V\u0027) good enough (C\u0027). ※構文 R66｜neither A nor B（AもBも〜ない）\nA6 (After he (S\u0027) \u0027d explained (V\u0027) the way (O\u0027) (using gestures)), we (S) realised (V) 〈(that) we (S\u0027\u0027) wouldn\u0027t have (V\u0027\u0027) enough time [to get there] (O\u0027\u0027) and would have to give up (V\u0027\u0027)〉 (O). ※構文 R77｜分詞構文 using gestures\nA9 It (S) reminds (V) me (O) (of the man\u0027s warmth and kindness): our own \"gold medal.\" ※重要動詞 remind A of B（AにBを思い出させる）",
+        "editorMemo":  "- このLessonで導入する新規ルール：解法 R65｜引用符付きの比喩（\"gold medal\"）と右欄ルール（No mobile phones）を使った定番の誤読チェック\n- 既出として再登場させるルール：読解 R15、構文 R66・R77\n- 紙面制作で注意する点：問1の②と③の差は「写真を撮って別れた→市役所に戻った」の時系列にあることを明示する。",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.14｜Susan のブログ・フォトラリー規則）",
+                              "src":  "assets/originals/2024-kyotsu-q3a/p11.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.15｜問1 写真4択・問2）",
+                              "src":  "assets/originals/2024-kyotsu-q3a/p12.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:16:00.000Z",
+        "updatedAt":  "2026-12-22T02:16:08.663Z"
+    },
+    {
+        "id":  "en-1797905821801",
+        "title":  "2024共通テスト 第3問B｜Virtual Field Trip to a South Sea Island（バーチャル科学ツアー記事・時系列並替）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "学校新聞",
+                     "時系列並替",
+                     "推論問題"
+                 ],
+        "rules":  [
+                      "R20",
+                      "R65",
+                      "R67",
+                      "R70",
+                      "R71",
+                      "R76"
+                  ],
+        "problem":  "You are going to participate in an English Day. As preparation, you are reading an article in the school newspaper written by Yuzu, who took part in it last year.\n（※原本レイアウトは「原本」タブの冊子 p.16–18 をご確認ください）\n\n```passage\nVirtual Field Trip to a South Sea Island\n\nFor English Day, we joined a virtual science tour of a tropical volcanic island projected on screen—exciting amid terrible winter weather.\n\nFirst, we \"took a road trip\" using navigation software to study island geography, stopping the \"car\" with our teacher, Mr Leach, to observe the rainforest and ask questions.\n\nLater, we \"dived into the ocean\" to explore marine biodiversity, viewing a coral reef via a live camera with countless creatures. Mr Leach then showed a photo from 10 years earlier—even fuller of life—warning that human activity could ruin the ocean unless we act now.\n\nIn the evening, we studied astronomy under a \"perfect starry sky\" by pitching tents in the gymnasium and projecting a temporary planetarium onto the ceiling (constellations, shooting stars, the Milky Way, and Venus). Mr Leach explained that excessive artificial light makes almost nothing visible in our city\u0027s night sky.\n\nWalking home after school, the weather had cleared to a cloudless, moonless sky; looking up, I realized what Mr Leach had told us was true.\n```\n\n**問1**　Put the student comments (①–④) in the order in which the events happened. `[ 18 ] → [ 19 ] → [ 20 ] → [ 21 ]`\n- ① I was wondering how dangerous the island was. I saw beautiful birds and a huge snake in the jungle.\n- ② It was really shocking that there had been many more creatures before. We should protect our beautiful oceans!\n- ③ Setting up a camping site in the gymnasium was kind of weird, but great fun! Better than outside, because we weren\u0027t bitten by bugs!\n- ④ We were lost for words during the space show and realised we often don\u0027t notice things even though they\u0027re there.\n\n**問2**　From the tour, Yuzu did **not** learn about the [ 22 ] of the south sea island.\n① marine ecosystem\n② night-time sky\n③ seasonal weather\n④ trees and plants\n\n**問3**　On the way home, Yuzu looked up and most likely saw [ 23 ] in the night sky.\n① a shooting star\n② just a few stars\n③ the full moon\n④ the Milky Way",
+        "answerList":  "- 問1 [18]→[21]：①→②→③→④\n- 問2 [22]：③\n- 問3 [23]：②",
+        "explanations":  "#### 問1　［バーチャルツアーの時系列並替］\n**答え**：`[18]` ① → `[19]` ② → `[20]` ③ → `[21]` ④\n**主ルール**：解法 R67｜段落冒頭の時間標識（`First` → `Later` → `In the evening`）と、体育館での準備→鑑賞の前後関係を対応させる\n**根拠**：\n1. **①**（`jungle`＝熱帯雨林で鳥やヘビを見る）← 第2段落 `First, we \"took a road trip\" ... get a better sense of the rainforest.`\n2. **②**（以前はもっと多くの海洋生物がいて衝撃・海を守ろう）← 第3段落 `Later, we \"dived into the ocean\" ... in the photo it was even more full of life ... act now.`\n3. **③**（体育館にキャンプ場＝テントを設営する）← 第4段落前半 `In the evening ... We put up tents in the gymnasium`\n4. **④**（宇宙ショー＝プラネタリウムに言葉を失う・普段気づかない星々）← 第4段落後半 `created a temporary planetarium on the ceiling ... We were fascinated by the sky`\n**解き方**：そのまま ① → ② → ③ → ④ の順になります（同じ順番になっても迷わず根拠を信じて確定させるのがポイントです）。\n\n#### 問2　［ツアーで学ばなかった内容（NOT問題）］\n**答え**：③\n**主ルール**：解法 R65｜3つのセッション（熱帯雨林・サンゴ礁の海・星空）の学習内容を言い換えで照合する\n**根拠**：第2段落 `rainforest`（④ `trees and plants`）、第3段落 `diversity of marine creatures` / `coral reef`（① `marine ecosystem`）、第4段落 `astronomy under a \"perfect starry sky\"`（② `night-time sky`）。\n**解き方**：第1段落に「（自分たちの街の）冬の天気がひどかった」とはありますが、南の島の「季節ごとの気候（`seasonal weather`）」を学んだ記述はないため、③ が正答です。\n\n#### 問3　［帰宅時の夜空の推論］\n**答え**：②\n**主ルール**：読解 R20｜結末の `realised what Mr Leach had told us was true` を直前段落の先生の発言と結び付けて推論する\n**根拠**：第4段落末尾 `humans have created so much artificial light that hardly anything is visible in our city\u0027s night sky.`、最終段落 `the sky was now cloudless. I looked up at the moonless sky and realised what Mr Leach had told us was true.`。\n**解き方**：雲も月もない（`cloudless`, `moonless`）絶好の条件だったのに、「人工光が多すぎて街の夜空ではほとんど何も見えない（`hardly anything is visible`）」というリーチ先生の言葉が本当だと実感したわけですから、Yuzu の目に映ったのは「ほんのわずかな星（`just a few stars`）」です。よって ② が正答です。\n**選択肢を切る**：\n- ①・④ ×：流れ星（`shooting star`）や天の川（`Milky Way`）が見えたのは体育館のプラネタリウムの中であり、街の夜空では見えません。\n- ③ ×：本文に `moonless sky`（月のない空）と明記されているため、満月（`full moon`）は完全な誤りです。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16 対応）**\nA1 今年のイングリッシュ・デーでは、バーチャル科学ツアーに参加した。冬の天気がひどかったので、スクリーンに映し出された火山島の熱帯の景色を見てワクワクした。\nB1 まず、ナビゲーションソフトでルートを見ながら島の地理を学ぶ「ドライブ旅行」をした。リーチ先生がときどき「車」を止めてくれて、窓の外を見て熱帯雨林をよりリアルに感じることができた。その後、見たものについて先生に質問した。\nC1 次に「海に潜り」、海洋生物の多様性を学んだ。ライブカメラでサンゴ礁を観察し、先生に生き物の数を数えられるか尋ねられたが多すぎた！すると先生は10年前の海の写真を見せてくれた。カメラで見たサンゴ礁も活気があったが、写真ではさらに命にあふれていた。たった10年でこんなにも違って見えるなんて！先生は人間の活動が海に影響しており、今行動しなければ完全に破壊され得ると語った。\nD1 夕方には「完璧な星空」の下で天文学を学んだ。体育館にテントを張り、プロジェクターで天井に仮設プラネタリウムを作った。星座や流れ星、天の川に満ちた空に魅了された。誰かが最も明るい光の一つを指さし、地球に近い惑星である金星かと先生に尋ねた。先生はうなずき、人間が人工光を多く作りすぎたせいで私たちの街の夜空ではほとんど何も見えないと説明した。\nE1 放課後の帰り道、天気は回復して雲一つなかった。月のない夜空を見上げ、リーチ先生が話してくれたことが本当だと実感した。\n\n- **3-2. 構造確認**\nB2 We (S) \"got into the car,\" (V) [, which our teacher, Mr Leach, (S\u0027) (sometimes) stopped (V\u0027) (so we could look out of the window and get a better sense of the rainforest)]. ※構文 R70｜非制限用法の which＋目的の so (that)\nD5 He (S) nodded (V) and explained (V) 〈that humans (S\u0027) have created (V\u0027) so much artificial light (O\u0027) (that hardly anything (S\u0027\u0027) is (V\u0027\u0027) visible (C\u0027\u0027) (in our city\u0027s night sky))〉 (O). ※構文 R76｜so 〜 that ...（あまりに〜なので…）＋準否定語 hardly（ほとんど〜ない）\nE2 I (S) looked up (V) (at the moonless sky) and realised (V) 〈(that) 〈what Mr Leach (S\u0027\u0027) had told (V\u0027\u0027) us (O\u0027\u0027)〉 (S\u0027) was (V\u0027) true (C\u0027)〉 (O). ※構文 R71｜関係代名詞 what 節が従属節の主語",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R20｜物語・記事末尾の「実感（realised ... was true）」から具体的光景を逆算する推論解法\n- 既出として再登場させるルール：解法 R65・R67、構文 R70・R71・R76\n- 紙面制作で注意する点：問3の `moonless`→③満月消去、`hardly anything is visible`→② `just a few stars` の論理の橋渡しを丁寧に図示する。",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/3（冊子 p.16｜Virtual Field Trip 記事本文）",
+                              "src":  "assets/originals/2024-kyotsu-q3b/p13.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/3（冊子 p.17｜問1 時系列並替）",
+                              "src":  "assets/originals/2024-kyotsu-q3b/p14.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 3/3（冊子 p.18｜問2・問3）",
+                              "src":  "assets/originals/2024-kyotsu-q3b/p15.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:15:00.000Z",
+        "updatedAt":  "2026-12-22T02:17:01.793Z"
+    },
+    {
+        "id":  "en-1797905863333",
+        "title":  "2024共通テスト 第4問｜What Makes a Good Classroom?（SIN理論と英語部室アンケート改善案）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "複数資料",
+                     "グラフ問題",
+                     "課題解決"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R22",
+                      "R65",
+                      "R82",
+                      "A7",
+                      "G10",
+                      "G15"
+                  ],
+        "problem":  "Your college English club\u0027s room has several problems and you want to redesign it. Based on the article and questionnaire results, you make a handout for a group discussion.\n（※原本レイアウト・棒グラフは「原本」タブの冊子 p.20–24 をご確認ください）\n\n```passage\nArticle: What Makes a Good Classroom? (Diana Bashworth, Trends in Education)\n\nThe SIN framework (Stimulation, Individualization, Naturalness) helps guide classroom design:\n- Stimulation (color \u0026 complexity): Rooms lacking color feel dull, yet overly colorful rooms are bad—add bright accents to one wall, floor, curtains, or furniture. Avoid cluttered walls; leave 20–30% of wall space free.\n- Individualization (ownership \u0026 flexibility): Personalize the room (appropriate-sized desks/chairs, storage, display spaces) and make it flexible for varied activities.\n- Naturalness (light \u0026 temperature): Balance natural/artificial light (glare hurts screen visibility; dimness hurts reading/writing) and install controls for light and temperature.\nAlthough Naturalness feels most familiar, all three components are equally important.\n\nQuestionnaire Results (38 club members):\n- Q1 Room usage: Sleeping (32), Chatting in Japanese (30), Playing smartphone games (18), Other (12), Doing English homework (10), Checking out English books (8), Chatting in English (4).\n- Q2 Comments:\n  Student 1 (S1): Hard to see screen/whiteboard on sunny days; no temperature control.\n  Student 2 (S2): Window glare makes reading hard; opposite side is too dark; disorganized books; walls covered with posters make me uncomfortable.\n  Student 3 (S3): Chairs don\u0027t fit; desks hard to move for group work; many speak Japanese despite being an English club.\n  Student 4 (S4): Foreign pictures inspire English; everyone loves the comfy sofas so much we often sleep here!\n  Student 5 (S5): The room is too far away, so I rarely go.\n  Student 6 (S6): Too much gray, which I dislike, though everyday English phrases on the walls are nice.\n```\n\n**Discussion Handout: Room Improvement Project**\n- **SIN Framework** — What it is: `[ 24 ]`\n- **Stimulation**: Cover the floor with a colorful rug and `[ 25 ]`.\n- **Individualization**: Replace room furniture (tables with wheels → easy to move around).\n- **Naturalness `[ 26 ]`**: A. Install blinds on windows / B. Make temperature control possible / C. Move projector screen away from windows / D. Place sofas near walls / E. Put floor lamp in darker corner.\n- **Other Issues**:\n  - The majority of members `[ 27 ]` the room as `[ 28 ]`\u0027s comment mentioned.\n  - Based on both the graph and `[ 29 ]`\u0027s comment, should we set a language rule in the room to motivate members to speak English more?\n\n**問1**　Choose the best option for [ 24 ].\n① A guide to show which colors are appropriate to use in classrooms\n② A method to prioritize the needs of students and teachers in classrooms\n③ A model to follow when planning classroom environments\n④ A system to understand how classrooms influence students\u0027 performance\n\n**問2**　Choose the best option for [ 25 ].\n① move the screen to a better place\n② paint each wall a different color\n③ put books on shelves\n④ reduce displayed items\n\n**問3**　You notice an error in the recommendations under Naturalness. Which should you **remove**? [ 26 ]\n① A　② B　③ C　④ D　⑤ E\n\n**問4**　Choose the best options for [ 27 ] and [ 28 ].\n- `[ 27 ]`: ① borrow books from / ② can\u0027t easily get to / ③ don\u0027t use Japanese in / ④ feel anxious in / ⑤ take naps in\n- `[ 28 ]`: ① S1 / ② S2 / ③ S3 / ④ S4 / ⑤ S5 / ⑥ S6\n\n**問5**　Choose the best option for [ 29 ].\n① S1　② S2　③ S3　④ S4　⑤ S5　⑥ S6",
+        "answerList":  "- 問1 [24]：③\n- 問2 [25]：④\n- 問3 [26]：④\n- 問4 [27]：⑤ ／ [28]：④\n- 問5 [29]：③",
+        "explanations":  "#### 問1　［SIN フレームワークの定義］\n**答え**：③\n**主ルール**：読解 R15｜`framework` → `model`、`designing classrooms` → `planning classroom environments` の言い換えを押さえる\n**根拠**：記事第1段落 `SIN, which stands for Stimulation, Individualization, and Naturalness, is a framework that might be helpful to consider when designing classrooms.`。\n**解き方**：SIN とは教室設計の際に役立つ枠組み（モデル）のことなので、③（`A model to follow when planning classroom environments`）が正答です。\n**選択肢を切る**：\n- ① ×：色（color）は Stimulation の一部にすぎず、SIN 全体の定義として狭すぎます。\n- ② ×：記事末尾に3要素は等しく重要（`equally important`）とあり、優先順位付けの手法ではありません。\n- ④ ×：教室が生徒の成績にどう影響するかを理解するシステムではありません。\n\n#### 問2　［Stimulation に基づく改善案の補完］\n**答え**：④\n**主ルール**：解法 A7｜記事の定義（Stimulation＝色＋壁の複雑さ）と部員の不満（S6の灰色＋S2のポスター過多）を2軸で結合する\n**根拠**：記事第2段落 `Stimulation, has two aspects: color and complexity ... it can be visually distracting to have too many things displayed on walls. It is suggested that 20 to 30 percent of wall space remain free.`、コメント S2 `the walls are covered with posters. It makes me feel uncomfortable.`。\n**解き方**：Stimulation には「色（color）」と「複雑さ（complexity）」の2要素があります。ハンドアウトでは「色」への対策（`Cover the floor with a colorful rug`）がすでに書かれているので、空欄 `[ 25 ]` には「壁の掲示物過多（S2の不満）」を解決する ④（`reduce displayed items`＝掲示物を減らす）が入ります。\n**選択肢を切る**：\n- ① ×：スクリーンの移動は光（Naturalness）の対策です。\n- ② ×：記事に「カラフルすぎるのはNG、明るい色は1面だけ（`on one wall`）」とあるため、「すべての壁を別々の色に塗る」は逆効果です。\n- ③ ×：本の収納スペースは Individualization（Ownership）の領域です。\n\n#### 問3　［Naturalness の誤り項目削除］\n**答え**：④（D）\n**主ルール**：解法 R65｜Naturalness の定義（光と温度のみ）に当てはまらない1項目を特定する\n**根拠**：記事第4段落 `Naturalness relates to the quality and quantity of light, both natural and artificial, and the temperature of the classroom.`。\n**解き方**：A（ブラインド＝光）・B（温度調節＝温度）・C（スクリーンを窓から離す＝光の反射対策）・E（暗い隅にフロアランプ＝光）はいずれも「光と温度」に該当します。一方、**D（ソファを壁際に置く）**は光にも温度にも関係ないため、削除すべき ④ が正答です。\n\n#### 問4　［グラフ過半数データ＋該当コメントの特定］\n**答え**：`[27]` ⑤ ／ `[28]` ④（S4）\n**主ルール**：解法 G10｜グラフ総数（38人）から過半数（20人以上）の上位項目を読み、対応する部員コメントと結ぶ\n**根拠**：グラフ（`Number of club members = 38`）で **Sleeping = 32人**（最多・過半数超）、コメント S4 `Everyone likes the sofas — they are so comfortable that we often use the room for sleeping!`。\n**解き方**：部員38人中32人（過半数＝`majority`）が部室で「寝ている（`Sleeping`＝`take naps in`）」ため `[27]` は ⑤。この点を指摘しているのは **S4** なので `[28]` は ④ です。\n\n#### 問5　［英語使用ルール提案の根拠コメント］\n**答え**：③（S3）\n**主ルール**：解法 G15｜グラフの数値（日本語で雑談 30人 vs 英語で雑談 4人）と一致するコメントを特定する\n**根拠**：グラフ（`Chatting in Japanese: 30` / `Chatting in English: 4`）、コメント S3 `Also, lots of members speak Japanese, even though it\u0027s an English club.`。\n**解き方**：英語部なのに日本語を話す部員が多いと指摘しているのは **S3** なので、③ が正答です。",
+        "structureGuide":  "- **3-1. 記事・コメント全訳（原本冊子 p.20–21 対応）**\n【記事：良い教室をつくる要素とは？】\nA1 多くの学校が教室改善に取り組む中、設計判断のための指針を持つことが重要だ。SIN（刺激 Stimulation・個別化 Individualization・自然性 Naturalness の頭文字）は教室設計に役立つ枠組みである。\nB1 第一の Stimulation には「色」と「複雑さ」の2側面があり、天井・床・壁・内装に関わる。色がない教室は退屈だが、カラフルすぎてもいけない。明るい色は1面の壁や床、カーテン、家具などに使うとよい。また壁に物を掲示しすぎると視覚的に気が散るため、壁面の20〜30%は空けておくことが推奨される。\nC1 次の Individualization には「所有感（パーソナライズ）」と「柔軟性」がある。所有感とは生徒の体格や年齢に合った机・椅子、収納スペース、作品展示エリアを設けること。柔軟性とは多様な活動に対応できる教室であることだ。\nD1 Naturalness は自然光・人工光の質と量、そして教室の温度に関わる。自然光が強すぎるとスクリーンや黒板が見えにくく、光不足は読み書きを妨げる。夏の暑い教室も学習効率を下げるため、光と温度を調整できる仕組みを導入すべきだ。\nE1 Naturalness は最も身近なため最優先されがちだが、他の要素も等しく重要である。\n\n【部員コメント（S1〜S6）】\n- S1：晴れの日はスクリーンとホワイトボードが見えにくい。温度調節もできない。\n- S2：窓際は日差しで読みにくく、反対側は光が足りない。本は散らかり壁はポスターだらけで不快だ。\n- S3：椅子が合わず、グループ活動で机を動かしにくい。英語部なのに日本語を話す部員が多い。\n- S4：外国の写真を見ると英語を話したくなる。ソファが快適すぎてみんなよく寝るために使っている！\n- S5：部室が遠すぎてめったに行かない。他の部屋はないの？\n- S6：灰色が多すぎて嫌いだ。でも壁に日常英語フレーズがたくさんあるのは良い！\n\n- **3-2. 構造確認**\nB7 It (仮S) is suggested (V) 〈that 20 to 30 percent of wall space (S\u0027) (should) remain (V\u0027) free (C\u0027)〉 (真S). ※提案の suggest ＋ that節内の原形（仮定法現在 remain）\nD2 Too much natural light (S) may make (V) screens and boards (O) difficult [to see] (C). ※構文 R82｜make O C（OをCにする）\nE1 (While Naturalness (S\u0027) is (V\u0027) more familiar (C\u0027) (to us), and (therefore) (often) considered (V\u0027) the priority (C\u0027)), the other components (S) are (V) equally important (C). ※読解 R22｜譲歩の While（〜である一方）",
+        "editorMemo":  "- このLessonで導入する新規ルール：解法 A7｜理論記事（3カテゴリ）× アンケートグラフ × 6人のコメントを縦横にマッピングする統合解法\n- 既出として再登場させるルール：読解 R15・R22、解法 R65・G10・G15、構文 R82\n- 紙面制作で注意する点：問2②（壁を全部別色に塗る）は記事の「1面だけ明るい色」に反する典型的な部分一致トラップとして強調する。",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/5（冊子 p.20｜記事：What Makes a Good Classroom?）",
+                              "src":  "assets/originals/2024-kyotsu-q4/p16.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/5（冊子 p.21｜アンケート結果グラフ・部員コメント S1〜S6）",
+                              "src":  "assets/originals/2024-kyotsu-q4/p17.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/5（冊子 p.22｜ディスカッション用ハンドアウト）",
+                              "src":  "assets/originals/2024-kyotsu-q4/p18.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/5（冊子 p.23｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-q4/p19.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 5/5（冊子 p.24｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-q4/p20.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:14:00.000Z",
+        "updatedAt":  "2026-12-22T02:17:43.325Z"
+    },
+    {
+        "id":  "en-1797905866895",
+        "title":  "2024共通テスト 第5問｜Maki\u0027s Kitchen（物語文・時間軸逆算と友情の恩返し）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "物語文",
+                     "時系列並替",
+                     "年齢計算・推論"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R20",
+                      "R66",
+                      "R67",
+                      "R76",
+                      "G10"
+                  ],
+        "problem":  "You are in an English discussion group, and it is your turn to introduce a story from an English language magazine in Japan. You are preparing notes for your presentation.\n（※原本レイアウトは「原本」タブの冊子 p.26–31 をご確認ください）\n\n```passage\nMaki\u0027s Kitchen\n\nMaki runs her family restaurant, Maki\u0027s Kitchen, having joined at age 19 when her father fell ill and later becoming owner after her parents retired. Though successful, she occasionally daydreams about doing something different. One day, her old high school drama-club friends, Takuya and Kasumi, surprise her at the counter—planned after Kasumi called Takuya a few weeks earlier.\n\nFlashback — Phone Call: Kasumi congratulates Takuya on a newspaper article. Takuya notes she missed their 20th high school reunion last month; 20 years have passed since graduation. Kasumi asks whether he has seen Maki recently.\n\nFlashback — Takuya: After graduation, Takuya pursued acting while Maki entered prep school for university and Kasumi started working. Constantly rejected, Takuya returned home exactly one year after graduation—the very day Maki gave up university to manage her family\u0027s restaurant. Hearing Takuya\u0027s coffee advice, Maki suggested he apply to Café Kawanaka. A year later, Maki encouraged him to launch his own coffee business and put up a sign (\"We proudly serve Takuya\u0027s Coffee\"), helping his beans and eventual café thrive.\n\nFlashback — Kasumi: Remembering Kasumi\u0027s drama-club make-up talent, Maki had encouraged her to join cosmetics firm Beautella. When door-to-door sales were tough, Maki suggested make-up workshops, which became a hit. Promoted after eight months to Ishijima, Kasumi climbed the ladder to become vice-president this year. Realizing she owed her success to Maki yet had been too busy to support her when Maki quit prep school, Kasumi called Takuya.\n\nPhone Call \u0026 Reunion: On the phone, realizing neither had seen Maki in ages, they fell into guilty silence—then Kasumi hatched a plan. At Maki\u0027s Kitchen, Takuya calls their visit \"payback\": Maki excels at spotting others\u0027 strengths, and ironically failed to do so for herself. They recommend Ishijima University\u0027s working-adult counseling degree program (staying with Kasumi a few times a month while Takuya helps find restaurant staff). Maki smiles, imagining both \"Maki\u0027s Kitchen\" and \"Maki\u0027s Counseling.\"\n```\n\n**問1**　Choose **four** out of the five events (①–⑤) and rearrange them in the order they happened. `[ 30 ] → [ 31 ] → [ 32 ] → [ 33 ]`\n① Kasumi becomes vice-president of her company.\n② Kasumi gets in touch with Takuya.\n③ Maki gets her university degree.\n④ Maki starts working in her family business.\n⑤ Takuya is inspired to start his own business.\n\n**問2**　About Maki — Age: `[ 34 ]`\n① early 30s　② late 30s　③ early 40s　④ late 40s\n\n**問3**　How she supported her friends: Provided Takuya with encouragement and `[ 35 ]` / Provided Kasumi with encouragement and `[ 36 ]`.\n① made the product known to people\n② proposed a successful business idea\n③ purchased equipment for the business\n④ suggested moving to a bigger city\n⑤ taught the necessary skills for success\n\n**問4**　Kasumi and Takuya experience an uncomfortable silence on the phone because they `[ 37 ]`.\n① do not want to discuss their success\n② have not spoken in a long time\n③ regret not appreciating their friend more\n④ think Maki was envious of their achievements\n\n**問5**　The *irony* is that Maki does not `[ 38 ]`.\n① like to try different things\n② recognize her own talent\n③ understand the ability she lacks\n④ want to pursue her dreams",
+        "answerList":  "- 問1 [30]→[33]：④→⑤→①→②\n- 問2 [34]：②\n- 問3 [35]：① ／ [36]：②\n- 問4 [37]：③\n- 問5 [38]：②",
+        "explanations":  "#### 問1　［回想（フラッシュバック）を実時間順に並べ替える］\n**答え**：`[30]` ④ → `[31]` ⑤ → `[32]` ① → `[33]` ②（不要：③）\n**主ルール**：解法 R67｜`◆◆◆◆◆` で場面が過去に飛ぶ物語では、高校卒業年を「0年目」として年表を作り直す\n**根拠**：\n1. **④（卒業1年後）**：Maki が19歳で父の病気により家業のレストランで働き始める（Takuya が帰郷したまさに当日）。\n2. **⑤（卒業2年後）**：Café Kawanaka 就職1周年（`On the one-year anniversary of his employment`）に Maki の励ましで独立を決意。\n3. **①（卒業20年後・今年）**：Kasumi が今年 Beautella の副社長（`vice-president of Beautella this year`）に就任。\n4. **②（副社長就任後・再会の数週間前）**：新聞で Takuya の記事を見た Kasumi が Takuya に電話をかける。\n- 不要な **③**：Maki はこれから大学でカウンセリング学位を取ることを想像した段階であり、まだ学位を取得していません。\n\n#### 問2　［Maki の現在年齢の計算］\n**答え**：②（late 30s）\n**主ルール**：解法 G10｜本文の2つの数値手がかり（卒業1年後＝19歳 ＋ 卒業20周年同窓会）を足し算する\n**根拠**：冒頭 `Maki had joined her family business at the age of 19`、回想 `Exactly one year after graduation ... Her first day of work had been the day he called`、電話場面 `our 20th high school reunion last month ... it\u0027s been 20 years since we graduated.`。\n**解き方**：卒業1年後に19歳なので高校卒業時は18歳。そこから20年経っているので現在の年齢は **38歳（30代後半＝`late 30s`）** となり、② が正答です。\n\n#### 問3　［2人への具体的な支援内容の対応］\n**答え**：`[35]`（Takuya）① ／ `[36]`（Kasumi）②\n**主ルール**：読解 R15｜各人物に対する Maki の具体的行動を抽象表現に言い換える\n**根拠**：\n- **Takuya → ①**：`Maki had a sign in her restaurant saying, \"We proudly serve Takuya\u0027s Coffee,\" and this publicity helped the coffee gain popularity`（店の看板で宣伝し、人々に商品を知らしめた＝`made the product known to people`）。\n- **Kasumi → ②**：`One day, Maki had an idea, \"Doesn\u0027t Beautella do make-up workshops? ...\"` → `they were a hit!`（成功するビジネスアイデアを提案した＝`proposed a successful business idea`）。\n**選択肢を切る**：\n- ③ ×：焙煎機を買ったのは Takuya 本人です。\n- ④ ×：石島市へ転勤したのは昇進の結果であり、Maki が提案したのではありません。\n- ⑤ ×：コーヒーの知識やメイク技術は2人がもともと持っていた才能であり、Maki が教えたのではありません。\n\n#### 問4　［電話中の気まずい沈黙の理由］\n**答え**：③\n**主ルール**：読解 R20｜`guilt`（罪悪感）の中身を直前の2人のセリフ（`Where would we be without her?`・`haven\u0027t seen her in ages`）から言語化する\n**根拠**：Kasumi の独白 `I wouldn\u0027t be vice-president now without Maki ... too absorbed with my work ... to give her support`、電話場面 `Where would we be without her? ... The conversation became silent, as they wordlessly communicated their guilt.`。\n**解き方**：今の成功があるのは Maki のおかげなのに長い間会わず支えてもこなかった、という罪悪感・後悔を言い換えた ③（`regret not appreciating their friend more`＝友人にもっと感謝を示さなかったことを後悔している）が正答です。\n\n#### 問5　［\"irony\"（皮肉）の内容特定］\n**答え**：②\n**主ルール**：読解 R15｜指示語 `the same` が直前の `You can identify others\u0027 strengths ... You made us aware of our gifts` を指すことを見抜く\n**根拠**：再会場面 Takuya `You can identify others\u0027 strengths and show them how to make use of them. ... You made us aware of our gifts.` → Kasumi `The irony is that you couldn\u0027t do the same for yourself.`。\n**解き方**：他人の強みや才能（`strengths` / `gifts`）を見抜いて活かせるのに、自分自身の才能には気づけていない（`couldn\u0027t do the same for yourself`）ことが「皮肉」です。よって ②（`recognize her own talent`）が正答です。",
+        "structureGuide":  "- **3-1. シーン別全訳（原本冊子 p.26–28 対応）**\n【現在：Maki\u0027s Kitchen での再会】\nA1 「いらっしゃいませ」とマキは店に入ってきた2人の客に言った。マキは19歳のとき父が病に倒れたのを機に家業を手伝い始め、両親の引退後に店主となった。常連客に愛され経営は順調だったが、ときどき別の仕事をしてみたいと夢想することもあった。\nA2 「カウンターに座ってもいい？」それは高校時代の親友タクヤとカスミだった。数週間前にカスミがタクヤにかけた1本の電話が、マキを驚かせようと2人で訪れるきっかけになったのだ。\n\n【回想①：電話の始まり】\nB1 タクヤの携帯が鳴り、カスミから「新聞見たよ、おめでとう！」と連絡が入る。先月の高校卒業20周年同窓会に来られなかったカスミは、「卒業から20年も経つなんて。ところで最近マキに会った？」と切り出す。\n\n【回想②：タクヤの物語】\nC1 高校演劇部で親友になった3人。卒業後、タクヤは俳優を目指して上京、マキは大学進学のため予備校へ、カスミは就職した。オーディションに落ち続けたタクヤは卒業からちょうど1年後、夢破れて帰郷する。\nC2 マキに電話すると、ちょうどその日が父の代わりに店を継ぐ初日だと知り驚く。タクヤが店のコーヒーについて助言すると、マキは「本当に詳しいね、Café Kawanaka が求人を出していたから応募してみて！」と背中を押した。\nC3 採用されたタクヤはコーヒー作りの奥深さに魅了され、就職1周年の日に「自分のコーヒー事業を持つのが夢だ」と打ち明ける。マキに「あなた以上に適任はいないよ、何を待っているの？」と励まされたタクヤは独立して焙煎を始め、マキの店の看板「誇りを持ってタクヤのコーヒーを提供しています」の宣伝効果もあって人気を博し、ついに自分のカフェを開業して成功した。\n\n【回想③：カスミの物語】\nD1 新聞でタクヤの成功を知ったカスミは過去を振り返る。演劇部でメイク担当だったカスミの才能に気づいたマキが化粧品会社 Beautella の求人を勧め、卒業後に入社した。訪問販売に苦戦して落ち込むたびマキに励まされ、「メイク講習会を開いたら？」というマキの提案が大ヒット。卒業8か月後に昇進して大都市イシジマへ転勤し、着実にキャリアを積んで今年ついに副社長となった。「マキがいなければ今の私はないのに、彼女が予備校を辞めたとき仕事に夢中で支えられなかった」と思い、タクヤに電話したのだ。\n\n【再び電話〜再会シーン】\nE1 「マキは同窓会にも来ていなかった」「彼女がいなければ私たちは今どこにいたか」——2人は言葉にせず罪悪感を共有して沈黙した後、カスミがある案を思いつく。\nF1 再会した店でマキが来訪の理由を尋ねると、タクヤは「恩返し（Payback）だよ」と答える。「君は人の強みを見抜いて活かす天才なのに、皮肉にも自分自身の才能には気づけていない」。2人はイシジマ大学の社会人向けカウンセリング学位課程を勧め、カスミ宅への宿泊や店のスタッフ探しまで協力すると申し出る。マキは目を閉じ、川中町に「マキズ・キッチン」と「マキズ・カウンセリング」の両方がある未来を思い描いて嬉しくなった。\n\n- **3-2. 構造確認**\nA5 Maki (S) had (V) many regular customers [who came not only for the delicious food, but also to sit at the counter and talk to her] (O). ※構文 R66｜not only A but also B\nD5 I (S) wouldn\u0027t be (V) vice-president (C) (now) (without Maki). ※仮定法過去（もしマキがいなかったら今副社長ではないだろう）\nD6 I (S) was (V) too absorbed (C) (with my work in Ishijima) (to give her support (when she had to quit her preparatory school)). ※構文 R76｜too 〜 to V（〜すぎてVできない）\nF6 The irony (S) is (V) 〈that you (S\u0027) couldn\u0027t do (V\u0027) the same (O\u0027) (for yourself)〉 (C). ※問5直結の that 節（補語）",
+        "editorMemo":  "- このLessonで導入する新規ルール：解法 G10｜物語文中の離れた2か所の数値（卒業1年後＝19歳・卒業20周年）から登場人物の年齢を逆算するテクニック\n- 既出として再登場させるルール：読解 R15・R20、解法 R67、構文 R66・R76\n- 紙面制作で注意する点：問1の「高校卒業→1年後(④)→2年後(⑤)→20年後(①)→数週間前(②)」の年表を1本の数直線で描くと理解が一発で定着する。",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/6（冊子 p.26｜Maki\u0027s Kitchen 本文①）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p21.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/6（冊子 p.27｜Maki\u0027s Kitchen 本文②：Takuya の過去）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p22.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/6（冊子 p.28｜Maki\u0027s Kitchen 本文③：Kasumi の過去と再会）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p23.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/6（冊子 p.29｜発表メモ・アウトライン）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p24.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 5/6（冊子 p.30｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p25.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 6/6（冊子 p.31｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-q5/p26.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:13:00.000Z",
+        "updatedAt":  "2026-12-22T02:17:46.887Z"
+    },
+    {
+        "id":  "en-1797905870656",
+        "title":  "2024共通テスト 第6問A｜Perceptions of Time（心理的時間・回顧的／予期的タイミングと具体例応用）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "心理学・説明文",
+                     "アウトライン完成",
+                     "具体例応用"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R22",
+                      "R57",
+                      "R74",
+                      "R78",
+                      "R82"
+                  ],
+        "problem":  "Your English teacher has assigned this article to you. You need to prepare notes to give a short talk.\n（※原本レイアウトは「原本」タブの冊子 p.32–35 をご確認ください）\n\n```passage\nPerceptions of Time\n\nParagraph 1: Unlike clock time (hours, minutes, seconds), humans lack a biological clock mechanism and instead experience psychological time—perceived differently by each person (as Henri Bergson noted in the late 19th century).\n\nParagraph 2 (Retrospective timing): Looking back to estimate how long something took (e.g., homework) relies on information retrieved from memory. In a 1975 experiment, people shown complex shapes remembered more information and felt time was longer, while those shown simple shapes felt the opposite.\n\nParagraph 3 (Prospective timing): Actively tracking time while performing an activity depends on how much attention is paid to time itself. People doing challenging mental tasks focus on the task rather than time, so time seems shorter; simpler tasks make time feel longer, and waiting or doing nothing feels longest.\n\nParagraph 4: Emotional states also shape time perception. Enjoying a concert makes hours vanish (\"Time flies when you\u0027re having fun\"), whereas boredom makes time drag. Fear stretches time too: in a 2006 skydiving study of 60+ first-timers, higher unpleasant emotions led participants to perceive the jump as much longer than reality.\n\nParagraph 5: Psychological time shifts across life stages. Children constantly meet new information and anticipate events, making days feel longer; adults encounter less novelty so time seems to speed up with maturity. However, drastic lifestyle changes (changing jobs, relocating) shake up routines and make time feel slower again, like in childhood.\n\nParagraph 6: Practically, understanding psychological time helps overcome boredom—switching to an engaging activity like reading speeds up perceived time.\n```\n\n**Your notes**\n- Outline by paragraph: `1. [ 39 ]` / `2. Retrospective timing` / `3. Prospective timing` / `4. [ 40 ]` (\u003e Skydiving) / `5. Effects of age` (\u003e Time speeds up as we mature, but a `[ 41 ]`.) / `6. Practical tips`\n- My original examples: A. Retrospective timing: `[ 42 ]` / B. Prospective timing: `[ 43 ]`\n\n**問1**　Choose the best options for `[ 39 ]` and `[ 40 ]`.\n① Biological mechanisms　② Effects of our feelings　③ Kinds of memory　④ Life stages　⑤ Ongoing research　⑥ Types of time\n\n**問2**　Choose the best option for `[ 41 ]`.\n① major lifestyle change at any age will likely make time slow down\n② major lifestyle change regardless of age will likely make time speed up\n③ minor lifestyle change for adults will likely make time slow down\n④ minor lifestyle change for children will likely make time speed up\n\n**問3**　Choose the best option for `[ 42 ]` (Retrospective timing).\n① anticipating a message from a classmate\n② memorizing your mother\u0027s cellphone number\n③ reflecting on how many hours you worked today\n④ remembering that you have a meeting tomorrow\n\n**問4**　Choose the best option for `[ 43 ]` (Prospective timing).\n① guessing how long you\u0027ve been jogging so far\n② making a schedule for the basketball team summer camp\n③ running into your tennis coach at the railway station\n④ thinking about your last family vacation to a hot spring",
+        "answerList":  "- 問1 [39]：⑥ ／ [40]：②\n- 問2 [41]：①\n- 問3 [42]：③\n- 問4 [43]：①",
+        "explanations":  "#### 問1　［段落見出しの決定］\n**答え**：`[39]` ⑥ ／ `[40]` ②\n**主ルール**：読解 R1｜各段落のトピックセンテンスと太字キーワードから段落全体の見出しを1語で選ぶ\n**根拠**：\n- 第1段落：`clock time` と `psychological time` という「時間の種類（**⑥ Types of time**）」を対比して導入。\n- 第4段落冒頭：`Your emotional state can influence your awareness of time, too.`（感情状態が時間感覚に与える影響＝**② Effects of our feelings**。下位項目に `Skydiving`［恐怖］がある点とも完全一致）。\n**選択肢を切る**：①（生物学的仕組みは「持たない」と否定しているだけ）・③（記憶の種類は主題でない）・④（第5段落の話題）・⑤（現在進行中の研究は主題でない）。\n\n#### 問2　［第5段落の逆接 `However` の要点］\n**答え**：①\n**主ルール**：読解 R22｜`However, this is not always the case.` の直後に続く例外条件（`drastic changes`→子どもと同じく時間が遅く感じられる）を押さえる\n**根拠**：第5段落 `However, this is not always the case. Daily routines are shaken up when drastic changes occur, such as changing jobs or relocating to a new city. In such cases, the passage of time for those people is similar to that for children.`。\n**解き方**：年齢を重ねると通常は時間が速く感じられるが、転職や引っ越しなどの大きな生活変化（`drastic changes`＝`major lifestyle change`）が起きると、子ども時代のように時間がゆっくりに感じられる（`make time slow down`）ため、① が正答です。\n**選択肢を切る**：\n- ② ×：時間が「速まる（`speed up`）」は逆。\n- ③・④ ×：`minor`（些細な変化）ではなく `drastic`（大きな変化）が条件です。\n\n#### 問3　［Retrospective timing の独自具体例への応用］\n**答え**：③\n**主ルール**：解法 R57｜本文定義（`Retrospective timing`＝**終わった後に記憶を振り返って所要時間を見積もる**）を新状況に当てはめる\n**根拠**：第2段落 `think back and make an estimate ... retrospective timing, which is estimating time based on the information retrieved from memory.`。\n**解き方**：「今日何時間働いたかを振り返って見積もる（`reflecting on how many hours you worked today`）」の ③ が定義に100%合致する正答です。\n**選択肢を切る**：\n- ① ×：返信を待ちわびるのは未来への期待であり、過去時間の見積もりではない。\n- ② ×：電話番号を暗記する行為は時間の見積もりではない。\n- ④ ×：明日の会議を思い出すのは予定の想起であり、経過時間の推定ではない。\n\n#### 問4　［Prospective timing の独自具体例への応用］\n**答え**：①\n**主ルール**：解法 R57｜本文定義（`Prospective timing`＝**今まさに活動している最中に経過時間を意識・推定する**）を新状況に当てはめる\n**根拠**：第3段落 `prospective timing. It is used when you are actively keeping track of time while doing something.`。\n**解き方**：「ジョギングしながら、これまでどのくらい走ったかを推測している（`guessing how long you\u0027ve been jogging so far`）」はまさに「活動中に経過時間を測っている」例なので、① が正答です。\n**選択肢を切る**：\n- ② ×：合宿のスケジュール作成は計画立案であり、活動中の時間感覚測定ではない。\n- ③ ×：駅でコーチに偶然会うのは無関係。\n- ④ ×：前回の温泉旅行を思い出すのは過去を振り返る行為であり、現在進行中の活動ではない。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.32–33 対応）**\n【第1段落】「時間」と聞いてすぐ思い浮かぶのは時・分・秒だろう。しかし19世紀後半、哲学者アンリ・ベルクソンは人間が通常は時計で測る時間（時計時間）のまま時間を体験していないと述べた。人間には時計時間を測る既知の生物学的仕組みがないため、代わりに心的プロセスを用いる。これが人それぞれ感じ方の異なる「心理的時間」である。\n【第2段落】宿題を終えるのにどれくらいかかったか尋ねられても、正確にはわからず振り返って推測するだろう。1975年の実験では、単純または複雑な図形を一定時間見せて記憶させた後、見ていた時間を尋ねた。回答に使われたのが記憶から取り出した情報量に基づき時間を推定する「回顧的タイミング（retrospective timing）」で、複雑な図形を見た群は時間を長く感じ、単純な図形を見た群はその逆だった。\n【第3段落】心理的時間を測るもう一つの過程が「予期的タイミング（prospective timing）」で、何かをしながら能動的に時間を意識しているときに働く。ここでは記憶量ではなく活動中に時間へ向けた注意の度合いが使われる。より難しい知的課題に集中した人は時間が短く感じ、単純な課題では長く、待っているだけ・何もしない状態が最も長く感じられた。\n【第4段落】感情状態も時間意識に影響する。コンサートに夢中になれば数時間があっという間（「楽しい時間は飛ぶように過ぎる」）だが、退屈だと時間を意識して非常に遅く感じる。恐怖も影響し、2006年の初スカイダイビング実験（60人以上）では不快感情が強い人ほど実際の時間よりずっと長く感じた。\n【第5段落】心理的時間は人生の段階でも変わる。子どもは常に新しい情報や体験に出会い、誕生日や旅行を待ちわびるため1日が長く感じられる。大人は未知の体験が減り記憶に残りにくいため、成熟するにつれ時間が加速するように感じる。ただし転職や引っ越しなど大きな変化で日常が揺さぶられると、子ども時代のように感じ方が変わることもある。\n【第6段落】心理的時間の知識は退屈への対処に役立つ。読書など夢中になれる活動に切り替えれば、退屈が和らぎ時間が速く過ぎるだろう。\n\n- **3-2. 構造確認**\nA1 (When you (S\u0027) hear (V\u0027) the word \"time,\" (O\u0027)), it is (probably) hours, minutes, and seconds [that immediately come to mind]. ※構文 R74｜強調構文 It is X that ...（X＝hours, minutes, and seconds）\nC4 Time (S) seemed (V) shorter (C) (for the people [doing more challenging mental activities [which required them to place more focus on the task than on time]]). ※構文 R78・R82｜現在分詞修飾＋require O to V\nD7 Participants [with high levels of unpleasant emotions] (S) perceived (V) the time [spent skydiving] (O) to be much longer [than it was in reality] (C). ※構文 R82｜perceive O to be C（OがCであると知覚する）",
+        "editorMemo":  "- このLessonで導入する新規ルール：解法 R57｜本文の専門概念（retrospective / prospective）を未知の具体例へ適用する「概念転移問題」の解き方\n- 既出として再登場させるルール：読解 R1・R22、構文 R74・R78・R82\n- 紙面制作で注意する点：問3（retro＝過去を振り返る）と問4（pro＝現在進行中に計る）の対比を時間軸イラストで並べて見せると一目で区別できる。",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/4（冊子 p.32｜Perceptions of Time 本文①）",
+                              "src":  "assets/originals/2024-kyotsu-q6a/p27.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/4（冊子 p.33｜Perceptions of Time 本文②）",
+                              "src":  "assets/originals/2024-kyotsu-q6a/p28.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/4（冊子 p.34｜発表ノート・問1）",
+                              "src":  "assets/originals/2024-kyotsu-q6a/p29.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/4（冊子 p.35｜問2〜問4）",
+                              "src":  "assets/originals/2024-kyotsu-q6a/p30.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:12:00.000Z",
+        "updatedAt":  "2026-12-22T02:17:50.646Z"
+    },
+    {
+        "id":  "en-1797905874391",
+        "title":  "2024共通テスト 第6問B｜Chili Peppers: The Spice of Life（唐辛子とわさびの科学・プレゼン発表スライド完成）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "本試",
+                     "科学説明文",
+                     "スライド完成",
+                     "対比・推論"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R22",
+                      "R65",
+                      "R82"
+                  ],
+        "problem":  "You are preparing a presentation for your science club, using the following passage from a science website.\n（※原本レイアウト・スライド1〜6は「原本」タブの冊子 p.36–40 をご確認ください）\n\n```passage\nChili Peppers: The Spice of Life\n\nSpiciness is not a taste like sweetness, saltiness, or sourness; chili peppers and wasabi trigger different compounds. Chili peppers get their lingering, fiery heat from capsaicin, a heavier, oil-like element that activates the TRPV1 receptor—inducing stress and signaling burning in the mouth. Heat is measured in Scoville Heat Units (SHUs), from mild shishito (50–200) to the Carolina Reaper (up to 2.2 million).\n\nWasabi is a root without capsaicin, so it is not on the Scoville Scale (though informally likened to ~1,000 SHU chilis). People intolerant of chili can often eat wasabi because its spice compounds are low in density and vaporize easily, sending a brief blast to the nose.\n\nPositive health effects of capsaicin:\n- Pain relief: long-term exposure temporarily turns off TRPV1, easing pain (useful in muscle-ache skin creams).\n- Metabolism \u0026 weight: accelerates metabolism, reduces appetite, increases heart rate, sends energy to muscles, and converts fat into energy (inspiring a weight-loss drug at the University of Wyoming).\n- Food safety: antibacterial properties slow or stop microorganism growth, extending shelf life and reducing food-borne illnesses—explaining why hot-climate populations use more chili, develop higher tolerance through repeated exposure, and historically suffered less food poisoning before refrigerators.\n\nNegative effects: eating large amounts of high-SHU peppers quickly can cause upset stomachs, diarrhea, numb hands, and heart-attack-like symptoms; touching 1-million-SHU ghost peppers can burn skin. Still, discomfort usually fades within hours, and spicy foods remain safe and popular when consumed in sensible amounts.\n```\n\n**Presentation Slides (2–6)**\n- Slide 2 (Characteristics): chili peppers (`oil-like elements` / `triggering TRPV1` / `persistent feeling`) vs wasabi (`[ 44 ]` / `changing to vapor` / `spicy rush`)\n- Slide 3 (Positive Effects — `Capsaicin can... [ 45 ]`): A. reduce pain / B. give you more energy / C. speed up your metabolism / D. make you feel less stress / E. decrease food poisoning\n- Slide 4 (Negative Effects — `When eating too many strong chili peppers in a short time`): `[ 46 ]`, `[ 47 ]`\n- Slide 5 (Spice Tolerance): `[ 48 ]` | Slide 6 (Closing Remark): `[ 49 ]`\n\n**問1**　What is the first characteristic of wasabi on Slide 2? [ 44 ]\n① burning taste　② fire-like sensation　③ lasting feeling　④ light compounds\n\n**問2**　Which is an **error** you found on Slide 3? [ 45 ]\n① A　② B　③ C　④ D　⑤ E\n\n**問3**　Choose two options for Slide 4 (`When eating too many strong chili peppers in a short time, ...`). (Order does not matter.) `[ 46 ]・[ 47 ]`\n① you might activate harmful bacteria.\n② you might experience stomach pain.\n③ you might lose feeling in your hands.\n④ your fingers might feel like they are on fire.\n⑤ your nose might start hurting.\n\n**問4**　What can be inferred about tolerance for spices for Slide 5? [ 48 ]\n① People with a high tolerance to chili peppers pay attention to the spices used in their food.\n② People with a high tolerance to wasabi are scared of chili peppers\u0027 negative effects.\n③ People with a low tolerance to chili peppers can get used to their heat.\n④ People with a low tolerance to wasabi cannot endure high SHU levels.\n\n**問5**　Choose the most appropriate remark for Slide 6. [ 49 ]\n① Don\u0027t be afraid. Eating spicy foods will boost your confidence.\n② Next time you eat chili chicken, remember its punch only stays for a second.\n③ Personality plays a big role in our spice preference, so don\u0027t worry.\n④ Unfortunately, there are no cures for a low wasabi tolerance.\n⑤ When someone offers you some spicy food, remember it has some benefits.",
+        "answerList":  "- 問1 [44]：④\n- 問2 [45]：④\n- 問3 [46]・[47]：②・③（順不同）\n- 問4 [48]：③\n- 問5 [49]：⑤",
+        "explanations":  "#### 問1　［Slide 2：唐辛子 vs わさびの対比穴埋め］\n**答え**：④\n**主ルール**：読解 R22｜対比構造（唐辛子：`heavier, oil-like element` ⇔ わさび：`compounds ... are low in density`）を `light compounds` に言い換える\n**根拠**：第2段落 `a heavier, oil-like element called capsaicin`、第3段落 `the spice compounds in it are low in density.`。\n**解き方**：唐辛子の「重く油状の要素（`oil-like elements`）」と対になるわさびの特徴は「密度が低い（軽い）化合物（`low in density`＝`light compounds`）」なので、④ が正答です。\n**選択肢を切る**：①〜③はすべて唐辛子側の特徴（しかも辛味は `not a taste`）です。\n\n#### 問2　［Slide 3：カプサイシンの効果の誤り検出］\n**答え**：④（D）\n**主ルール**：解法 R65｜本文の `TRPV1 induces stress`（ストレスを引き起こす）と真逆の記述（`make you feel less stress`）を見抜く\n**根拠**：第2段落 `TRPV1 induces stress`、第4段落 `similar to what happens when they experience stress or pain from an injury`。\n**解き方**：A（痛みを軽減＝第4段落）・B（筋肉へより多くのエネルギーを供給＝第5段落）・C（代謝促進＝第5段落）・E（食中毒減少＝第6段落）はすべて本文と一致します。一方、**D（ストレスを感じにくくする）**は「TRPV1がストレスを引き起こす（`induces stress`）」と矛盾するため、誤りの ④ が正答です。\n\n#### 問3　［Slide 4：短時間の大量摂取による悪影響（2つ選択）］\n**答え**：②・③（順不同）\n**主ルール**：読解 R15｜条件句（`When eating too many strong chili peppers in a short time`）に該当する症状だけを拾い、「触れた場合」の症状を切る\n**根拠**：第7段落 `People who have eaten several of the world\u0027s hottest chilis in a short time have reported experiencing upset stomachs, diarrhea, numb hands, and symptoms similar to a heart attack.`。\n**解き方**：\n- **② ○**：`upset stomachs`（胃の不調・胃痛）＝ `experience stomach pain`。\n- **③ ○**：`numb hands`（手のしびれ）＝ `lose feeling in your hands`。\n**選択肢を切る**：\n- ① ×：抗菌作用があり有害な細菌の増殖を遅らせる・止めるので逆です。\n- ④ ×：皮膚が焼けるような痛み（`burn a person\u0027s skin`）はゴーストペッパーに**触れた場合（`if they are touched`）**であり、「食べた場合」の条件から外れます（超精巧な引っ掛け！）。\n- ⑤ ×：鼻にツンと抜けるのはわさびの揮発成分です。\n\n#### 問4　［Slide 5：辛味耐性に関する推論］\n**答え**：③\n**主ルール**：読解 R20｜`repeated exposure`（繰り返しの摂取）により耐性が高まるという因果関係から一般化を導く\n**根拠**：第6段落 `have a tendency to use more chili peppers, and therefore, be more tolerant of spicier foods due to repeated exposure.`。\n**解き方**：繰り返し食べることで辛い食べ物への耐性が高まる（`more tolerant ... due to repeated exposure`）ことから、「唐辛子への耐性が低い人でも辛さに慣れることができる（`can get used to their heat`）」という ③ が正しく推論できます。\n**選択肢を切る**：①・②・④ は本文に根拠がない飛躍・混同（わさびは SHU 尺度外）。\n\n#### 問5　［Slide 6：プレゼンの締めくくり］\n**答え**：⑤\n**主ルール**：読解 R1｜本文全体の論調（注意点はあるが安全でさまざまな健康上の利点がある）に最も合う結びを選ぶ\n**根拠**：第4〜6段落の3つの健康上の利点（鎮痛・代謝・食中毒予防）＋最終段落 `Despite some negative side effects, spicy foods remain popular ... Remember, it is safe to consume spicy foods`。\n**解き方**：辛い食べ物を勧められたら「健康上の利点があることを思い出してね」と前向きにまとめる ⑤ が正答です。\n**選択肢を切る**：\n- ① ×：自信が高まる（`boost your confidence`）とは書かれていません。\n- ② ×：唐辛子の辛さは「一瞬（`only stays for a second`）」ではなく長く残ります（`lingering` / `within a few hours`）。\n- ③・④ ×：性格（`Personality`）や「わさび耐性の治療法」は本文に登場しません。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.36–37 対応）**\n【第1段落】チリチキンの中の赤いスパイスは彩りを添えるが、ひとかけら噛むだけで口が火がついたように燃えることがある。これを好む人もいれば痛みを避けたい人もいるが、同時にわさび付きの刺身は食べられる。ここから辛味とは何か、唐辛子とわさびの違いはどこから来るのかという疑問が生じる。\n【第2段落】甘味・塩味・酸味とは異なり、辛味は「味覚」ではない。唐辛子とわさびの刺激は異なる化合物に由来する。唐辛子の辛さはカプサイシンという重く油状の成分によるもので、TRPV1受容体を刺激してストレスを引き起こし「口が燃えている」と伝えるため、火のような感覚が長く残る。辛さの度合いはスコヴィル値（SHU）で測られ、ししとう（50〜200）からキャロライナ・リーパー（最大220万）まで幅広い。\n【第3段落】わさびは唐辛子ではなく根でありカプサイシンを含まないためスコヴィル尺度には載らないが、およそ1,000 SHU 相当に例えられる。唐辛子が苦手なわさび好きが多いのは、わさびの辛味成分の密度が低く気化しやすいため、食べた瞬間に鼻へ一気に辛味が抜けるからだ。\n【第4段落】唐辛子摂取には健康上の利点もある。カプサイシンは TRPV1 を活性化させるが、不思議なことに痛みを和らげる働きもある。長期的に唐辛子にさらされると TRPV1 が一時的に働かなくなり痛みが和らぐため、カプサイシン配合クリームは筋肉痛に有用かもしれない。\n【第5段落】もう一つの利点は代謝促進だ。90件の研究分析により辛い食事で食欲が抑えられることが判明した。心拍数を上げ、筋肉へより多くのエネルギーを送り、脂肪をエネルギーに変換するからだ。最近ワイオミング大学の科学者らはカプサイシン主成分の減量薬を開発した。\n【第6段落】唐辛子は食品の安全性にも結びつく。冷蔵外に置いた食品では微生物が増殖するが、カプサイシン等には抗菌作用があり増殖を抑えるため食品が長持ちし食中毒が減る。これが暑い地域の人々が唐辛子を多く使い、繰り返しの摂取で耐性が高くなり、冷蔵庫以前は寒冷地より食中毒が少なかった理由かもしれない。\n【第7・8段落】一方、高SHUの唐辛子を短時間に大量摂取すると、胃の不調・下痢・手のしびれ・心臓発作に似た症状が出ることがある。100万SHUのゴーストペッパーは触れるだけで皮膚が焼けることもある。幸い不快感は通常数時間で消える。辛い食べ物は安全に楽しめるが、料理に入れる量には気をつけた方がよいだろう。\n\n- **3-2. 構造確認**\nA1 ..., but 〈biting into even a small piece〉 (S) can make (V) a person\u0027s mouth (O) burn (C) (as if it were on fire). ※構文 R82｜使役動詞 make O V原形＋仮定法過去 as if S were\nC3 The reason [why some people cannot tolerate chili spice but can eat foods [flavored with wasabi]] (S) is (V) 〈that the spice compounds [in it] (S\u0027) are (V\u0027) low (C\u0027) (in density)〉 (C). ※問1直結の The reason ... is that 〜\nF4 This (S) may explain (V) 〈why people [in hot climates] (S\u0027) have (V\u0027) a tendency [to use more chili peppers], and (therefore), be more tolerant [of spicier foods] (due to repeated exposure)〉 (O). ※問4直結の間接疑問文 why S\u0027 V\u0027",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R15｜「食べた場合」と「触れた場合」の条件句を厳密に区別して④（fingers on fire）を切る精読テク\n- 既出として再登場させるルール：読解 R1・R20・R22、解法 R65、構文 R82\n- 紙面制作で注意する点：問3④の「ゴーストペッパーに触れた場合」トラップと、問2④の `induces stress` 逆転トラップは解説で大きく強調する。",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/5（冊子 p.36｜Chili Peppers 本文①：カプサイシンとわさび）",
+                              "src":  "assets/originals/2024-kyotsu-q6b/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/5（冊子 p.37｜Chili Peppers 本文②：健康効果と過剰摂取のリスク）",
+                              "src":  "assets/originals/2024-kyotsu-q6b/p32.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/5（冊子 p.38｜プレゼン用スライド 1〜6）",
+                              "src":  "assets/originals/2024-kyotsu-q6b/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/5（冊子 p.39｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-q6b/p34.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/5（冊子 p.40｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-q6b/p35.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-22T02:11:00.000Z",
+        "updatedAt":  "2026-12-22T02:17:54.380Z"
+    },
+    {
         "id":  "en-1797904663769",
         "title":  "2025共通テスト(追試) 第1問｜Arigato Stationery Supplies（文房具店のチラシ広告）",
         "category":  "長文読解",

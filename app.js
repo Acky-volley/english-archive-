@@ -168,7 +168,7 @@ class EnglishArchiveApp {
     if (!('speechSynthesis' in window)) return;
     const loadVoices = () => {
       this.availableVoices = window.speechSynthesis.getVoices() || [];
-      this.refreshVoiceSelectorsInDom(card);
+      this.refreshVoiceSelectorsInDom();
     };
     loadVoices();
     window.speechSynthesis.onvoiceschanged = loadVoices;

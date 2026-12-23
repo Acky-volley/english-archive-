@@ -1,5 +1,429 @@
 [
     {
+        "id":  "en-1798009592788",
+        "title":  "2023共通テスト 第1問A｜Performances for Friday（2つの観劇案内ハンドアウト比較）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "チラシ・告知",
+                     "比較・共通点"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R82",
+                      "A7"
+                  ],
+        "problem":  "You are studying in the US, and as an afternoon activity you need to choose one of two performances to go and see. Your teacher gives you this handout.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nPerformances for Friday\n\nPalace Theater — Together Wherever: A romantic play that will make you laugh and cry.\n- Starts at 2:00 p.m. (no breaks; 1 hour 45 minutes long → ends 3:45 p.m.)\n- Actors available to talk in the lobby after the performance\n- No food or drinks available\n- Free T-shirts for five lucky people\n\nGrand Theater — The Guitar Queen: A rock musical featuring colorful costumes.\n- Starts at 1:00 p.m. (3 hours long including two 15-minute breaks → ends 4:00 p.m.)\n- Opportunity to greet the cast in their costumes before the show starts\n- Light refreshments (snacks \u0026 drinks), original T-shirts, and other goods sold in the lobby\n\nInstructions: Which performance would you like to attend? Fill in the form below and hand it in to your teacher today. (Detachable bottom slip with checkboxes and Name line.)\n```\n\n**問1**　What are you told to do after reading the handout? [ 1 ]\n① Complete and hand in the bottom part.\n② Find out more about the performances.\n③ Talk to your teacher about your decision.\n④ Write your name and explain your choice.\n\n**問2**　Which is true about both performances? [ 2 ]\n① No drinks can be purchased before the show.\n② Some T-shirts will be given as gifts.\n③ They will finish at the same time.\n④ You can meet performers at the theaters.",
+        "answerList":  "- 問1 [1]：①\n- 問2 [2]：④",
+        "explanations":  "#### 問1　［配布資料を読んだ後の指示確認］\n**答え**：①\n**主ルール**：読解 R15｜`Fill in the form below and hand it in to your teacher today.` を `Complete and hand in the bottom part.` へ言い換える\n**根拠**：下部の Instructions `Fill in the form below and hand it in to your teacher today.`（ハサミの切り取り線の下にチェック欄と氏名欄がある）。\n**解き方**：下部の申込欄を記入して今日中に先生へ提出するよう指示されているため、① が正答です。\n**選択肢を切る**：②（さらに調べる）・③（先生と話し合う）・④（選択の理由を説明する：チェックと名前のみ）は指示にありません。\n\n#### 問2　［2公演の共通点］\n**答え**：④\n**主ルール**：解法 A7｜左右2列の箇条書きを突き合わせ、言い換え共通項（`Actors available to talk` ⇔ `greet the cast` → `meet performers`）を見抜く\n**根拠**：Palace Theater `Actors available to talk in the lobby after the performance`、Grand Theater `Opportunity to greet the cast in their costumes before the show starts`。\n**解き方**：終演後か開演前かの違いはあれど、どちらの劇場でも出演者（`Actors` / `cast`＝`performers`）に会えるため、④ が正答です。\n**選択肢を切る**：\n- ① ×：Grand Theater では軽食と飲み物がロビーで販売されています。\n- ② ×：Tシャツの無料プレゼントは Palace Theater のみ（Grand Theater は販売）。\n- ③ ×：終了時刻は Palace が **3:45 p.m.**（2:00＋1時間45分）、Grand が **4:00 p.m.**（1:00＋3時間）で異なります。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4 対応）**\n【パレス劇場『Together Wherever』】笑って泣ける恋愛劇。午後2時開演（休憩なし、上演時間1時間45分）。終演後ロビーで俳優と会話可。飲食物なし。幸運な5名に無料Tシャツ。\n【グランド劇場『The Guitar Queen』】カラフルな衣装のロックミュージカル。午後1時開演（15分休憩2回を含め計3時間）。開演前に衣装姿のキャストと挨拶できる機会あり。ロビーで軽食・飲料・オリジナルTシャツ等販売。\n【指示】どちらの公演に行きたいですか？下の欄に記入し、今日先生に提出してください。\n\n- **3-2. 構造確認**\nA1 A romantic play [that will make you laugh and cry]. ※構文 R82｜使役動詞 make O V原形\nB1 Opportunity [to greet the cast (in their costumes) (before the show starts)]. ※不定詞の形容詞的用法\nC1 Fill in (V) the form below (O) and hand (V) it (O) in (to your teacher) (today). ※句動詞 fill in / hand in",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（2つのプラン比較・条件照合）の直結演習\n- 導入・再登場ルール：読解 R15、解法 A7、構文 R82\n- 紙面制作の注意点：問2③の終了時刻（3:45 vs 4:00）と「including two 15-minute breaks（休憩を含めて3時間）」の正確な読解を強調する。",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜Performances for Friday ハンドアウト）",
+                              "src":  "assets/originals/2023-kyotsu-q1a/p05.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-q1a/p06.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:15:00.000Z",
+        "updatedAt":  "2026-12-23T07:06:32.767Z"
+    },
+    {
+        "id":  "en-1798009600076",
+        "title":  "2023共通テスト 第1問B｜GIS Intensive English Summer Camp（英語集中サマーキャンプ案内）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "ウェブサイト案内",
+                     "3コース比較"
+                 ],
+        "rules":  [
+                      "R15",
+                      "A7"
+                  ],
+        "problem":  "You are a senior high school student interested in improving your English during the summer vacation. You find a website for an intensive English summer camp run by an international school.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nGalley International School (GIS) — Intensive English Summer Camp\nProvided for senior high school students in Japan since 1989. Two weeks in an all-English environment!\nDates: August 1–14, 2023 | Location: Lake Kawaguchi Youth Lodge, Yamanashi | Cost: 120,000 yen (food \u0026 accommodation included; optional kayaking/canoeing extra).\n\nCourses Offered:\n- FOREST: Basic grammar, short speeches, pronunciation tips. Instructors have taught English for over 20 years in several countries. Final day: speech contest while all other campers listen.\n- MOUNTAIN: Group skit writing and performance in English. Instructors have worked at theater schools in New York City, London, and Sydney. Perform your skit for all campers on August 14.\n- SKY: Debating skills and critical thinking (advanced English level only). Instructors have coached debate teams in many countries, and some have published best-selling textbooks. Short debate in front of all other campers on the last day.\n\nApplication:\nStep 1: Fill in online application by May 20, 2023.\nStep 2: We contact you for an interview to assess your English ability and ask course preference.\nStep 3: You are assigned to a course.\n```\n\n**問1**　All GIS instructors have [ 3 ].\n① been in Japan since 1989\n② won international competitions\n③ worked in other countries\n④ written some popular books\n\n**問2**　On the last day of the camp, campers will [ 4 ].\n① assess each other\u0027s performances\n② compete to receive the best prize\n③ make presentations about the future\n④ show what they learned at the camp\n\n**問3**　What will happen after submitting your camp application? [ 5 ]\n① You will call the English instructors.\n② You will take a written English test.\n③ Your English level will be checked.\n④ Your English speech topic will be sent.",
+        "answerList":  "- 問1 [3]：③\n- 問2 [4]：④\n- 問3 [5]：③",
+        "explanations":  "#### 問1　［全コース講師陣の共通点］\n**答え**：③\n**主ルール**：解法 A7｜FOREST・MOUNTAIN・SKY の3コースすべてに共通する講師経歴を拾う\n**根拠**：FOREST `taught English for over 20 years in several countries`、MOUNTAIN `worked at theater schools in New York City, London, and Sydney`、SKY `been to many countries to coach debate teams`。\n**解き方**：全コースの講師に共通しているのは「他国で指導・勤務した経験がある（`worked in other countries`）」ことなので、③ が正答です。\n**選択肢を切る**：① ×（1989年からキャンプを実施しているのは GIS という学校自体）・② ×（国際大会優勝は記載なし）・④ ×（人気書籍の執筆は SKY の「一部（`some`）」のみ）。\n\n#### 問2　［最終日（8月14日）の全コース共通イベント］\n**答え**：④\n**主ルール**：解法 A7｜3コースの最終日（スピーチ大会・寸劇発表・ショートディベート）を1フレーズに抽象化する\n**根拠**：FOREST `take part in a speech contest while all the other campers listen`、MOUNTAIN `perform your skit for all the campers to enjoy on August 14`、SKY `do a short debate in front of all the other campers on the last day`。\n**解き方**：どのコースも他の参加者全員の前でキャンプの学習成果を披露するため、④（`show what they learned at the camp`）が正答です。\n**選択肢を切る**：①（相互評価なし）・②（コンテスト形式は FOREST のみ）・③（未来についての発表とは書かれていない）。\n\n#### 問3　［オンライン申込後の流れ（Step 2）］\n**答え**：③\n**主ルール**：読解 R15｜`set up an interview to assess your English ability` → `Your English level will be checked.` へ言い換える\n**根拠**：Application Step 2 `We\u0027ll contact you to set up an interview to assess your English ability and ask about your course preference.`。\n**解き方**：申込後に学校から連絡があり、英語力を評価（`assess`＝`checked`）する面接が行われるため、③ が正答です。\n**選択肢を切る**：① ×（連絡してくるのは学校側）・② ×（筆記試験ではなく面接 `interview`）・④ ×（スピーチ題材の送付は記載なし）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6–7 対応）**\nA1 ガレー・インターナショナルスクール（GIS）は1989年から日本の高校生向けに英語集中サマーキャンプを提供しています。2週間オールイングリッシュ環境で過ごしましょう！（日程：2023年8月1〜14日／場所：山梨県河口湖／費用：12万円・食費宿泊費込）\nB1 ◆FOREST：基礎文法・短いスピーチ・発音のコツを学ぶ。講師は複数国で20年以上の指導歴。最終日に全参加者の前でスピーチコンテスト。\nC1 ◆MOUNTAIN：グループで英語寸劇を作成・上演。講師はNY・ロンドン・シドニーの演劇学校出身。8月14日に全参加者の前で上演。\nD1 ◆SKY：ディベートと批判的思考を学ぶ（英語上級者限定）。講師は各国で指導経験があり一部はベストセラー教科書を執筆。最終日にショートディベート。\nE1 【申込】Step 1：5/20までにオンライン申込。Step 2：英語力評価と希望コース確認のため面接案内。Step 3：コース決定。\n\n- **3-2. 構造確認**\nC3 You (S) \u0027ll perform (V) your skit (O) (for all the campers to enjoy) (on August 14). ※不定詞の意味上の主語 for A to V\nD4 (Note: Only those [with an advanced level of English] (S) will be accepted (V).) ※those with 〜（〜を持つ人々）\nE2 We (S) \u0027ll contact (V) you (O) (to set up an interview [to assess your English ability and ask about your course preference]). ※問3の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（案内文・3コース比較）の直結演習\n- 導入・再登場ルール：読解 R15、解法 A7\n- 紙面制作の注意点：問1④（`some` を `All` にすり替える範囲拡大トラップ）と問3②（`interview` と `written test` のすり替え）を強調する。",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜GIS サマーキャンプ概要・3コース）",
+                              "src":  "assets/originals/2023-kyotsu-q1b/p07.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜申込手順・問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q1b/p08.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:14:00.000Z",
+        "updatedAt":  "2026-12-23T07:06:40.055Z"
+    },
+    {
+        "id":  "en-1798009607645",
+        "title":  "2023共通テスト 第2問A｜Navi 55 Smart Support Shoes（高機能シューズ広告と顧客レビュー）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "事実と意見",
+                     "製品広告・レビュー"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R57",
+                      "R77",
+                      "R82"
+                  ],
+        "problem":  "You want to buy a good pair of shoes as you walk a long way to school and often get sore feet. You are searching on a UK website and find this advertisement.\n（※原本レイアウトは「原本」タブの冊子 p.8–10 をご確認ください）\n\n```passage\nNavi 55 presents the new Smart Support shoe line\nStrong, long-lasting, reasonably priced; available in three colours and styles.\n\nSpecial Features: A built-in nano-chip connects to the iSupport app (smartphone, PC, tablet, smartwatch), collects foot data while worn, and automatically adjusts the shoe interior for personalised foot support, plus Route Memory.\n\nAdvantages:\n- Better Balance: Personalised support adjusts posture to keep feet, legs, and back free from pain.\n- Promotes Exercise: So comfortable you will want to walk regularly.\n- Route Memory: Records daily route, distance, and pace.\n- Route Options: View live location on your device, play audio directions automatically in earphones, or read directions on a smartwatch.\n\nCustomers\u0027 Comments:\n- I like the choices for getting directions, and prefer audio guidance to visual guidance.\n- I lost 2 kg in a month!\n- I love my pair now, but it took me several days to get used to them.\n- As they don\u0027t slip in the rain, I wear mine all year round.\n- They are so light and comfortable I even wear them when cycling.\n- Easy to get around! I don\u0027t need to worry about getting lost.\n- They look great. The app\u0027s basic features are easy to use, but I wouldn\u0027t pay for the optional advanced ones.\n```\n\n**問1**　According to the maker\u0027s statements, which best describes the new shoes? [ 6 ]\n① Cheap summer shoes　② High-tech everyday shoes　③ Light comfortable sports shoes　④ Stylish colourful cycling shoes\n\n**問2**　Which benefit offered by the shoes is most likely to appeal to you? [ 7 ]\n① Getting more regular exercise　② Having personalised foot support　③ Knowing how fast you walk　④ Looking cool wearing them\n\n**問3**　One **opinion** stated by a customer is that [ 8 ].\n① the app encourages fast walking\n② the app\u0027s free functions are user-friendly\n③ the shoes are good value for money\n④ the shoes increase your cycling speed\n\n**問4**　One customer\u0027s comment mentions using audio devices. Which benefit is this comment based on? [ 9 ]\n① Better Balance　② Promotes Exercise　③ Route Memory　④ Route Options\n\n**問5**　According to one customer\u0027s opinion, [ 10 ] is recommended.\n① allowing time to get accustomed to wearing the shoes\n② buying a watch to help you lose weight\n③ connecting to the app before putting the shoes on\n④ paying for the *iSupport* advanced features",
+        "answerList":  "- 問1 [6]：②\n- 問2 [7]：②\n- 問3 [8]：②\n- 問4 [9]：④\n- 問5 [10]：①",
+        "explanations":  "#### 問1　［メーカー説明に基づく靴の特徴］\n**答え**：②\n**主ルール**：読解 R15｜「メーカーの説明（maker\u0027s statements）」と「顧客コメント」の出典を厳密に区別する\n**根拠**：p.8 広告本体 `nano-chip`, `iSupport application`, `records your daily route`（ハイテクな日常使いの靴）。\n**解き方**：ナノチップとアプリ連携を備え、日常の歩行（`daily route`）に使う靴なので ②（`High-tech everyday shoes`）が正答です。\n**選択肢を切る**：①（夏用ではない）・③（`light` は顧客コメントの情報でメーカー説明にない）・④（サイクリングは顧客コメント）。\n\n#### 問2　［リード文の「あなたの悩み」に最も合う利点］\n**答え**：②\n**主ルール**：解法 R57｜冒頭設定（`walk a long way to school and often get sore feet`＝足が痛くなりやすい）に直結する利点を選ぶ\n**根拠**：リード文 `often get sore feet`、Better Balance `the personalised support helps keep feet, legs, and back free from pain.`。\n**解き方**：足の痛みを防ぐ「個別最適化された足サポート（`Having personalised foot support`）」の ② が正答です。\n\n#### 問3　［顧客の「意見（opinion）」の特定］\n**答え**：②\n**主ルール**：解法 R57｜顧客コメント最終行の `The app\u0027s basic features are easy to use, but I wouldn\u0027t pay for the optional advanced ones.` を正確に言い換える\n**根拠**：顧客コメント7番目 `The app\u0027s basic features are easy to use`（有料の高度なオプションと対比された基本機能＝無料機能 `free functions` が使いやすい `user-friendly`）。\n**解き方**：したがって ②（`the app\u0027s free functions are user-friendly`）が正答です。\n**選択肢を切る**：①（速歩を促すとは書いていない）・③（`reasonably priced` はメーカー側説明で顧客コメントにない）・④（自転車速度アップは記載なし）。\n\n#### 問4　［音声案内コメントの対応する利点］\n**答え**：④（Route Options）\n**主ルール**：読解 R15｜`prefer using audio guidance` を `have the directions play automatically in your earphones` がある項目と結ぶ\n**根拠**：Advantages の **Route Options** `have the directions play automatically in your earphones`。\n**解き方**：よって ④ が正答です。\n\n#### 問5　［顧客コメントから読み取れる推奨事項］\n**答え**：①\n**主ルール**：読解 R15｜`took me several days to get used to them` → `allowing time to get accustomed to wearing the shoes` の言い換えを押さえる\n**根拠**：顧客コメント3番目 `I love my pair now, but it took me several days to get used to them.`。\n**解き方**：履き慣れるまでに数日かかる（時間をかけるのが望ましい）と述べているため、① が正答です。\n**選択肢を切る**：②（時計で減量ではない）・③（靴を履いている間にデータ収集）・④（有料オプションには払いたくない `wouldn\u0027t pay` と真逆）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.8–9 対応）**\n【広告】Navi 55 新製品 Smart Support シューズ：丈夫で長持ち、手頃な価格、3色・3スタイル展開。内蔵ナノチップが iSupport アプリと連携し、履いている間に足の形を分析して靴内部を自動調整し個別サポートを提供。利点：①Better Balance（足・脚・腰の痛みを防止）②Promotes Exercise（快適で定期的な歩行を促進）③Route Memory（毎日のルート・距離・ペースを記録）④Route Options（現在地表示、イヤホン自動音声案内、スマートウォッチ表示）。\n【顧客コメント】①道案内の選択肢が良く視覚より音声案内派。②1か月で2kg痩せた！③今は大好きだが慣れるのに数日かかった。④雨で滑らず年中履いている。⑤軽くて快適で自転車にも履く。⑥道に迷わず移動が楽。⑦見た目最高。アプリ基本機能は使いやすいが有料の上級機能には払わないかな。\n\n- **3-2. 構造確認**\nA1 (Adjusting how you stand), the personalised support (S) helps (V) keep feet, legs, and back free from pain (O). ※構文 R77｜分詞構文＋keep O C（OをCに保つ）\nA2 (View your live location ...), have (V) the directions (O) play (C) (automatically in your earphones)... ※構文 R82｜使役動詞 have O V原形\nB3 I (S) love (V) my pair (O) (now), but it (仮S) took (V) me (O1) several days (O2) 〈to get used to them〉 (真S). ※it takes 人 時間 to V（問5の根拠）",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（広告＋顧客コメント・出典区別・事実と意見）の完全一致演習\n- 導入・再登場ルール：読解 R15、解法 R57、構文 R77・R82\n- 紙面制作の注意点：問1③・問3③は「広告文」と「顧客コメント」の出典を取り違えさせる共通テスト第2問の王道トラップとして強調する。",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/3（冊子 p.8｜Navi 55 広告・機能と利点）",
+                              "src":  "assets/originals/2023-kyotsu-q2a/p09.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/3（冊子 p.9｜顧客コメント・問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-q2a/p10.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/3（冊子 p.10｜問3〜問5）",
+                              "src":  "assets/originals/2023-kyotsu-q2a/p11.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:13:00.000Z",
+        "updatedAt":  "2026-12-23T07:06:47.622Z"
+    },
+    {
+        "id":  "en-1798009615393",
+        "title":  "2023共通テスト 第2問B｜Commuting Challenge（通学時間活用プロジェクト報告と生徒フィードバック）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "事実と意見",
+                     "レポート・コメント",
+                     "割合計算"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R70",
+                      "R82",
+                      "G10"
+                  ],
+        "problem":  "You are a member of the student council discussing a student project to help students use their time efficiently. You are reading a report written by an exchange student at another school in Japan.\n（※原本レイアウトは「原本」タブの冊子 p.11–13 をご確認ください）\n\n```passage\nCommuting Challenge\n\nMost students commute by bus or train and often play phone games or chat, though they could read or do homework instead. This activity aimed to help students use commuting time more effectively by completing a commuting activity chart from January 17th to February 17th. Of 300 participants, over two thirds were second-years, about a quarter were third-years, and only 15 were first-years. Why did so few first-years join? The feedback below suggests an answer:\n\nFeedback from participants:\n- Student HS: Got my highest score ever on an English vocabulary test; easy to set small goals on the way.\n- Student KF: My friend was sad she couldn\u0027t join because she lives nearby and walks to school; there should have been other ways to take part.\n- Student SS: My train is always crowded with no room to open a book or tablet; I used only audio materials, which weren\u0027t nearly enough.\n- Student JH: Keeping a study log made me realize how I used my time. Most of my first-year classmates didn\u0027t seem to know about this challenge.\n- Student MN: Spent most of the bus ride watching videos, helping me understand classes better; time flew.\n```\n\n**問1**　The aim of the Commuting Challenge was to help students to [ 11 ].\n① commute more quickly　② improve their test scores　③ manage English classes better　④ use their time better\n\n**問2**　One **fact** about the Commuting Challenge is that [ 12 ].\n① fewer than 10% of the participants were first-years\n② it was held for two months during the winter\n③ students had to use portable devices on buses\n④ the majority of participants travelled by train\n\n**問3**　From the feedback, [ 13 ] were activities reported by participants.\n- A: keeping study records / B: learning language / C: making notes on tablets / D: reading lesson notes on mobile phones\n① A and B　② A and C　③ A and D　④ B and C　⑤ B and D　⑥ C and D\n\n**問4**　One of the participants\u0027 **opinions** about the Commuting Challenge is that [ 14 ].\n① it could have included students who walk to school\n② the train was a good place to read books\n③ there were plenty of audio materials for studying\n④ watching videos for fun helped time pass quickly\n\n**問5**　The author\u0027s question is answered by [ 15 ].\n① HS　② JH　③ KF　④ MN　⑤ SS",
+        "answerList":  "- 問1 [11]：④\n- 問2 [12]：①\n- 問3 [13]：①\n- 問4 [14]：①\n- 問5 [15]：②",
+        "explanations":  "#### 問1　［企画の目的］\n**答え**：④\n**主ルール**：読解 R1｜`We started this activity to help students use their commuting time more effectively.` をそのまま選ぶ\n**根拠**：本文 `We started this activity to help students use their commuting time more effectively.`。\n**解き方**：通学時間をより有効活用すること（`use their time better`）が目的なので、④ が正答です。\n\n#### 問2　［企画に関する事実（Fact）の数値検証］\n**答え**：①\n**主ルール**：解法 G10｜母数（300人）と1年生（15人）から割合を暗算する（`15 ÷ 300 ＝ 5% ＜ 10%`）\n**根拠**：本文 `A total of 300 students participated ... only 15 first-years participated.`。\n**解き方**：1年生15人は全体300人の **5%** なので「10%未満（`fewer than 10%`）」という ① が事実として完全に正しい正答です。\n**選択肢を切る**：\n- ② ×：1月17日〜2月17日は「2か月」ではなく**1か月**です。\n- ③ ×：バスで携帯機器を使う義務（`had to`）はありません。\n- ④ ×：参加者の過半数が電車通学だったという内訳は書かれていません（バスまたは電車）。\n\n#### 問3　［フィードバックで報告された活動2つ］\n**答え**：①（A and B）\n**主ルール**：読解 R15｜`kept a study log` → `keeping study records`、`English vocabulary test` → `learning language` の言い換えを確認する\n**根拠**：JH `I kept a study log`（**A ○**）、HS `got the highest score ever in an English vocabulary test`（**B ○**）。\n**選択肢を切る**：C（SS は混雑でタブレットを開けなかった）・D（スマホで授業ノートを読む記述なし）。よって ① が正答です。\n\n#### 問4　［参加者の「意見（opinion）」］\n**答え**：①\n**主ルール**：解法 R57｜助動詞 `should have been`（〜があるべきだった）を含む KF の提案意見を拾う\n**根拠**：KF `My friend was sad because she couldn\u0027t participate. She lives nearby and walks to school. There should have been other ways to take part.`。\n**解き方**：徒歩通学の生徒も参加できる方法があるべきだった（`it could have included students who walk to school`）と主張する ① が正答です。\n**選択肢を切る**：② ×（SS は満員で本を開けない）・③ ×（音声教材は全然足りなかった `not nearly enough`）・④ ×（MN が見た動画は娯楽 `for fun` ではなく授業理解のため）。\n\n#### 問5　［筆者の疑問に答えているコメント］\n**答え**：②（JH）\n**主ルール**：読解 R15｜筆者の疑問文（`How come so few first-years participated?`）の理由を述べている生徒を特定する\n**根拠**：本文末尾 `How come so few first-years participated?`、JH `For some reason most of my first-year classmates didn\u0027t seem to know about this challenge.`（1年生のクラスメートのほとんどが企画を知らなかったようだ）。\n**解き方**：したがって ②（JH）が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.11 対応）**\nA1 ほとんどの生徒がバスか電車で通学し、スマホゲームや雑談をしていることが多いが、読書や宿題にも使えるはずだ。そこで通学時間をより有効活用するため1月17日〜2月17日に通学活動記録表を付ける企画を実施した。計300人が参加し、3分の2超が2年生、約4分の1が3年生、1年生はわずか15人だった。なぜ1年生がこれほど少なかったのか？以下の感想に答えがあるようだ。\n- **HS**：この企画のおかげで英単語テストで過去最高点を取った。通学中に小さな目標を立てやすかった。\n- **KF**：近所で徒歩通学の友人が参加できず悲しんでいた。他の参加方法もあるべきだった。\n- **SS**：電車がいつも満員で立ちっぱなしのため本もタブレットも開けない。音声教材だけ使ったが全然足りなかった。\n- **JH**：学習記録を付けて時間の使い方に気づいた。なぜか1年生のクラスメートのほとんどがこの企画を知らなかったようだ。\n- **MN**：バス時間のほとんどを動画視聴に使い授業の理解が深まった。時間があっという間だった。\n\n- **3-2. 構造確認**\nA5 How come so few first-years participated? ※How come S V?（なぜ〜なのか：問5のターゲット疑問文）\nKF3 There should have been other ways [to take part]. ※should have p.p.（〜であるべきだったのに：問4「意見」の根拠）\nJH1 I (S) kept (V) a study log (O), [, which made me realise 〈how I used my time〉]. ※構文 R70・R82｜非制限用法 which＋make O V原形",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（活動報告＋生徒フィードバック・事実と意見）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 R57・G10、構文 R70・R82\n- 紙面制作の注意点：問2①（15÷300＝5%＜10%）と②（1/17〜2/17＝1か月）の2つの数値検算を並べて示す。",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/3（冊子 p.11｜Commuting Challenge 報告・参加者フィードバック）",
+                              "src":  "assets/originals/2023-kyotsu-q2b/p12.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/3（冊子 p.12｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q2b/p13.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 3/3（冊子 p.13｜問4・問5）",
+                              "src":  "assets/originals/2023-kyotsu-q2b/p14.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:12:00.000Z",
+        "updatedAt":  "2026-12-23T07:06:55.375Z"
+    },
+    {
+        "id":  "en-1798009725722",
+        "title":  "2023共通テスト 第3問A｜Going camping? Read me!!!（キャンプ部ニュースレター・リュック詰め方図解）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "ニュースレター",
+                     "イラスト問題",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R22",
+                      "R82",
+                      "G10"
+                  ],
+        "problem":  "You are studying at Camberford University, Sydney. You are going on a class camping trip and are reading the camping club\u0027s newsletter to prepare.\n（※原本レイアウト・リュック詰め方イラスト①〜④は「原本」タブの冊子 p.14–15 をご確認ください）\n\n```passage\nGoing camping? Read me!!!\n\nHi, I\u0027m Kaitlyn, sharing two practical lessons from my recent club camping trip:\n\n1. Backpack packing: Divide your backpack into three main sections—put the heaviest items in the middle section for balance (food, cookware, and tent), frequently used daily necessities like clothes in the top section, and your sleeping bag at the bottom. Most good backpacks also have a \"brain\" (an additional top pouch) for small easy-to-reach items.\n\n2. Staying warm at night: Last year, despite sitting near the campfire and wearing extra layers of clothes in my tent, I was still freezing. A friend advised me to take off my outer layers and stuff them into my sleeping bag to fill up empty space—this stuffing method surprisingly kept me warm all night!\n```\n\n**問1**　If you take Kaitlyn\u0027s advice, how should you fill your backpack? [ 16 ]\n（原本 p.15 のリュック4段イラスト4択：brain / top / middle / bottom の中身）\n\n**問2**　According to Kaitlyn, [ 17 ] is the best method to stay warm all night.\n① avoiding going out of your tent\n② eating hot meals beside your campfire\n③ filling the gaps in your sleeping bag\n④ wearing all of your extra clothes",
+        "answerList":  "- 問1 [16]：②\n- 問2 [17]：③",
+        "explanations":  "#### 問1　［リュック4区画の詰め方イラスト選択］\n**答え**：②\n**主ルール**：解法 G10｜本文の4区画（brain / top / middle / bottom）と具体的な携行品を1対1で照合する\n**根拠**：第1段落 `putting your sleeping bag at the bottom; food, cookware and tent in the middle; and your clothes at the top. Most good backpacks come with a \"brain\" (an additional pouch) for small easy-to-reach items.`。\n**解き方**：上から順に、\n- **brain**（取り出しやすい小物）→ `first aid kit, map`\n- **top section**（衣類）→ `jackets, shirts, trousers`\n- **middle section**（食料・調理器具・テント）→ `food, plates, cups, tent`\n- **bottom section**（寝袋）→ `sleeping bag`\nとすべて一致している **②** が正答です。\n\n#### 問2　［一晩中暖かく過ごす最善の方法］\n**答え**：③\n**主ルール**：読解 R22｜譲歩 `Although I put on extra layers of clothes ..., I was still cold.` のあとの解決策（`stuff them into my sleeping bag to fill up some of the empty space`）を言い換える\n**根拠**：第2段落 `take off my outer layers and stuff them into my sleeping bag to fill up some of the empty space. This stuffing method ... surprisingly kept me warm all night!`。\n**解き方**：アウターを脱いで寝袋の隙間を埋めること（`filling the gaps in your sleeping bag`）が一晩中暖かさを保つ秘訣だったため、③ が正答です。\n**選択肢を切る**：④ ×（余分な服を全部着込んでも依然として寒かった `still cold` ため、逆転トラップに注意！）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.14 対応）**\nA1 こんにちは、ケイトリンです。最近のクラブのキャンプ旅行から2つの実践的な教訓を共有します。1つ目はリュックを3つの主要区画に分け、バランスを保つため最も重い物を中央に入れること。次に使用頻度の高い日用品を上段に。つまり寝袋を底、食料・調理器具・テントを中段、衣類を上段に入れます。良いリュックには取り出しやすい小物用の「ブレイン（追加ポーチ）」も付いています。\nB1 昨年、焚き火の近くに座っていたのにテントに戻ると凍えるほど寒く、寝る前に服を重ね着してもまだ寒かったのです。すると友人が「上着を脱いで寝袋の空きスペースに詰めるといい」と教えてくれました。この詰め込み法は驚きなことに一晩中私を暖かく保ってくれました！\n\n- **3-2. 構造確認**\nB3 (Although I (S\u0027) put on (V\u0027) extra layers of clothes (O\u0027) (before going to sleep)), I (S) was (V) still cold (C). ※問2④消去の直結文\nB4 (Then), my friend (S) told (V) me (O) to take off my outer layers and stuff them into my sleeping bag (to fill up some of the empty space) (C). ※構文 R82｜tell O to V",
+        "editorMemo":  "- 現行共テ対応：現行 第1問・第3問の補助演習（図解4択＋体験アドバイス）\n- 導入・再登場ルール：読解 R22、解法 G10、構文 R82\n- 紙面制作の注意点：問2④（厚着する）は常識で選ぶと間違う典型的な「本文の逆説的発見」問題として強調する。",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.14｜Kaitlyn のキャンプアドバイス記事・リュック構造図）",
+                              "src":  "assets/originals/2023-kyotsu-q3a/p15.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.15｜問1 リュック詰め方イラスト4択・問2）",
+                              "src":  "assets/originals/2023-kyotsu-q3a/p16.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:11:00.000Z",
+        "updatedAt":  "2026-12-23T07:08:45.702Z"
+    },
+    {
+        "id":  "en-1798009733704",
+        "title":  "2023共通テスト 第3問B｜Create Your Own \"Home Adventure\"（手作り脱出ゲーム体験ブログ・時系列並替）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "ブログ記事",
+                     "時系列並替",
+                     "手順読解"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R67",
+                      "R82"
+                  ],
+        "problem":  "Your English club will make an \"adventure room\" for the school festival. To get some ideas, you are reading a blog about a room a British man created.\n（※原本レイアウトは「原本」タブの冊子 p.16–18 をご確認ください）\n\n```passage\nCreate Your Own \"Home Adventure\"\nKey Steps: theme -\u003e storyline -\u003e puzzles -\u003e costumes\n\n1. Theme: Because my sons love Sherlock Holmes, I chose a detective mystery, rearranging furniture in our family room and adding old paintings and lamps I already owned to set the scene.\n2. Storyline: The Case of the Missing Chocolates—my children became \"detectives\" searching for clues to find the missing sweets.\n3. Puzzles \u0026 Costumes: Work backwards from the solution (e.g., hiding a 3-digit padlock code by underlining words in old books). Puzzles should get progressively harder near the goal. Next, I had the children wear costumes and gave my eldest son a magnifying glass; then they started searching for the first clue.\n4. Personal Final Task: Designed specifically for my family, the final challenge hid plastic stickers at the bottom of small cups filled with yogurt—which neither of my kids liked eating! They were totally focused and loved it so much we will do another next month.\n```\n\n**問1**　Put events ①–④ into the order in which they happened. `[ 18 ] → [ 19 ] → [ 20 ] → [ 21 ]`\n① The children ate food they are not fond of.\n② The children started the search for the sweets.\n③ The father decorated the living room in the house.\n④ The father gave his sons some clothes to wear.\n\n**問2**　If you follow the father\u0027s advice to create your own \"adventure room,\" you should [ 22 ].\n① concentrate on three-letter words\n② leave secret messages under the lamps\n③ make the challenges gradually harder\n④ practise acting like Sherlock Holmes\n\n**問3**　From this story, you understand that the father [ 23 ].\n① became focused on searching for the sweets\n② created an experience especially for his children\n③ had some trouble preparing the adventure game\n④ spent a lot of money decorating the room",
+        "answerList":  "- 問1 [18]→[21]：③→④→②→①\n- 問2 [22]：③\n- 問3 [23]：②",
+        "explanations":  "#### 問1　［準備〜実施の4出来事の時系列並替］\n**答え**：`[18]` ③ → `[19]` ④ → `[20]` ② → `[21]` ①\n**主ルール**：解法 R67｜本文の4ステップの流れ（部屋装飾→衣装着用→探索開始→最終課題）を順に追う\n**根拠**：\n1. **③**（居間の装飾）← 第2段落 `rearranged the furniture in our family room, and added some old paintings and lamps`\n2. **④**（息子たちに衣装を着せる）← 第4段落末尾 `I then had the children wear costumes.`\n3. **②**（お菓子探しの開始）← 第4段落最終文 `After that, the children started to search for the first clue.`\n4. **①**（苦手なヨーグルトを食べる）← 第5段落 `For the final task ... filled them with yogurt. ... Neither of my kids would eat yogurt`\n\n#### 問2　［父親のアドバイスに沿った制作ポイント］\n**答え**：③\n**主ルール**：読解 R15｜命令文の強調アドバイス `Remember that the puzzles should get progressively more difficult near the final goal.` を `make the challenges gradually harder` へ言い換える\n**根拠**：第4段落 `Remember that the puzzles should get progressively more difficult near the final goal.`。\n**解き方**：最終ゴールに近づくにつれて徐々に謎を難しくすべき（`progressively more difficult`＝`gradually harder`）とあるため、③ が正答です。\n**選択肢を切る**：① ×（3文字の単語ではなく3桁の暗証番号 `three-digit code`）・② ×（ランプの下に秘密メッセージではなく古い本に下線）・④ ×（シャーロック・ホームズ役は長男が自然になりきっただけ）。\n\n#### 問3　［物語全体からわかる父親の姿］\n**答え**：②\n**主ルール**：読解 R1｜`created one for my children`・`designed specifically for my family, so I made some of the challenges personal` を言い換える\n**根拠**：第1段落 `I created one for my children.`、第5段落 `designed specifically for my family, so I made some of the challenges personal.`。\n**解き方**：子どもたちの好み（シャーロック・ホームズ好き・ヨーグルト嫌い）に合わせて特別な体験を設計した ② が正答です。\n**選択肢を切る**：① ×（夢中でお菓子を探したのは子どもたち）・③ ×（準備に苦労したどころか `had tremendous fun` と楽しんだ）・④ ×（家にある古い絵画やランプ `I had` を使っており大金はかけていない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16–17 対応）**\nA1 昨年「アドベンチャールーム」を体験して楽しかったので、子どもたちのために自作した。作り方のコツを紹介する（テーマ→ストーリー→謎→衣装）。\nB1 まずテーマ決め。息子たちはシャーロック・ホームズの大ファンなので探偵ミステリーにし、家族部屋の家具を配置換えし、手持ちの古い絵やランプで雰囲気を作った。\nC1 次にストーリー。『消えたチョコレートの事件』とし、子どもたちは「探偵」として消えたお菓子の手がかりを探す。\nD1 第3段階は謎作り。ゴールから逆算するのがコツだ（3桁南京錠なら3桁コードの隠し方を考える）。古い本の複数ページに単語の下線を引いて謎の文を作るのが楽しかった。ゴールに近づくほど徐々に難しくするのがポイント。気分を盛り上げるため子どもに衣装を着せ、長男に虫眼鏡を渡すとすぐホームズになりきった。その後、最初のヒント探しが始まった。\nE1 家族専用に設計したので個人的な課題も入れた。最終課題は小カップの底にシールを貼りヨーグルトで満たすもの。2人ともヨーグルトを食べたがらないので本当に大変だった！子どもたちは完全に夢中になり大満足で、来月もまた開催する予定だ。\n\n- **3-2. 構造確認**\nD5 (Remember that) the puzzles (S) should get (V) progressively more difficult (C) (near the final goal). ※問2の直結文\nD6 (To get into the spirit), I (S) (then) had (V) the children (O) wear (C) costumes. ※構文 R82｜使役動詞 have O V原形\nE4 Neither of my kids (S) would eat (V) yogurt (O), so this (S\u0027) (truly) was (V\u0027) tough (C\u0027) (for them). ※意志の would（どうしても〜しようとしない）",
+        "editorMemo":  "- 現行共テ対応：現行 第3問（体験ブログ・時系列4連並替）の直結演習\n- 導入・再登場ルール：読解 R1・R15、解法 R67、構文 R82\n- 紙面制作の注意点：問2①の `three-digit`（3桁の数字）と `three-letter`（3文字の単語）のひっかけに注意喚起する。",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/3（冊子 p.16｜Home Adventure ブログ本文①・4ステップ図）",
+                              "src":  "assets/originals/2023-kyotsu-q3b/p17.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/3（冊子 p.17｜ブログ本文②・問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-q3b/p18.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 3/3（冊子 p.18｜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q3b/p19.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:10:00.000Z",
+        "updatedAt":  "2026-12-23T07:08:53.684Z"
+    },
+    {
+        "id":  "en-1798009741331",
+        "title":  "2023共通テスト 第4問｜Contextual Learning vs Spaced Learning（学習法2記事比較と実験グラフ）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "複数記事比較",
+                     "グラフ問題",
+                     "教育・学習法"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R22",
+                      "R57",
+                      "R70",
+                      "A7",
+                      "G10"
+                  ],
+        "problem":  "Your teacher has asked you to read two articles about effective ways to study. You will discuss what you learned in your next class.\n（※原本レイアウト・棒グラフは「原本」タブの冊子 p.20–23 をご確認ください）\n\n```passage\nArticle 1: How to Study Effectively: Contextual Learning! (Tim Oxford, Science Teacher)\nStruggling students typically memorize terms by repeatedly reading workbook blanks (e.g., \"Obsidian is igneous, dark, and glassy...\"), yet quickly forget, score poorly, and find this repetitive drilling dull and demotivating. Instead, Oxford tried \"contextual learning\" (building knowledge through hands-on experience): bringing a box of real rocks so students observed properties and identified rock names themselves. Though students retain this well, classes do not always have time for contextual learning, so students still rely on drills—leaving Oxford searching for better solutions.\n\nArticle 2: How to Make Repetitive Learning Effective (Cheng Lee, University Professor)\nLee agrees that Oxford\u0027s contextual learning is insightful and beneficial, but argues repetition can also work well if done right. What Oxford criticized is \"massed learning\" (reviewing repeatedly over a short span, where content feels familiar and gets less attention). By contrast, \"spaced learning\" reviews material over longer intervals: because memory fades slightly, students must work harder to recall, paying more attention (e.g., waiting three days before reviewing). In a study memorizing 50 animal names across four sessions, Group A studied at one-day intervals and Group B at one-week intervals; 28 days after the final session, the bar chart shows Group B recalled a much higher ratio (~88% vs ~55%). Though long intervals aren\u0027t always practical when cramming, massed learning is weak for long-term recall.\n```\n\n**問1**　Oxford believes that [ 24 ].\n① continuous drilling is boring\n② reading an explanation of terms is helpful\n③ students are not interested in science\n④ studying with a workbook leads to success\n\n**問2**　In the study discussed by Lee, students took a test [ 25 ] after their final session.\n① four weeks　② immediately　③ one day　④ one week\n\n**問3**　Lee introduces spaced learning, which involves studying at `[ 26 ]` intervals, in order to overcome the disadvantages of `[ 27 ]` learning that Oxford discussed.\n① contextual　② extended　③ fixed　④ irregular　⑤ massed　⑥ practical\n\n**問4**　Both writers agree that [ 28 ] is helpful for remembering new information.\n① experiential learning　② having proper rest　③ long-term attention　④ studying with workbooks\n\n**問5**　Which additional information would be the best to further support Lee\u0027s argument for spaced learning? [ 29 ]\n① The main factor that makes a science class attractive\n② The most effective length of intervals for spaced learning\n③ Whether students\u0027 workbooks include visuals or not\n④ Why Oxford\u0027s students could not memorize information well",
+        "answerList":  "- 問1 [24]：①\n- 問2 [25]：①\n- 問3 [26]：② ／ [27]：⑤\n- 問4 [28]：①\n- 問5 [29]：②",
+        "explanations":  "#### 問1　［Oxford の主張・見解］\n**答え**：①\n**主ルール**：読解 R15｜`this sort of repetitive learning is dull and demotivating` → `continuous drilling is boring` へ言い換える\n**根拠**：記事1 第1段落末尾 `Also, this sort of repetitive learning is dull and demotivating.`。\n**解き方**：ワークブックの反復丸暗記（`continuous drilling`）は退屈（`dull`＝`boring`）で意欲を削ぐと述べているため、① が正答です。\n\n#### 問2　［Lee の実験におけるテスト実施時期］\n**答え**：①（four weeks）\n**主ルール**：解法 G10｜単位変換（`28 days` ＝ **4週間 `four weeks`**）を瞬時に行う\n**根拠**：記事2 第3段落 `28 days after the last learning session, the average ratio of recalled names on a test was higher for the spaced learning group.`。\n**解き方**：最終学習セッションから28日後＝**4週間後（`four weeks`）**なので、① が正答です（学習間隔の `one day` / `one week` と混同しないこと！）。\n\n#### 問3　［Spaced learning と Massed learning の定義対比］\n**答え**：`[26]` ②（extended） ／ `[27]` ⑤（massed）\n**主ルール**：読解 R22｜記事2 第1段落の対比構造（`massed learning` ⇔ `spaced learning`＝`over longer intervals`）を正確に当てはめる\n**根拠**：記事2 第1段落 `the repetitive learning strategy he discussed, which is called \"massed learning,\" is not effective. There is another kind of repetitive learning called \"spaced learning,\" in which students memorize new information and then review it over longer intervals.`。\n**解き方**：`longer intervals`＝**② `extended` intervals**、Oxford が論じた非効率な集中反復学習＝**⑤ `massed` learning**。\n\n#### 問4　［2人の筆者の共通見解］\n**答え**：①（experiential learning）\n**主ルール**：解法 A7｜記事2冒頭の同意表現 `Mr. Oxford\u0027s thoughts on contextual learning were insightful. I agree that it can be beneficial.` と、記事1の定義 `constructed through students\u0027 own experiences` を結合する\n**根拠**：記事1 `In this kind of learning, new knowledge is constructed through students\u0027 own experiences.`、記事2 `Mr. Oxford\u0027s thoughts on contextual learning were insightful. I agree that it can be beneficial.`。\n**解き方**：両者とも「体験に基づく文脈学習（`contextual learning`＝`experiential learning`）」が記憶に有益だと同意しているため、① が正答です。\n\n#### 問5　［Lee の主張をさらに補強する追加情報］\n**答え**：②\n**主ルール**：解法 R57｜筆者の主張（分散学習の有効性）と残された課題（どれくらいの間隔が実践的・最適か）を見抜き、最も補強になるデータを選ぶ\n**根拠**：記事2 全体（3日空ける例、1日 vs 1週間間隔の実験、末尾で「長い間隔は実践的でない場合もある」と言及）。\n**解き方**：分散学習を実践に移すうえで「最も効果的な復習間隔の長さ（`The most effective length of intervals for spaced learning`）」のデータがあれば Lee の主張がさらに説得力を増すため、② が正答です。\n**選択肢を切る**：①（理科授業の魅力）・③（ワークブックの図の有無）・④（Oxford の生徒が覚えられなかった理由はすでに記事2第2段落で説明済み）。",
+        "structureGuide":  "- **3-1. 2記事全訳（原本冊子 p.20–21 対応）**\n【記事1：文脈学習（Tim Oxford・中学理科教師）】\nA1 勉強に苦戦する生徒の多くはワークブックの空欄を「黒曜石は火成岩で黒くガラス質…」と繰り返し唱えて覚えるが、すぐ忘れてテストで低得点を取り、この反復学習は退屈でやる気を削ぐ。\nB1 そこで生徒自身の体験から知識を構築する「文脈学習」を導入した。実物の岩石の箱を教室に持ち込み、観察した特徴から岩石名を特定させた。この体験で生徒は性質をずっと説明できるはずだが、常に文脈学習の時間を確保できず、生徒がドリルに頼らざるを得ないのが課題だ。\n\n【記事2：反復学習を効果的にする方法（Cheng Lee・大学教授）】\nC1 オックスフォード氏の文脈学習は有益だと同意するが、反復もやり方次第で効果的だ。彼が批判した短時間の集中反復は「集中学習（massed learning）」と呼ばれ非効率だが、長い間隔を空けて復習する「分散学習（spaced learning）」なら効果が高い。\nD1 間隔が短いと内容に目新しさがなく注意が向かないが、間隔を空けると記憶が薄れるため思い出そうとより強い注意を払う（例：3日空けて復習）。\nE1 動物名50語を4回学ぶ実験では、1日間隔のA群より1週間間隔のB群の方が、最終回から28日後のテストでの平均再生率がはるかに高かった（約88%対約55%）。短期間で多くを学ぶ必要がある場合もあるが、長期記憶には集中学習は不向きだ。\n\n- **3-2. 構造確認**\nA3 These students (S) would feel (V) (as if they had learned the information), but would (quickly) forget (V) it (O)... ※仮定法過去完了 as if S had p.p.\nC4 There is (V) another kind of repetitive learning [called \"spaced learning,\"] (S), [in which students memorize new information and then review it over longer intervals]. ※構文 R70｜前置詞＋関係代名詞 in which\nE3 (As the figure to the right shows), (28 days after the last learning session), the average ratio [of recalled names on a test] (S) was (V) higher (C) (for the spaced learning group). ※問2（28 days＝four weeks）の直結文",
+        "editorMemo":  "- 現行共テ対応：現行 第5問・第8問（2人の意見・主張の比較＋棒グラフ＋追加根拠選択）の超良質な演習！\n- 導入・再登場ルール：読解 R15・R22、解法 R57・A7・G10、構文 R70\n- 紙面制作の注意点：問2の `28 days` → `four weeks` の単位変換と、問5（主張をさらに補強する追加情報の選択）の思考手順は現行第8問対策にも直結することを明記する。",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/4（冊子 p.20｜記事1：Tim Oxford「Contextual Learning!」）",
+                              "src":  "assets/originals/2023-kyotsu-q4/p21.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/4（冊子 p.21｜記事2：Cheng Lee「Spaced Learning」＋棒グラフ）",
+                              "src":  "assets/originals/2023-kyotsu-q4/p22.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/4（冊子 p.22｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q4/p23.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/4（冊子 p.23｜問4・問5）",
+                              "src":  "assets/originals/2023-kyotsu-q4/p24.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:09:00.000Z",
+        "updatedAt":  "2026-12-23T07:09:01.313Z"
+    },
+    {
+        "id":  "en-1798009748748",
+        "title":  "2023共通テスト 第5問｜Lessons from Table Tennis（卓球から学んだ対人スキル・成長物語文）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "物語文・エッセイ",
+                     "時系列並替",
+                     "教訓・心理読解"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R67"
+                  ],
+        "problem":  "Your English teacher has told everyone in your class to find an inspirational story and present it to a discussion group, using notes. You have found a story written by a high school student in the UK.\n（※原本レイアウトは「原本」タブの冊子 p.24–28 をご確認ください）\n\n```passage\nLessons from Table Tennis (Ben Carter)\n\nIn middle school I loved football and was a top scorer, yet struggled to get along with teammates because communication was not my strong point. After moving to a new town, I joined the school table tennis club coached by Mr Trent—honestly because I thought playing individually would be easier.\n\nAt first I kept losing and went straight home without talking. One day Mr Trent told me: \"You also need to study your opponent\u0027s moves and adjust your play accordingly. Remember, your opponent is a person, not a ball.\" Modifying my style paid off: I became a star player, yet my conversations with classmates still fizzled out.\n\nTalking with my older brother Patrick—one of the few people I communicated well with—I explained I loved analyzing opponents\u0027 moves and making instant decisions. Patrick remarked, \"That sounds like the kind of skill we use when we communicate.\"\n\nSoon after, I won a silver medal in a tournament. When classmate George ran over suggesting a celebration party, I blurted out, \"I can\u0027t. I\u0027ve got practice,\" hurting him. Reflecting on why he felt hurt, I realized he was simply being kind—and Patrick\u0027s words clicked: without attempting to grasp another\u0027s intention, I wouldn\u0027t know how to respond. Now I feel more confident communicating and will help coordinate next year\u0027s inter-school league.\n```\n\n**Your notes**: Started table tennis because he `[ 30 ]`. / Patrick: Ben\u0027s brother, who `[ 31 ]`. / Influential events: Began playing table tennis → `[ 32 ] → [ 33 ] → [ 34 ] → [ 35 ]` / What Ben realised after George: He should have `[ 36 ]`. / What we can learn: `[ 37 ]`, `[ 38 ]`.\n\n**問1**　Choose the best option for `[ 30 ]`.\n① believed it would help him communicate\n② hoped to become popular at school\n③ thought he could win games easily\n④ wanted to avoid playing a team sport\n\n**問2**　Choose the best option for `[ 31 ]`.\n① asked him what he enjoyed about communication\n② encouraged him to be more confident\n③ helped him learn the social skills he needed\n④ told him what he should have said to his school friends\n\n**問3**　Choose **four** of ①–⑤ and rearrange them in order. `[ 32 ] → [ 33 ] → [ 34 ] → [ 35 ]`\n① Became a table tennis champion\n② Discussed with his teacher how to play well\n③ Refused a party in his honour\n④ Started to study his opponents\n⑤ Talked to his brother about table tennis\n\n**問4**　Choose the best option for `[ 36 ]`.\n① asked his friend questions to find out more about his motivation\n② invited Mr Trent and other classmates to the party to show appreciation\n③ tried to understand his friend\u0027s point of view to act appropriately\n④ worked hard to be a better team player for successful communication\n\n**問5**　Choose the best two options for `[ 37 ]` and `[ 38 ]`. (Order does not matter.)\n① Advice from people around us can help us change.\n② Confidence is important for being a good communicator.\n③ It is important to make our intentions clear to our friends.\n④ The support that teammates provide one another is helpful.\n⑤ We can apply what we learn from one thing to another.",
+        "answerList":  "- 問1 [30]：④\n- 問2 [31]：③\n- 問3 [32]→[35]：②→④→⑤→③\n- 問4 [36]：③\n- 問5 [37]・[38]：①・⑤（順不同）",
+        "explanations":  "#### 問1　［卓球を始めた理由］\n**答え**：④\n**主ルール**：読解 R15｜`thought it would be easier for me to play individually` を直前のサッカー（チーム競技）との対比で `wanted to avoid playing a team sport` に言い換える\n**根拠**：第2–3段落 `should be more of a team player ... To be honest, I chose table tennis because I thought it would be easier for me to play individually.`。\n**解き方**：チーム競技での協調が苦手で個人競技の方が楽だと思ったため、④ が正答です。\n\n#### 問2　［兄 Patrick の役割］\n**答え**：③\n**主ルール**：読解 R20｜兄の一言（`That sounds like the kind of skill we use when we communicate.`）が後の気づきと成長につながった役割を要約する\n**根拠**：第6段落 Patrick の助言＋第8段落 `At that moment Patrick\u0027s words made sense.`＋最終段落のコミュニケーション力向上。\n**解き方**：Ben に必要な対人スキル（`social skills`）を身につけるきっかけを与えた ③ が正答です。\n**選択肢を切る**：① ×（兄が尋ねたのは卓球の楽しさ）・④ ×（ジョージに何と言うべきだったか考えたのは Ben 本人）。\n\n#### 問3　［4出来事の時系列並替］\n**答え**：`[32]` ② → `[33]` ④ → `[34]` ⑤ → `[35]` ③（不要：①）\n**主ルール**：解法 R67｜本文の出来事順を追い、事実誤認の1選択肢（① 優勝 ≠ 銀メダル）を除外する\n**根拠**：\n1. **②**（トレント先生と上達法を話す：第4段落）\n2. **④**（相手の動きを研究し始める：第5段落）\n3. **⑤**（兄パトリックと卓球について話す：第6段落）\n4. **③**（お祝いパーティーを断る：第7段落）\n- 不要な **①**：獲得したのは「銀メダル（`silver medal`）」であり、チャンピオン（優勝）ではありません！\n\n#### 問4　［George との会話後の気づき］\n**答え**：③\n**主ルール**：読解 R15｜`Without attempting to grasp someone\u0027s intention, I wouldn\u0027t know how to respond.` を `tried to understand his friend\u0027s point of view to act appropriately` に言い換える\n**根拠**：第8段落 `realised that he was just being kind. ... Without attempting to grasp someone\u0027s intention, I wouldn\u0027t know how to respond.`。\n**解き方**：相手の立場・意図を理解して適切に振る舞うべきだったと悟った ③ が正答です。\n\n#### 問5　［物語から学べる教訓2つ］\n**答え**：①・⑤（順不同）\n**主ルール**：読解 R1｜物語全体の構造（先生と兄の助言→変化、卓球で得た相手観察スキル→対人コミュニケーションへ応用）を2つの教訓として抽出する\n**根拠**：\n- **① ○**：Mr Trent と Patrick の助言が Ben を変えた（`Advice from people around us can help us change.`）。\n- **⑤ ○**：卓球で培った「相手を読んで即応する力」を人間関係に応用した（`We can apply what we learn from one thing to another.`）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.24–25 対応）**\nA1 バックハンドに雷のような速さで球が飛んできて反応できず敗北。卓球を始めた最初の数か月はこんな調子だったが、今はこの競技が単なる選手としての成長以上のものを教えてくれたとわかる。\nB1 中学時代はサッカーの得点王だったがチームメイトとうまくいかず、コミュニケーションが苦手だった。引っ越し先の新しい学校で、個人競技の方が楽だと思いトレント先生の卓球部に入った。\nC1 負け続けて無口に帰る日々だったが、先生に「相手の動きを研究してプレーを調整しろ。相手はボールではなく人間だ」と言われ深く心に残った。プレースタイルを工夫してスター選手になったが、クラスメイトとの会話は依然続かなかった。\nD1 よく話せる兄パトリックに卓球の楽しさは「相手の動きを分析し次の一手を瞬時に決めること」だと語ると、兄は「それって僕らがコミュニケーションで使うスキルと同じだね」と言った。\nE1 間もなく大会で銀メダルを獲得し、クラスメイトのジョージが「お祝いパーティーしよう！」と駆け寄ってきた。反射的に「無理、練習がある」と断ってしまい彼を傷つけた。なぜ傷ついたのか考え抜き、彼は親切にしてくれただけだと気づいた瞬間、兄の言葉が腑に落ちた。相手の意図をつかもうとしなければ適切に応答できないのだ。\nF1 今は以前よりコミュニケーションに自信がつき、来年は仲間と他校との卓球リーグを企画する予定だ。\n\n- **3-2. 構造確認**\nA4 ..., but I (S) (now) know (V) 〈that the sport (S\u0027) taught (V\u0027) me (O1) more [than simply how to be a better athlete] (O2)〉 (O). ※物語全体の主題文\nE6 (If I\u0027d said, \"Great idea...\"), (then) (maybe) the outcome (S) would have been (V) better (C). ※仮定法過去完了（もし〜と言っていたら結果は良かっただろうに）\nE8 (Without attempting to grasp someone\u0027s intention), I (S) wouldn\u0027t know (V) 〈how to respond〉 (O). ※問4の直結根拠（Without 〜ing＝もし〜しなければ）",
+        "editorMemo":  "- 現行共テ対応：現行 第6問（長編物語文・時系列4連並替・心理変化と教訓）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15・R20、解法 R67\n- 紙面制作の注意点：問3①の「銀メダル（silver medal）≠ チャンピオン（champion）」は共通テスト物語文の超定番引っ掛けとして強調する。",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/5（冊子 p.24｜Lessons from Table Tennis 本文①）",
+                              "src":  "assets/originals/2023-kyotsu-q5/p25.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/5（冊子 p.25｜Lessons from Table Tennis 本文②）",
+                              "src":  "assets/originals/2023-kyotsu-q5/p26.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/5（冊子 p.26｜発表ノート）",
+                              "src":  "assets/originals/2023-kyotsu-q5/p27.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/5（冊子 p.27｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q5/p28.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 5/5（冊子 p.28｜問4・問5）",
+                              "src":  "assets/originals/2023-kyotsu-q5/p29.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:08:00.000Z",
+        "updatedAt":  "2026-12-23T07:09:08.729Z"
+    },
+    {
+        "id":  "en-1798009756956",
+        "title":  "2023共通テスト 第6問A｜Collecting（収集行動の心理・統計データと未来のコレクション）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "社会・心理説明文",
+                     "発表ノート完成",
+                     "割合言い換え"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R70",
+                      "R82",
+                      "G10"
+                  ],
+        "problem":  "You are in a discussion group in school. You have been asked to summarize the following article. You will speak about it, using only notes.\n（※原本レイアウトは「原本」タブの冊子 p.30–34 をご確認ください）\n\n```passage\nCollecting\n\nCollecting has existed across cultures and ages since early times. For example, Ms. A bought an unusual painting for a few dollars at a yard sale (where people sell unwanted items) and built a modest art collection worth more than she paid—showing \"One person\u0027s trash can be another person\u0027s treasure.\"\n\nA 1988 analysis of 80 years of studies found about 90% of children under 10 collect something, and researchers agree roughly one third of adults maintain collecting. Emotional motivations include keeping memories (greeting cards, dried flowers from special events, seashells, old photos), connecting to youth (baseball cards, comics, dolls), or attachment to history (documents, autographs).\n\nSocial motivations include sharing/trading pins to make friends or gaining fame (Guinness World Records: Harry Sperl\u0027s 3,724 hamburger items; Liu Fuchang\u0027s 11,087 playing card sets). Pleasure is another motivation (paintings, vinyl records for enjoyment), whereas others collect specifically as an investment—such as unopened \"mint condition\" classic games worth a lot for financial security.\n\nAlthough reasons for collecting will likely remain unchanged, technology removes physical constraints, enabling vast digital libraries of music and art unimaginable 30 years ago—raising the question of what form and scale future collections will take.\n```\n\n**Your notes**: Yard sale story tells us `[ 39 ]`. / Facts: `[ 40 ]` + Guinness World Records / Various reasons mentioned: `[ 41 ]`, `[ 42 ]`, interest in history, childhood excitement, becoming famous, sharing, etc. / Collections in the future: `[ 43 ]`.\n\n**問1**　Choose the best option for `[ 39 ]`.\n① a great place for people to sell things to collectors at a high price is a yard sale\n② people can evaluate items incorrectly and end up paying too much money for junk\n③ something not important to one person may be of value to someone else\n④ things once collected and thrown in another person\u0027s yard may be valuable to others\n\n**問2**　Choose the best option for `[ 40 ]`.\n① About two thirds of children do not collect ordinary things.\n② Almost one third of adults start collecting things for pleasure.\n③ Approximately 10% of kids have collections similar to their friends.\n④ Roughly 30% of people keep collecting into adulthood.\n\n**問3**　Choose the best options for `[ 41 ]` and `[ 42 ]`. (Order does not matter.)\n① desire to advance technology\n② fear of missing unexpected opportunities\n③ filling a sense of emptiness\n④ reminder of precious events\n⑤ reusing objects for the future\n⑥ seeking some sort of profit\n\n**問4**　Choose the best option for `[ 43 ]`.\n① Collections will likely continue to change in size and shape.\n② Collectors of mint-condition games will have more digital copies of them.\n③ People who have lost their passion for collecting will start again.\n④ Reasons for collecting will change because of advances in technology.",
+        "answerList":  "- 問1 [39]：③\n- 問2 [40]：④\n- 問3 [41]・[42]：④・⑥（順不同）\n- 問4 [43]：①",
+        "explanations":  "#### 問1　［ヤードセールの話が示す教訓］\n**答え**：③\n**主ルール**：読解 R15｜ことわざ `One person\u0027s trash can be another person\u0027s treasure.` をそのまま平易な英語に言い換える\n**根拠**：第1段落 `At yard sales, people sell unwanted things ... One person\u0027s trash can be another person\u0027s treasure.`。\n**解き方**：「ある人にとってのゴミ（重要でない物）が、別の人にとっては宝（価値ある物）になり得る」＝ ③（`something not important to one person may be of value to someone else`）が正答です。\n\n#### 問2　［収集に関する統計事実（Facts）］\n**答え**：④\n**主ルール**：解法 G10｜分数表現 `approximately one third`（約3分の1 ≒ 約33%）を `Roughly 30%` に変換して照合する\n**根拠**：第2段落 `Researchers in the field generally agree that approximately one third of adults maintain this behavior.`。\n**解き方**：約3分の1（およそ30%）の人が大人になっても収集を続ける（`maintain this behavior`＝`keep collecting into adulthood`）という ④ が正答です。\n**選択肢を切る**：① ×（10歳未満の約90%が収集）・② ×（楽しみのために「新しく始める」のではなく「維持する」）・③ ×（10%は収集しない子どもであり友達と似ている割合ではない）。\n\n#### 問3　［本文に挙げられた収集動機2つ］\n**答え**：④・⑥（順不同）\n**主ルール**：読解 R15｜感情動機（特別な出来事の記憶）と経済動機（投資・利益）を具体例から言い換える\n**根拠**：\n- **④ ○**（`reminder of precious events`）：第2段落 `dried flowers from special events, seashells from a day at the beach, old photos`\n- **⑥ ○**（`seeking some sort of profit`）：第4段落 `others collect objects specifically as an investment. ... make the game worth a lot. Owning various valuable \"collector\u0027s items\" could ensure some financial security.`\n\n#### 問4　［未来のコレクションに関する記述］\n**答え**：①\n**主ルール**：読解 R1｜最終段落の `the form and scale that the next generation\u0027s collections will take` を `size and shape` に言い換える\n**根拠**：最終段落 `Although the reasons why people keep things will likely remain the same, advances in technology will have an influence on collections. ... Can you even imagine the form and scale that the next generation\u0027s collections will take?`。\n**解き方**：技術進歩によりコレクションの規模（`scale`＝`size`）と形態（`form`＝`shape`）は今後も変化し続ける可能性が高い、という ① が正答です。\n**選択肢を切る**：④ ×（収集の「理由」は同じまま `remain the same` と明言されており真逆！）。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.30–32 対応）**\n【第1段落】収集は太古よりあらゆる文化・年齢層に存在する。たとえばAさんは家の前で不要品を売るヤードセールで数ドルの珍しい絵を買い、元値以上の価値があり得る小さな美術コレクションを築いた。「ある人のゴミは別の人の宝」である。\n【第2段落】1988年の分析によると10歳未満の子どもの約90%が何かを収集し、研究者は大人の約3分の1がこの行動を維持することに同意している。主な理由は感情面で、特別な出来事の押し花・貝殻・写真などの思い出、幼少期への愛着、歴史的文書や著名人のサインへの関心がある。\n【第3段落】社会的理由もある。ピンバッジを交換して友達を作ったり、ギネス世界記録保持者（ドイツのハリー・シュペール氏のハンバーガー関連3,724点、中国の劉氏のトランプ11,087組）のように名声を得たりする人もいる。\n【第4段落】最も分かりやすい動機は純粋な楽しみ（絵画やレコード鑑賞）だが、投資目的のコレクターもいる。無料でダウンロードできる名作ゲームでも、未開封の「新品同様（mint condition）」なら高額になり経済的安心につながる。\n【第5段落】収集の理由は今後も変わらないだろうが、技術進歩が物理的制約を取り除き、30年前には想像できなかった膨大なデジタル音楽・美術ライブラリが可能になった。次世代のコレクションがどんな形と規模をとるか想像できるだろうか？\n\n- **3-2. 構造確認**\nA7 ..., and she (S) (now) has (V) a modest collection of artwork (O), [some of which may be worth more than she paid]. ※構文 R70｜数量詞＋of＋関係代名詞 which\nD4 (While it is possible to download certain classic games for free), 〈having the same game unopened in its original packaging, in \"mint condition,\"〉 (S) can make (V) the game (O) worth a lot (C). ※構文 R82｜make O C\nE2 (Although the reasons [why people keep things] (S\u0027) will (likely) remain (V\u0027) the same (C\u0027)), advances [in technology] (S) will have (V) an influence (O) (on collections). ※問4④消去の直結文",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（社会・心理学系説明文＋発表ノート完成）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 G10（one third→roughly 30%）、構文 R70・R82\n- 紙面制作の注意点：問4の `form and scale` → `size and shape` と、`reasons ... remain the same` による④消去を対比で示す。",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/5（冊子 p.30｜Collecting 本文①：ヤードセール・統計・感情動機）",
+                              "src":  "assets/originals/2023-kyotsu-q6a/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/5（冊子 p.31｜Collecting 本文②：社会的動機・ギネス・楽しみと投資）",
+                              "src":  "assets/originals/2023-kyotsu-q6a/p32.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/5（冊子 p.32｜Collecting 本文③：未来のデジタルコレクション）",
+                              "src":  "assets/originals/2023-kyotsu-q6a/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/5（冊子 p.33｜発表ノート）",
+                              "src":  "assets/originals/2023-kyotsu-q6a/p34.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 5/5（冊子 p.34｜問1〜問4）",
+                              "src":  "assets/originals/2023-kyotsu-q6a/p35.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:07:00.000Z",
+        "updatedAt":  "2026-12-23T07:09:16.934Z"
+    },
+    {
+        "id":  "en-1798009764489",
+        "title":  "2023共通テスト 第6問B｜Tardigrades: Earth\u0027s Ultimate Survivors（クマムシの極限生存と消化器官図解）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "本試",
+                     "科学・生物説明文",
+                     "スライド完成",
+                     "構造図ラベル"
+                 ],
+        "rules":  [
+                      "R65",
+                      "R71",
+                      "R84",
+                      "G10"
+                  ],
+        "problem":  "You are in a student group preparing for an international science presentation contest. You are using the following passage to create your part of the presentation on extraordinary creatures.\n（※原本レイアウト・消化器官イラスト A〜E は「原本」タブの冊子 p.35–39 をご確認ください）\n\n```passage\nTardigrades: Earth\u0027s Ultimate Survivors\n\nTougher than the Bactrian camel (50°C) or Arctic fox (-58°C), microscopic tardigrades (water bears, 0.1–1.5 mm long) live almost everywhere—from 6,000 m mountains to 4,600 m below sea level, under ice, in hot springs, and even deserts without rain for 25 years. When water dries up, they lose all but 3% of body water, slow metabolism to 0.01% of normal, and enter a deep-sleep state called \"tun,\" surviving -272°C to 151°C and reviving immediately once soaked in water.\n\nOn Earth for ~540 million years, tardigrades can even survive space: in 2007, European researchers sent living tardigrades outside a rocket for 10 days and were surprised 68% survived X-rays and UV radiation 1,000 times stronger than on Earth. In 2019, an Israeli spacecraft crashed on the moon, spilling thousands of tun-state tardigrades onto its surface—whether they remain alive is unknown because no one has gone to collect them, which is a pity.\n\nAnatomy \u0026 Digestion: Shaped like a short cucumber with four short legs on each side (8 legs total); some have sticky pads, others have claws (16 known claw variations). Not all species have eyes (primitive 5-cell eyes). Plant-eaters have a shark-like ventral mouth; creature-eaters have a tuna-like terminal mouth. Instead of teeth, they have two sharp needles called stylets to pierce cells and suck contents. The mouth leads to the pharynx (throat), where digestive juices from the salivary gland (located above the pharynx) mix with food; next, the esophagus transports food to the middle gut (digestion/absorption), and leftovers exit through the anus.\n```\n\n**問1**　Which should you **not** include in Slide 1 (Basic Information `[ 44 ]`)?\n① eight short legs　② either blind or sighted　③ plant-eating or creature-eating　④ sixteen different types of feet　⑤ two stylets rather than teeth\n\n**問2**　Select two features for Slide 3 (Secrets to Survival `[ 45 ]・[ 46 ]`, order does not matter).\n① In dry conditions, their metabolism drops to less than one percent of normal.\n② Tardigrades in a state of tun are able to survive in temperatures exceeding 151°C.\n③ The state of tun will cease when the water in a tardigrade\u0027s body is above 0.01%.\n④ Their shark-like mouths allow them to more easily eat other creatures.\n⑤ They have an ability to withstand extreme levels of radiation.\n\n**問3**　Complete the missing labels (A)–(E) on the Digestive Systems illustration (`[ 47 ]`).\n① (A) Esophagus / (B) Pharynx / (C) Middle gut / (D) Stylets / (E) Salivary gland\n② (A) Pharynx / (B) Stylets / (C) Salivary gland / (D) Esophagus / (E) Middle gut\n③ (A) Salivary gland / (B) Esophagus / (C) Middle gut / (D) Stylets / (E) Pharynx\n④ (A) Salivary gland / (B) Middle gut / (C) Stylets / (D) Esophagus / (E) Pharynx\n⑤ (A) Stylets / (B) Salivary gland / (C) Pharynx / (D) Middle gut / (E) Esophagus\n\n**問4**　Best statement for Slide 5 (Final Statement `[ 48 ]`):\n① For thousands of years, tardigrades have survived some of the harshest conditions on earth and in space. They will live longer than humankind.\n② Tardigrades are from space and can live in temperatures exceeding the limits of the Arctic fox and Bactrian camel, so they are surely stronger than human beings.\n③ Tardigrades are, without a doubt, the toughest creatures on earth. They can survive on the top of mountains; at the bottom of the sea; in the waters of hot springs; and they can also thrive on the moon.\n④ Tardigrades have survived some of the harshest conditions on earth, and at least one trip into space. This remarkable creature might outlive the human species.\n\n**問5**　What can be inferred about sending tardigrades into space? `[ 49 ]`\n① Finding out whether the tardigrades can survive in space was never thought to be important.\n② Tardigrades, along with other creatures that have been on earth for millions of years, can withstand X-rays and ultraviolet radiation.\n③ The Israeli researchers did not expect so many tardigrades to survive the harsh environment of space.\n④ The reason why no one has been to see if tardigrades can survive on the moon\u0027s surface attracted the author\u0027s attention.",
+        "answerList":  "- 問1 [44]：④\n- 問2 [45]・[46]：①・⑤（順不同）\n- 問3 [47]：③\n- 問4 [48]：④\n- 問5 [49]：④",
+        "explanations":  "#### 問1　［Slide 1：基本情報に含めてはいけない誤り（NOT問題）］\n**答え**：④\n**主ルール**：解法 R65｜`16 known claw variations`（爪の変異が16種）を「足の種類が16種（`sixteen different types of feet`）」にすり替える語彙トラップを見抜く\n**根拠**：第4段落 `Some species have sticky pads at the end of each leg, while others have claws. There are 16 known claw variations`。\n**解き方**：16種類あるのは爪を持つ種の「爪のバリエーション」であり、「16種類の足」ではないため、④ が誤り（正答）です。\n**他選択肢の確認**：① ○（左右4本ずつ＝計8本）、② ○（目を持たない種もいる）、③ ○（植物食と生物食）、⑤ ○（歯の代わりに2本の針 stylets）。\n\n#### 問2　［Slide 3：生存の秘密2つ（数値・対比トラップに注意）］\n**答え**：①・⑤（順不同）\n**主ルール**：解法 G10｜数値の入れ替え（水分3% vs 代謝0.01%）と上限表現（`as high as 151°C` ≠ `exceeding 151°C`）を精密チェックする\n**根拠**：\n- **① ○**：`metabolism slows down to 0.01% of its normal speed`（0.01%は1%未満 `less than one percent`！）。\n- **⑤ ○**：`survive X-rays and ultraviolet radiation 1,000 times more intense than here on earth`（極度の放射線に耐える）。\n**選択肢を切る**：\n- ② ×：`as high as 151°C`（最大151℃）であり、151℃を**超える（`exceeding`）**ではありません。\n- ③ ×：`0.01%` は水分量ではなく代謝速度（乾眠時の体内水分は3%）。\n- ④ ×：サメのような腹側の口（`shark-like`）は「他の生物」ではなく「植物（`vegetation`）」を食べるタイプです！\n\n#### 問3　［Slide 4：消化器官イラスト A〜E のラベル完成］\n**答え**：③\n**主ルール**：解法 G10｜最終段落の位置関係（`above the pharynx`・`After the pharynx`・`toward the gut`）を図と1対1で照合する\n**根拠**：第5–6段落 `two sharp needles, called stylets`（口内の針＝**D**）、`mouth leads to the pharynx (throat)`（口のすぐ奥の咽頭＝**E**）、`Located above the pharynx is a salivary gland`（咽頭の上にある唾液腺＝**A**）、`After the pharynx, there is a tube ... called the esophagus`（咽頭の後ろの管・食道＝**B**）、`middle gut`（中央の胃腸＝**C**）。\n**解き方**：`(A) Salivary gland / (B) Esophagus / (C) Middle gut / (D) Stylets / (E) Pharynx` の **③** が完全一致です。\n\n#### 問4　［Slide 5：最終まとめとして最も適切な文］\n**答え**：④\n**主ルール**：解法 R65｜年数・出身・断定度合い（`might` vs `will` / `thrive`）の細部エラーを消去する\n**根拠**：第2–3段落（地球上の極限環境・2007年の宇宙実験で68%生存・推測 `might`）。\n**解き方**：地球上の最も過酷な環境と少なくとも1回の宇宙飛行を生き延び、人類より長く生き残るかもしれない（`might outlive`）と妥当にまとめた ④ が正答です。\n**選択肢を切る**：① ×（地球歴は数千年 `thousands` ではなく5億4千万年）・② ×（宇宙出身 `from space` ではない）・③ ×（月面で繁栄 `thrive` しているかは不明 `unknown`）。\n\n#### 問5　［宇宙への送出に関する推論］\n**答え**：④\n**主ルール**：解法 R65｜消去法で明確な事実誤認3つ（主語のすり替え：`European` vs `Israeli` など）を確実に切り、筆者の着目点（`— which is a pity`）を拾う\n**根拠**：第3段落 `Whether these are still alive or not is unknown as no one has gone to collect them — which is a pity.`。\n**解き方**：\n- ① ×：宇宙生存の検証が重要視されなかった、は2007年欧州実験と矛盾。\n- ② ×：「他の生物とともに」放射線に耐えられるという記述はない。\n- ③ ×：68%の生存に驚いたのは「イスラエル」ではなく**2007年の欧州の研究チーム（`European researchers`）**！（超巧妙な国名すり替えトラップ）。\n- 残る **④** は、月面のクマムシを誰も確認しに行っていない状況に筆者が関心・残念さ（`— which is a pity`）を示している点と合致するため、④ が正答です。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.35–36 対応）**\n【第1・2段落】地球最強の生物といえばラクダ（50℃）やホッキョクギツネ（-58℃）を挙げるかもしれないが、正解は体長0.1〜1.5mmの微小生物クマムシ（tardigrades / water bears）だ。標高6,000mから水深4,600m、氷の下、温泉、25年間無降雨の砂漠まで生息する。水が干上がると体内水分を3%だけ残し代謝を0.01%に落として「乾眠（tun）」状態に入り、-272℃〜151℃にも耐え、水に浸れば瞬時に蘇生する。\n【第3段落】地球上に約5億4千万年前から存在するクマムシは宇宙でも生存可能だ。2007年に欧州の研究チームがロケット外側に10日間載せたところ、地球の1,000倍のX線・紫外線の下で68%が生存し驚かせた。2019年にはイスラエルの探査機が月面に墜落し数千匹の乾眠クマムシが散らばったが、回収しに行った者がおらず生存は不明で残念だ。\n【第4〜6段落】短いキュウリ型で左右に4本ずつ計8本の短い脚を持ち、吸盤状パッドや16種の爪変異がある。歯の代わりに2本の鋭い針（stylets）で細胞を刺して吸う。植物食はサメ型の腹側口、生物食はマグロ型の先端口。口から咽頭（pharynx）へ進み、その上にある唾液腺（salivary gland）からの消化液と混ざり、食道（esophagus）を通って中腸（middle gut）で消化吸収され肛門（anus）へ至る。\n\n- **3-2. 構造確認**\nB11 The moment it (S\u0027) is surrounded (V\u0027) (by water), it (S) comes (V) alive (C) (again). ※接続詞 the moment S\u0027 V\u0027（〜した瞬間に）\nC4 〈Whether these (S\u0027) are (V\u0027) still alive (C\u0027) or not〉 (S) is (V) unknown (C) (as no one has gone to collect them) — [, which is a pity]. ※構文 R71｜主語になる whether 節＋問5の根拠\nF3 Located above the pharynx (C) is (V) a salivary gland (S). ※構文 R84｜分詞句の文頭前置による倒置（問3 (A) の直結根拠！）",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（科学・生物説明文＋スライド完成＋図解ラベル）の完全一致演習\n- 導入・再登場ルール：解法 G10・R65、構文 R71・R84\n- 紙面制作の注意点：問2の数値すり替え（水分3% vs 代謝0.01%）、問3の倒置文（Located above the pharynx is a salivary gland）、問5③の国名すり替え（European vs Israeli）の3大トラップを図解で強調する。",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/5（冊子 p.35｜Tardigrades 本文①：乾眠状態 tun と極限環境）",
+                              "src":  "assets/originals/2023-kyotsu-q6b/p36.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/5（冊子 p.36｜Tardigrades 本文②：宇宙実験・形態・消化器官）",
+                              "src":  "assets/originals/2023-kyotsu-q6b/p37.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/5（冊子 p.37｜発表スライド 1〜5・消化器官図 A〜E）",
+                              "src":  "assets/originals/2023-kyotsu-q6b/p38.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/5（冊子 p.38｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-q6b/p39.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/5（冊子 p.39｜問4・問5）",
+                              "src":  "assets/originals/2023-kyotsu-q6b/p40.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T07:06:00.000Z",
+        "updatedAt":  "2026-12-23T07:09:24.478Z"
+    },
+    {
         "id":  "en-1798008275131",
         "title":  "2024共通テスト(追試) 第1問A｜Falmont Hiking Trails（ハイキングコース案内チラシ）",
         "category":  "長文読解",

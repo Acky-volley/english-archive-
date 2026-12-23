@@ -1,5 +1,439 @@
 [
     {
+        "id":  "en-1798008275131",
+        "title":  "2024共通テスト(追試) 第1問A｜Falmont Hiking Trails（ハイキングコース案内チラシ）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "チラシ・告知",
+                     "比較・共通点"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R82",
+                      "A7"
+                  ],
+        "problem":  "You are studying in the US and your class is going hiking. You are reading a flyer from your teacher.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nWelcome to the Falmont Hiking Trails!\n\nTwo hiking trails start from Falmont Village. To find them, cross the Jaybird Bridge at the end of Main Street and go through the gate, where the path splits into two.\n\nLowland Trail (left-hand path): Runs through woods home to many birds and small animals, then returns to the trailhead through farmland where cattle graze (they are used to hikers and harmless).\n\nHilltop Trail (right-hand path): Leads to the top of Slate Hill. You may spot deer on the slopes while climbing, enjoy superb views on a clear day, and possibly see bald eagles overhead before taking a narrow path back to the village.\n```\n\n**問1**　What is included in the flyer? [ 1 ]\n① Advice on which trail is the quickest\n② Directions to the start of the trails\n③ Information on the length of the trails\n④ Warnings about dangers on the trails\n\n**問2**　Hikers on both trails may have the chance to [ 2 ].\n① admire scenery from the summit\n② encounter the farmer\u0027s cows\n③ enjoy the shade of the forest\n④ spot wild animals and birds",
+        "answerList":  "- 問1 [1]：②\n- 問2 [2]：④",
+        "explanations":  "#### 問1　［チラシに含まれる情報］\n**答え**：②\n**主ルール**：読解 R15｜`To find the trails, cross the Jaybird Bridge at the end of Main Street and go through the gate.` を `Directions to the start of the trails` に言い換える\n**根拠**：第1段落 `To find the trails, cross the Jaybird Bridge at the end of Main Street and go through the gate.`。\n**解き方**：ハイキングコースの入口への行き方（メインストリート端のジェイバード橋を渡りゲートを通る）が書かれているため、②（コース開始地点への道順）が正答です。\n**選択肢を切る**：\n- ①・③ ×：所要時間（`quickest`）や距離（`length`）の記載はありません。\n- ④ ×：牛は人慣れしていて危険ではない（`aren\u0027t dangerous`）と安心させており、危険への警告ではありません。\n\n#### 問2　［2コースの共通点］\n**答え**：④\n**主ルール**：解法 A7｜両コース（Lowland / Hilltop）に共通して登場する具体例（`birds and small animals` ⇔ `deer`＋`bald eagles`）を抽象語でまとめる\n**根拠**：Lowland Trail `home to many birds and small animals`、Hilltop Trail `catch sight of deer ... observe bald eagles`。\n**解き方**：どちらのコースでも野生動物と鳥（Lowland：鳥・小動物／Hilltop：シカ・ハクトウワシ）を見る機会があるため、④（`spot wild animals and birds`）が正答です。\n**選択肢を切る**：\n- ① ×：山頂からの絶景は Hilltop Trail のみ。\n- ② ×：農場の牛（`cattle`）は Lowland Trail のみ。\n- ③ ×：森（`woods`）の中を通るのは Lowland Trail のみ。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4 対応）**\nA1 ファルモント村からは2つのハイキングコースが出ている。コースを見つけるにはメインストリート端のジェイバード橋を渡ってゲートを抜ける。そこから道が二手に分かれる。\nB1 左の道を行くと、多くの鳥や小動物が生息する森を抜けるローランド・トレイルを楽しめる。農地を通ってコース入口へ戻るが、草を食べる牛を見かけてもハイカーに慣れていて危険ではないので心配いらない。\nC1 右の道はスレート・ヒルの山頂へ続くヒルトップ・トレイルだ。登る途中で斜面にシカを見かけるかもしれない。晴れた日の山頂からの眺めは最高で、運が良ければ頭上を飛ぶハクトウワシを観察できるかもしれない。そこから細い道で村へ戻る。\n\n- **3-2. 構造確認**\nA2 (To find the trails), cross (V) the Jaybird Bridge [at the end of Main Street] (O) and go (V) (through the gate). ※不定詞の副詞的用法（目的）＋命令文\nB3 You (S) will see (V) cattle (O) (there) eating the grass (C). ※構文 R82｜知覚動詞 see O V-ing\nC4 (If you (S\u0027) are (V\u0027) lucky (C\u0027)), you (S) might observe (V) bald eagles (O) flying overhead (C)! ※構文 R82｜知覚動詞 observe O V-ing",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（実用チラシ・2コース比較）の直結演習\n- 導入・再登場ルール：読解 R15、解法 A7、構文 R82\n- 紙面制作の注意点：問2の `cattle`＝`cows`、`deer`＋`bald eagles`＝`wild animals and birds` の語彙言い換え対照表を添えると分かりやすい。",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜Falmont Hiking Trails チラシ）",
+                              "src":  "assets/originals/2024-kyotsu-t-q1a/p01.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜問1・問2）",
+                              "src":  "assets/originals/2024-kyotsu-t-q1a/p02.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:50:00.000Z",
+        "updatedAt":  "2026-12-23T06:44:35.118Z"
+    },
+    {
+        "id":  "en-1798008283033",
+        "title":  "2024共通テスト(追試) 第1問B｜Animal Support Mission（動物保護ボランティア募集広告）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "募集広告",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R77",
+                      "R78"
+                  ],
+        "problem":  "You are studying in the US and are interested in volunteering during your stay. You find this advertisement on your school website.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nVolunteers Wanted! Join the Animal Support Mission!\n\nOpened in 2020 in Marston, the Animal Support Mission needs student-volunteers to assist full-time staff. No previous experience with animals is required, but volunteers must be at least 18 years old. Once you start, project leaders train you to care for the animals. Working on a project, you may grow fond of the animals, and many volunteers become pet owners.\n\nThe Dog House Project: Provides a relaxing home for retired service dogs (who helped people with visual or hearing difficulties). Volunteers play with and exercise the dogs.\n\nThe Cat Home Project: Gives a temporary home to ownerless cats. Volunteers feed and care for them; cat details are posted on the Cat Home website so people can search for a cat to adopt into a \"forever home.\"\n\nThe Children\u0027s Zoo Project: Young children meet sheep, goats, and other small animals. Volunteers wash the animals and help keep them safe during visits.\n```\n\n**問1**　According to the advertisement, a volunteer [ 3 ].\n① might develop affection for the animals\n② must live and work in the Marston area\n③ needs to have owned a pet before\n④ should be over 20 years of age\n\n**問2**　What is true about the Cat Home Project? [ 4 ]\n① It is the cats\u0027 permanent home in Marston.\n② Owners can register cats through the website.\n③ People can look for a pet cat online.\n④ Volunteers may live in the Cat Home.\n\n**問3**　What is true about the Animal Support Mission? [ 5 ]\n① Staff should find owners for all of the animals.\n② Student-volunteers sometimes adopt animals.\n③ The animals were abandoned by their owners.\n④ Volunteers will receive training before joining.",
+        "answerList":  "- 問1 [3]：①\n- 問2 [4]：③\n- 問3 [5]：②",
+        "explanations":  "#### 問1　［ボランティアに関する内容一致］\n**答え**：①\n**主ルール**：読解 R15｜`may begin to feel fond of the animals` → `might develop affection for the animals` の言い換えを見抜く\n**根拠**：第1段落 `Working on a project, you may begin to feel fond of the animals`。\n**解き方**：活動を通じて動物に愛着が湧くかもしれない（`feel fond of`＝`develop affection for`）とあるため、① が正答です。\n**選択肢を切る**：\n- ② ×：マーストンで「働く（`work`）」必要はなく、マーストン滞在中の学生（`While you are a student in Marston`）が対象です。\n- ③ ×：`No previous experience with animals is needed`（経験不要）と矛盾します。\n- ④ ×：年齢条件は20歳超ではなく「18歳以上（`at least 18 years old`）」です（2020年設立の数字 `2020` に引っかからないこと）。\n\n#### 問2　［Cat Home Project の内容一致］\n**答え**：③\n**主ルール**：読解 R15｜`put on the Cat Home website. People can search for a cat to adopt` → `look for a pet cat online` へ言い換える\n**根拠**：The Cat Home Project `Information on the cats is collected and put on the Cat Home website. People can search for a cat to adopt`。\n**解き方**：ウェブサイト上で里親募集中の猫を探せるため、③（`People can look for a pet cat online.`）が正答です。\n**選択肢を切る**：\n- ① ×：Cat Home は一時的な住まい（`temporary home`）であり、永住の家（`permanent home`）ではありません。\n- ② ×：猫の情報をサイトに載せるのは施設側であり、飼い主が猫を登録する仕組みではありません。\n- ④ ×：ボランティアが Cat Home に住むとは書かれていません。\n\n#### 問3　［団体全体に関する内容一致］\n**答え**：②\n**主ルール**：読解 R15｜`many volunteers become pet owners` と `Student-volunteers sometimes adopt animals` の対応を確認し、時間表現のズレ（`Once you start` ≠ `before joining`）を切る\n**根拠**：第1段落 `needs student-volunteers ... many volunteers become pet owners.`。\n**解き方**：学生ボランティアの多くがペットの飼い主になる（引き取る＝`adopt`）ため、② が正答です。\n**選択肢を切る**：\n- ① ×：飼い主探しは Cat Home のみで、引退介助犬（Dog House）や子ども動物園の動物すべてではありません。\n- ③ ×：3施設すべての動物が飼い主に捨てられた（`abandoned`）わけではありません。\n- ④ ×：研修を受けるのは「参加前（`before joining`）」ではなく「開始後（`Once you start`）」です！定番の時間トラップに注意。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6 対応）**\nA1 動物は好きですか？マーストンに学生として滞在している間、町の動物の世話をするボランティアをしませんか。2020年設立のアニマル・サポート・ミッションは常勤スタッフを補助する学生ボランティアを募集しています。動物の経験は不要ですが、参加には18歳以上である必要があります。開始後にプロジェクトリーダーが世話の方法を指導します。活動するうちに動物に愛着が湧き、多くのボランティアがペットの飼い主になっています。\nB1 【ドッグハウス】視覚・聴覚が不自由な人を助けて懸命に働いた引退介助犬がくつろぎ余生を楽しむ場所です。ボランティアは犬と遊んだり運動を手伝ったりします。\nC1 【キャットホーム】飼い主のいない猫に一時的な住まいを提供します。ボランティアは餌やりや世話を手伝います。猫の情報はウェブサイトに掲載され、人々は引き取って「終の棲家」を与える猫を探せます。\nD1 【子ども動物園】小さな子どもが羊・ヤギ・小動物と触れ合える場所です。ボランティアは動物を洗い、子どもたちの来園時に安全を守る手伝いをします。\n\n- **3-2. 構造確認**\nA3 The Animal Support Mission, [opened in 2020], (S) needs (V) student-volunteers [to assist our full-time staff] (O). ※構文 R78｜過去分詞句による挿入修飾\nA5 (Once you (S\u0027) start (V\u0027)), the project leaders (S) will train (V) you (O) to take care of the animals (C). ※問3④のトラップ根拠（Once＝いったん〜すると）\nA6 (Working on a project), you (S) may begin (V) to feel fond of the animals (O)... ※構文 R77｜分詞構文",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（募集案内・3プロジェクト比較）の直結演習\n- 導入・再登場ルール：読解 R15、構文 R77・R78\n- 紙面制作の注意点：問3④の `Once you start`（開始後）と `before joining`（参加前）のすり替えは、条件・時制の精密チェックの好例として強調する。",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜Animal Support Mission ボランティア募集）",
+                              "src":  "assets/originals/2024-kyotsu-t-q1b/p03.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-t-q1b/p04.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:49:00.000Z",
+        "updatedAt":  "2026-12-23T06:44:43.014Z"
+    },
+    {
+        "id":  "en-1798008290518",
+        "title":  "2024共通テスト(追試) 第2問A｜Super Cycle（自転車メンテナンスプラン広告と顧客コメント）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "事実と意見",
+                     "プラン比較",
+                     "広告・コメント"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R70",
+                      "A7"
+                  ],
+        "problem":  "You are studying at Plainburg Community College in the US. You go to college by bicycle and find this advertisement on campus from a local bicycle shop.\n（※原本レイアウト・吹き出しの対応関係は「原本」タブの冊子 p.8–11 をご確認ください）\n\n```passage\nMaintain your bicycle at Super Cycle\nStore Location: Corner of Maple Street and 4th Avenue (across from campus main gate)\n\nIn rural Plainburg, people are encouraged to exercise more and drive less—a bicycle lets you enjoy daily exercise while reducing environmental impact on our town. A well-maintained bicycle will support your cycling life!\n\nMaintenance Plans \u0026 Customer Comments:\n- Silver ($30/year): Maintenance twice a year (oil chain, adjust brake cables, check tire pressure).\n  Customer A (Silver): I have no worries now; my bicycle stays in good condition for my weekend rides.\n- Gold ($50/year): Maintenance four times a year; Silver level plus thorough check of every part and 10% discount on selected replacement parts.\n  Customer B (Gold): I cycle to college every day (only 15 minutes). This plan is the most cost-effective for commuters!\n  Customer C (Gold): Thanks to this plan, my bicycle stays in great shape. The shop staff are so helpful, knowledgeable, and super friendly.\n- Diamond ($75/year): Maintenance once a month; Gold level plus free brake cables whenever required and additional 20% off selected replacement parts.\n  Customer D (Diamond): Though it seems expensive, the service is worth the price for long-distance riders like myself.\n```\n\n**問1**　The shop suggests that [ 6 ].\n① cycling offers a superb opportunity for regular exercise\n② public transportation should be environmentally sustainable\n③ the college should help maintain bicycles\n④ upgraded gears are safe, long-lasting, and eco-friendly\n\n**問2**　All the plans refer to [ 7 ].\n① free replacement parts\n② frequency of the service\n③ rates of discount\n④ reliability of the products\n\n**問3**　Which of the following matches one customer\u0027s **opinion**? [ 8 ]\n① Customer A goes on weekday rides.\n② Customer B spends a quarter of an hour commuting to college.\n③ Customer C believes the staff could be more informative.\n④ Customer D values the top-level plan.\n\n**問4**　According to the comments, one customer [ 9 ].\n① checked other shops\u0027 prices\n② has experience repairing bicycles\n③ rides to faraway destinations\n④ wants to upgrade the maintenance plan\n\n**問5**　According to the advertisement, the shop [ 10 ].\n① gives lessons to first-time cyclists\n② improves driver safety\n③ promotes second-hand parts\n④ targets local residents",
+        "answerList":  "- 問1 [6]：①\n- 問2 [7]：②\n- 問3 [8]：④\n- 問4 [9]：③\n- 問5 [10]：④",
+        "explanations":  "#### 問1　［店の主張・提案内容］\n**答え**：①\n**主ルール**：読解 R15｜`a great option ... enjoy daily exercise` → `offers a superb opportunity for regular exercise` へ言い換える\n**根拠**：p.8 導入文 `a great option for this rural area is a bicycle. You can enjoy daily exercise while reducing your environmental impact on our town.`。\n**解き方**：自転車は日常的な運動を楽しむ絶好の手段だと述べているため、① が正答です。\n**選択肢を切る**：②（公共交通）・③（大学が整備を支援）・④（ギアがエコ等）はいずれも本文にない記述です。\n\n#### 問2　［3プランすべてに共通する記載項目］\n**答え**：②\n**主ルール**：解法 A7｜Silver・Gold・Diamond の各枠の1行目を見比べて共通項目を即断する\n**根拠**：Silver `twice a year`、Gold `four times a year`、Diamond `once a month`。\n**解き方**：全プランに共通して記載されているのは整備の回数・頻度（`frequency of the service`）なので、② が正答です。\n**選択肢を切る**：①（無料交換部品）は Diamond のみ、③（割引率）は Gold・Diamond のみ、④（製品の信頼性）は記載なし。\n\n#### 問3　［顧客の「意見（opinion）」の判別］\n**答え**：④\n**主ルール**：解法 R57｜「事実（Fact）」の選択肢（② `15 minutes`＝`a quarter of an hour`）に飛びつかず、価値判断語（`worth the price`＝`values`）を含む「意見」を選ぶ\n**根拠**：Customer D（Diamond＝最上位プラン）`Though it seems expensive, the service is worth the price for long-distance riders like myself.`。\n**解き方**：最上位プラン（Diamond）を「価格に見合う価値がある（`worth the price`）」と評価している ④（`Customer D values the top-level plan.`）が正答です。\n**選択肢を切る**：\n- ① ×：Customer A が乗るのは平日（`weekday`）ではなく週末（`weekend`）で、しかも事実記述です。\n- ② ×：15分通学（`a quarter of an hour`）は本文と一致する**事実（fact）**ですが、設問が求める**意見（opinion）**ではありません！（最頻出トラップ！）\n- ③ ×：Customer C はスタッフを「知識豊富（`knowledgeable`）」と絶賛しており、物足りないとは言っていません。\n\n#### 問4　［顧客コメントの内容一致］\n**答え**：③\n**主ルール**：読解 R15｜`long-distance riders like myself` → `rides to faraway destinations` の言い換えを押さえる\n**根拠**：Customer D `for long-distance riders like myself`。\n**解き方**：長距離ライダー（`long-distance riders`）である Customer D の記述と一致する ③（`rides to faraway destinations`）が正答です。\n**選択肢を切る**：①（他店価格比較）・②（修理経験）・④（プラン変更希望）は記載なし。\n\n#### 問5　［広告全体から読み取れる店の対象］\n**答え**：④\n**主ルール**：読解 R1｜大学正門前の立地＋`In Plainburg ... our town`＋通学・近隣利用者向けプランからターゲット層を特定する\n**根拠**：`local bicycle shop`、`In Plainburg, we are always being encouraged ... our town`、`across the street from the campus main gate`。\n**解き方**：地域の住民や通学生を対象にしているため、④（`targets local residents`）が正答です。\n**選択肢を切る**：①（初心者向け講習）・②（車の運転手の安全）・③（中古部品の推奨）はいずれも本文にありません。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.8–9 対応）**\n【広告導入】スーパーサイクルで自転車を整備しよう（店舗：メープル通りと4番街の角・大学正門の向かい）。プレインバーグではもっと運動して車の運転を減らすよう勧められており、この田舎町には自転車が最適だ。町への環境負荷を減らしながら毎日の運動を楽しめる。しっかり整備された自転車があなたのサイクリング生活を支える！\n【プランと顧客の声】\n- Silver（年30ドル／年2回整備：チェーン注油・ブレーキ調整・空気圧確認）\n  - 顧客A：もう不安はない。自転車を良い状態に保てて週末のライドを楽しめる。\n- Gold（年50ドル／年4回整備：Silver＋全部品徹底点検＋対象交換部品10%引）\n  - 顧客B：毎日自転車で大学に通い片道たった15分。通学・通勤者に最もコスパが良いプランだ！\n  - 顧客C：このプランのおかげで自転車が絶好調。店員も親切で知識豊富でとてもフレンドリー。\n- Diamond（年75ドル／月1回整備：Gold＋必要時ブレーキケーブル無料＋対象部品さらに20%引）\n  - 顧客D：高く見えるが、私のような長距離ライダーには価格に見合う価値がある。\n\n- **3-2. 構造確認**\nA1 (In Plainburg), we (S) are (always) being encouraged (V) to exercise more and drive less (C)... ※進行形受動態（be being p.p.）＋encourage O to V の受身\nB1 I (S) cycle (V) (to college) (every day), [, which takes only 15 minutes]. ※構文 R70｜前文の内容を受ける非制限用法の which\nD1 (Though it (S\u0027) seems (V\u0027) expensive (C\u0027)), the service (S) is (V) worth (C) the price (for long-distance riders [like myself]). ※be worth + 名詞（〜の価値がある：問3「意見」の根拠）",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（告知＋コメント・事実と意見判別）の完全一致演習\n- 導入・再登場ルール：解法 R57（Fact vs. Opinion で真実の Fact ②を切る練習）、読解 R1・R15、解法 A7、構文 R70\n- 紙面制作の注意点：問3②は内容自体は正しいが「意見ではなく事実」だから切る、という共通テスト第2問最大の鉄則を赤枠で解説する。",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/4（冊子 p.8｜Super Cycle 広告①）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2a/p05.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/4（冊子 p.9｜3つのメンテナンスプラン・顧客コメント A〜D）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2a/p06.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/4（冊子 p.10｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2a/p07.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 4/4（冊子 p.11｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2a/p08.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:48:00.000Z",
+        "updatedAt":  "2026-12-23T06:44:50.497Z"
+    },
+    {
+        "id":  "en-1798008298461",
+        "title":  "2024共通テスト(追試) 第2問B｜Get Points for Travel（英国都市の移動ポイント制度紹介記事）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "オンライン記事",
+                     "事実と意見",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57"
+                  ],
+        "problem":  "While planning your six-month study programme in an English city called Twiggsbury, you find this online article about a unique transport project written by a member of the local promotion committee.\n（※原本レイアウトは「原本」タブの冊子 p.12–14 をご確認ください）\n\n```passage\nGet Points for Travel (Emma Crossland, 10 December 2023)\n\nTwiggsbury\u0027s \"Point-to-Point\" (P-to-P) scheme awards one point for every mile travelled locally by train, bus, or taxi. An electronic travel card records journeys, and members receive a weekly email summary.\n\nRewards:\n- 100 points: £3 coupon for future travel.\n- 1,000 points: two-day unlimited pass for local travel (which Emma used to visit a castle and other ancient buildings and monuments).\n- Points can also be spent at local supermarkets.\n- 5,000 points (taking about a year to save): Elite Pass offering anytime access to the Elite Lounge at Twiggsbury Station and unlimited Wi-Fi on all local transport.\n\nThe Twiggsbury government stated that as more people join, saved points will be usable at restaurants and cinemas too. Over 25,000 passengers registered last year, and the government hopes to double that this year. Registration takes just a few minutes.\n```\n\n**問1**　Travelling locally for free on any successive Saturday and Sunday requires [ 11 ] points.\n① 100　② 1,000　③ 5,000　④ 25,000\n\n**問2**　Emma implies that [ 12 ].\n① modern buildings and monuments are attractive\n② she dislikes the service of the Elite Lounge\n③ she feels reluctant to expand the P-to-P project\n④ the distance she travels has merit\n\n**問3**　According to the article, which is true? [ 13 ]\n① Every user can freely access the Elite Lounge.\n② Points are used at restaurants and cinemas.\n③ Registration does not take much time.\n④ The email summary is delivered twice a month.\n\n**問4**　According to the article, one **opinion** of the Twiggsbury government is that [ 14 ].\n① the local economy is stimulated by the P-to-P project\n② the P-to-P project should be expanded\n③ the use of public transportation should be discouraged\n④ travel diaries are beneficial for local cinemas\n\n**問5**　Which is the best combination that describes the P-to-P project? [ 15 ]\n- A: It\u0027s better to add more people to your P-to-P account.\n- B: Miles travelled can be converted into groceries.\n- C: People receive information about their travel history.\n- D: People should wait until next year to register.\n- E: The amount of Wi-Fi data usage can be exchanged for points.\n① A and D　② A and E　③ B and C　④ B and D　⑤ B and E　⑥ C and E",
+        "answerList":  "- 問1 [11]：②\n- 問2 [12]：④\n- 問3 [13]：③\n- 問4 [14]：②\n- 問5 [15]：③",
+        "explanations":  "#### 問1　［2日間乗り放題パスの必要ポイント］\n**答え**：②（1,000）\n**主ルール**：読解 R15｜`any successive Saturday and Sunday`（連続する土日＝2日間）を `two-day unlimited pass` と照合する\n**根拠**：第3段落 `for 1,000 points you\u0027ll get a two-day unlimited pass for local travel!`。\n**解き方**：連続する土日2日間の無料移動には **1,000ポイント** が必要なので、② が正答です。\n\n#### 問2　［筆者 Emma の示唆（imply）］\n**答え**：④\n**主ルール**：読解 R1｜冒頭（`benefit from the miles you travel` / `Your travel will be rewarded!`）と記事全体の肯定的トーンを捉える\n**根拠**：第1段落 `Wouldn\u0027t it be great to benefit from the miles you travel? Well, in Twiggsbury, you can! ... Your travel will be rewarded!`。\n**解き方**：移動したマイル数に応じてポイントや特典が得られる（＝移動距離に価値・メリットがある）と述べているため、④（`the distance she travels has merit`）が正答です。\n**選択肢を切る**：\n- ① ×：訪れたのは現代の建物（`modern`）ではなく古い建物（`ancient buildings`）です。\n- ② ×：Elite Pass を「最大の特典（`the greatest benefit`）」と絶賛しています。\n- ③ ×：今すぐ登録しようと強く勧めており、拡大に消極的（`reluctant`）ではありません。\n\n#### 問3　［記事内容の真偽判定］\n**答え**：③\n**主ルール**：読解 R15｜`takes just a few minutes` → `does not take much time` の言い換えと、現在vs将来の時制差を見抜く\n**根拠**：最終段落 `Registration takes just a few minutes`。\n**解き方**：登録はわずか数分で済む（時間がかからない）ため、③ が正答です。\n**選択肢を切る**：\n- ① ×：Elite Lounge を使えるのは5,000ポイントで Elite Pass に交換した会員だけで、全員（`Every user`）ではありません。\n- ② ×：レストランや映画館で使えるのは「さらに参加者が増えれば（将来）」の話で、現在すでに使われている（`are used`）わけではありません。\n- ④ ×：メール要約は月2回ではなく毎週（`weekly`）届きます。\n\n#### 問4　［市当局の「意見（opinion）」］\n**答え**：②\n**主ルール**：解法 R57｜主語（`the Twiggsbury government`）と希望動詞 `hopes to double that this year`（今年は登録者数を倍増させたい）をピンポイントで拾う\n**根拠**：最終段落 `Last year, over 25,000 passengers registered for P-to-P and the government hopes to double that this year.`。\n**解き方**：市当局は登録者を倍増させて利用可能店舗も広げたいと考えているため、②（`the P-to-P project should be expanded`＝プロジェクトを拡大すべきだ）が正答です。\n**選択肢を切る**：①（地域経済活性化の直接言及なし）・③（公共交通の利用抑制は真逆）・④（旅行日記は言及なし）。\n\n#### 問5　［P-to-P の正しい特徴2つの組合せ］\n**答え**：③（B and C）\n**主ルール**：読解 R15｜具体語と言い換え（`buy things at local supermarkets` → `converted into groceries`、`records my journeys and I receive a weekly email summary` → `information about their travel history`）を正確に照合する\n**根拠**：\n- **B ○**：移動マイルがポイントになり、地元スーパーでの買い物（食料品＝`groceries`）に使える。\n- **C ○**：電子カードが移動を記録し、毎週メールで要約（移動履歴情報）を受け取れる。\n- A（アカウントに人数追加：記載なし）・D（来年まで待つべき：`today!` と矛盾）・E（Wi-Fi使用量をポイント交換：逆で、ポイントでWi-Fi特典を得る）。よって ③ が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.12 対応）**\nA1 移動したマイル数から利益を得られたら素敵ではないだろうか？ツィッグズベリーではそれができる！「ポイント・トゥ・ポイント（P-to-P）」では地元エリア内の電車・バス・タクシー移動1マイルごとに1ポイント付与される。あなたの移動が報われるのだ！\nB1 私は最近 P-to-P に登録したばかりだが、すでに多くの恩恵を受けている。電子トラベルカードが移動を記録し、毎週メールで要約が届く。\nC1 100ポイントで次回移動用3ポンド券、1,000ポイントで地元2日間乗り放題パスと交換できる！私はこのパスで城や古い建造物・記念碑を巡った。パスがなければ絶対に行かなかっただろう。ポイントは地元スーパーでの買い物にも使える。\nD1 最大の特典は5,000ポイント（貯めるのに約1年）をエリートパスに交換することだと思う。駅のエリートラウンジをいつでも使え、地元交通全線で無制限 Wi-Fi も利用できる。\nE1 ツィッグズベリー市当局は、参加者が増えればレストランや映画館でもポイントが使えるようになると述べた。昨年は25,000人以上が登録し、市は今年その倍増を目指している。登録は数分で済むので今日からポイントを貯めよう！\n\n- **3-2. 構造確認**\nC3 I (S) would (never) have done (V) that (O) (without the unlimited pass). ※仮定法過去完了（もし乗り放題パスがなかったら決してしなかっただろう）\nD1 I (S) think (V) 〈(that) the greatest benefit (S\u0027) comes (V\u0027) (if you convert 5,000 points (which takes about a year to save) into an Elite Pass)〉 (O). ※convert A into B（AをBに変換する）\nE2 Last year, over 25,000 passengers (S) registered (V) (for P-to-P) and the government (S\u0027) hopes (V\u0027) to double that (O\u0027) (this year). ※問4「市当局の意見」の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（記事・制度紹介＋事実と意見判別）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 R57\n- 紙面制作の注意点：問3②の「将来使えるようになる（as more people join）」と「現在使われている（are used）」の時制トラップを強調する。",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/3（冊子 p.12｜Get Points for Travel 記事本文）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2b/p09.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/3（冊子 p.13｜問1〜問4）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2b/p10.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 3/3（冊子 p.14｜問5）",
+                              "src":  "assets/originals/2024-kyotsu-t-q2b/p11.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:47:00.000Z",
+        "updatedAt":  "2026-12-23T06:44:58.447Z"
+    },
+    {
+        "id":  "en-1798008410892",
+        "title":  "2024共通テスト(追試) 第3問A｜Solo Dining（アデレード一人外食ブログと座席配置図）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "ブログ記事",
+                     "座席配置図",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R22",
+                      "R82",
+                      "G10"
+                  ],
+        "problem":  "You are staying by yourself in Sydney, Australia, and thinking of eating out. You are searching for tips and find a blog.\n（※原本レイアウト・座席図①〜⑥は「原本」タブの冊子 p.16–17 をご確認ください）\n\n```passage\nSolo Dining\n\nAs a frequent solo international traveler, I enjoy dining in elegant restaurants, yet sometimes feel uncomfortable because \"solo dining\" is uncommon in many English-speaking countries and finding a \"table for one\" can be daunting.\n\nOn a recent solo trip to Australia, however, I noticed solo diners are increasing. At The Weir, a riverside restaurant in Adelaide, I could see diners eating alone on the terrace while checking their phones before entering. Inside the lounge, there were only couples and groups of guests. Warmly welcomed, I was led to the terrace and enjoyed a delicious meal.\n\nThat Adelaide experience transformed my attitude toward solo dining. Later I learned that smartphones and social media have changed attitudes among both restaurants and guests. On my next trip to Paris, I plan to try solo dining at a restaurant I have long wanted to visit.\n```\n\n**問1**　Before the trip to Australia, the author of the blog [ 16 ].\n① had mixed feelings about solo dining and worried about finding a table just for himself\n② had never experienced solo dining because he had always had someone to dine with\n③ was negative about solo dining because his requests for a table to dine alone had been rejected\n④ was positive about solo dining thanks to a good experience at his favourite restaurant in Paris\n\n**問2**　Choices ① to ⑥ show the state of each table (NUMBER OF CUSTOMERS AT EACH TABLE NOW). Which one best illustrates the situation when the author entered the restaurant? [ 17 ]\n（原本 p.17 の座席図6択：Terrace［L, K, J］＋ Lounge［9卓］の各卓人数）",
+        "answerList":  "- 問1 [16]：①\n- 問2 [17]：④",
+        "explanations":  "#### 問1　［オーストラリア旅行前の筆者の心情］\n**答え**：①\n**主ルール**：読解 R22｜逆接 `enjoy ..., but sometimes I feel uncomfortable` から「楽しさと居心地の悪さが混在（`mixed feelings`）」を正確に読み取る\n**根拠**：第1段落 `one thing I enjoy is dinner in an elegant restaurant, but sometimes I feel uncomfortable. ... Finding a \"table for one\" to enjoy dinner can be a big task.`。\n**解き方**：素敵なレストランでの食事を楽しみにしつつも時に居心地が悪く、1人席を見つけるのが大仕事だと感じていたため、①（複雑な感情を持ち、1人席探しを心配していた）が正答です。\n**選択肢を切る**：\n- ② ×：頻繁に一人海外旅行をしており（`frequently travels abroad alone`）、一人外食が未経験ではありません。\n- ③ ×：1人席を断られた（`rejected`）という記述はありません。\n- ④ ×：パリは「次の旅行先（`On my next trip to Paris`）」であり、過去の経験ではありません。\n\n#### 問2　［入店時のレストラン座席状況図の特定］\n**答え**：④\n**主ルール**：解法 G10｜本文の3条件（テラスに複数の一人客・テラスに空き卓あり・ラウンジは2人以上のみ）を座席図の数字と厳密に照合する\n**根拠**：第2段落 `I could see diners eating alone on the terrace`（複数形 `diners`＝テラスに `1` が2卓以上）、`in the lounge there were only couples and groups of guests`（ラウンジに `1` はゼロ＝`0` か `2` 以上のみ）、`taken to the terrace`（入店時にテラスに空席 `0` がある）。\n**解き方**：\n1. ラウンジに `1` が入っている ①・②・⑤・⑥ を即消去。\n2. 残る ③ と ④ のテラスを比較すると、③ は `2, 1, 0`（一人客が1人だけで、さらに2人組がいる）のに対し、**④ は `1, 1, 0`**（一人客が複数＝`diners`＋筆者用の空席 `0` が1卓！）で全条件に完全一致。よって ④ が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16 対応）**\nA1 頻繁に一人で海外旅行をする身として、楽しみの一つは上品なレストランでの夕食だが、時に居心地が悪く感じる。多くの英語圏では一人外食（ソロダイニング）は一般的ではなく、「1人席」を探すのは大仕事になり得る。\nB1 興味深いことに最近のオーストラリア一人旅で一人客が増えていると気づいた。アデレードの川沿いのレストラン「ザ・ウィアー」で入店前に見ると、テラスでスマホを見ながら一人で食事している客たちがいた。中に入るとラウンジにはカップルやグループ客しかいなかった。温かく迎えられテラス席へ案内され、美味しい食事を楽しんだ。\nC1 アデレードでの体験は一人外食に対する気持ちの転換点となった。のちにスマホとSNSの普及が店側・客側双方の意識を変えたと知った。次のパリ旅行ではずっと行きたかったレストランで一人外食に挑戦するつもりだ。\n\n- **3-2. 構造確認**\nA1 (As someone [who frequently travels abroad alone]), one thing [I enjoy] (S) is (V) dinner [in an elegant restaurant] (C), but (sometimes) I (S\u0027) feel (V\u0027) uncomfortable (C\u0027). ※問1「mixed feelings」の直結根拠\nB3 (Before I went in), I (S) could see (V) diners (O) eating alone (on the terrace) (C)... ※構文 R82｜知覚動詞 see O V-ing＋複数形 diners が問2③④を分ける決定打\nC2 (Later), I (S) learnt (V) 〈that the rise [of the smartphone and social media] (S\u0027) has led (V\u0027) (to changes [in attitudes towards it] [for both restaurants and guests])〉 (O). ※lead to 〜（〜を引き起こす）",
+        "editorMemo":  "- 現行共テ対応：現行 第1問・第3問の補助演習（条件照合×座席図選択）\n- 導入・再登場ルール：読解 R22、解法 G10、構文 R82\n- 紙面制作の注意点：問2の③と④の決定的な違いは `diners`（複数形＝テラスに1が複数）であることを太字で示す。",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.16｜Solo Dining ブログ本文・問1）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3a/p12.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.17｜問2 レストラン座席表6択）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3a/p13.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:46:00.000Z",
+        "updatedAt":  "2026-12-23T06:46:50.870Z"
+    },
+    {
+        "id":  "en-1798008418659",
+        "title":  "2024共通テスト(追試) 第3問B｜Christina\u0027s Online Diary（大阪アパート引っ越し日記・時系列精密整理）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "日記・SNS投稿",
+                     "時系列並替",
+                     "日付計算"
+                 ],
+        "rules":  [
+                      "R20",
+                      "R65",
+                      "R67",
+                      "R82"
+                  ],
+        "problem":  "You have been asked to keep an online diary available only to other students in the class, to follow at least one other student, and to respond to their posts. You chose to read Christina\u0027s diary because you are also thinking of moving into an apartment.\n（※原本レイアウト・家具イラストは「原本」タブの冊子 p.18–21 をご確認ください）\n\n```passage\nChristina\u0027s Online Diary (March 2023)\n\n2023.03.19 Sun. 11:16 — Thrilled to leave the university dorm for a quiet apartment in Osaka! Renting is expensive, so two days ago (Fri 3/17) I finally received a money transfer from my parents in Singapore and paid the agency. I wanted to move in Wednesday, the agency said earliest is Thursday (my birthday, when I have more important plans), so I will pick up my key on Friday the 24th at 9 am.\n\n2023.03.21 Tue. 22:24 — Because of the apartment layout (bedroom lies beyond the kitchen/living room, and the only spot for my second-hand washing machine is right next to the genkan), I carefully planned delivery order: big wardrobe (parents\u0027 gift) first tomorrow (Wed 3/22) with special agency permission; fridge and kitchen table late afternoon on move-in day (Fri 3/24); washing machine the week after move-in once settled.\n\n2023.03.23 Thur. 23:08 — Had my birthday party today! Busy moving in tomorrow! Very annoyed that my wardrobe wasn\u0027t delivered; they promised it will come next week, though I don\u0027t know whether before or after the washing machine.\n\n2023.03.25 Sat. 18:46 — Almost done. Bought dishes and a rug at a discount store this afternoon. Great to be out of the dorm and have privacy.\n\n2023.03.29 Wed. 14:20 — Both the wardrobe and the washing machine arrived today, luckily in the right order! Time to resume studying after doing very little for over a week.\n```\n\n**問1**　Events ①–⑦ from Christina\u0027s diary:\n① buys a rug and dishes / ② has her birthday party / ③ moves into her apartment / ④ fridge comes / ⑤ parents send her money / ⑥ wardrobe is delivered / ⑦ washing machine arrives\n- Which of ①, ③ and ④ happened **first**? `[ 18 ]`\n- Which of ②, ③ and ⑤ happened **first**? `[ 19 ]`\n- Which of ①, ② and ⑥ happened **last**? `[ 20 ]`\n- Which of ④, ⑥ and ⑦ happened **last**? `[ 21 ]`\n\n**問2**　Checking student responses to Christina\u0027s **2023.03.23.** post, which appears to be a **misunderstanding**? [ 22 ]\n① Calm down! Try not to get so angry! Tomorrow is another day!\n② Do you need any help moving in? I\u0027d really love to give you a hand.\n③ Good to hear your wardrobe will come tomorrow! Best of luck!\n④ Which delivery company are you using? I don\u0027t want to use them...\n\n**問3**　Which of these is **not** true about Christina? [ 23 ]\n① Her birthday is important to her.\n② She frequently gets very lonely.\n③ She is a very organised person.\n④ She is quite careful with money.",
+        "answerList":  "- 問1 [18]：③ ／ [19]：⑤ ／ [20]：⑥ ／ [21]：⑦\n- 問2 [22]：③\n- 問3 [23]：②",
+        "explanations":  "#### 問1　［予定変更を含む精密な時系列整理］\n**答え**：`[18]` ③ ／ `[19]` ⑤ ／ `[20]` ⑥ ／ `[21]` ⑦\n**主ルール**：解法 R67｜投稿日時（3/19〜3/29）を軸にカレンダー表を作り、「予定が延期された出来事（タンス配送）」を実際の日時に修正する\n**根拠（完全年表）**：\n1. **3/17（金）**：**⑤** 両親から送金（3/19投稿の `The day before yesterday`）\n2. **3/23（木）**：**②** 誕生日パーティー（3/23投稿）\n3. **3/24（金）9:00**：**③** アパートへ入居（鍵受取・引っ越し）\n4. **3/24（金）午後遅く**：**④** 冷蔵庫到着（`late afternoon on the day I move in`）\n5. **3/25（土）午後**：**①** 食器とラグを購入（3/25投稿）\n6. **3/29（水）先**：**⑥** タンス到着（3/22予定が遅延→3/29に洗濯機より**先に**到着＝`came in the right order`！）\n7. **3/29（水）後**：**⑦** 洗濯機到着（玄関横に置くためタンスの**後**！）\n**解き方**：\n- `[18]` ①(3/25)・③(3/24朝)・④(3/24夕) の最初 → **③**\n- `[19]` ②(3/23)・③(3/24)・⑤(3/17) の最初 → **⑤**\n- `[20]` ①(3/25)・②(3/23)・⑥(3/29) の最後 → **⑥**\n- `[21]` ④(3/24)・⑥(3/29先)・⑦(3/29後) の最後 → **⑦**（`in the right order`＝玄関横に置く洗濯機が最後！）\n\n#### 問2　［3/23投稿に対する誤解（misunderstanding）返信］\n**答え**：③\n**主ルール**：解法 R65｜3/23投稿の「明日（tomorrow）＝引っ越し」と「来週（next week）＝タンス配送」の混同を見抜く\n**根拠**：3/23投稿 `moving in tomorrow! Also very annoyed—my wardrobe wasn\u0027t delivered. They\u0027ve promised me it\u0027ll come next week`。\n**解き方**：明日あるのは「引っ越し」であり、タンスは「来週」届く予定です。したがって「明日タンスが届くそうで良かったね！（`Good to hear your wardrobe will come tomorrow!`）」と誤解している ③ が正答です。\n**選択肢を切る**：①（怒りをなだめる）・②（明日の引っ越し手伝い申出）・④（配送業者の不手際への反応）はいずれも3/23投稿を正しく理解しています。\n\n#### 問3　［Christina の人物像（NOT問題）］\n**答え**：②\n**主ルール**：読解 R20｜行動描写（中古洗濯機・ディスカウント店＝倹約、配送順計画＝几帳面、寮を出てプライバシー満喫＝一人暮らし快適）から反証を特定する\n**根拠**：3/25投稿 `It\u0027s great to be out of the dorm and have some privacy.`、3/19投稿 `moving into a quiet apartment`。\n**解き方**：寮を出て静かなプライバシー空間を楽しんでおり、「頻繁にとても寂しがる（`frequently gets very lonely`）」という記述は全くないため、② が正答です。\n**選択肢を切る**：① ○（誕生日に大事な予定があるため入居日を1日ずらした）、③ ○（間取りを考えて搬入順を綿密に計画）、④ ○（中古洗濯機やディスカウント店を活用）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.18–19 対応）**\n- **3/19（日）**：大学寮を出て静かなアパートへ引っ越せて本当に嬉しい！大阪は家賃が高い！一昨日（3/17）やっとシンガポールの両親から送金が届き不動産会社に支払えた。今週水曜に入居したかったが最短は木曜と言われた。でも木曜は私の誕生日でもっと大事な予定があるので、24日（金）午前9時に鍵を受け取る。\n- **3/21（火）**：新居の間取り上、キッチン・リビングを通って寝室へ行く構造で、中古洗濯機を置けるのは玄関のすぐ横だけ。そのため配送順を慎重に考えた。両親からの大きなタンスは不動産会社の特別許可で明日（3/22）最初に配送、洗濯機は入居して落ち着いた翌週、冷蔵庫とテーブルは入居日（3/24）の午後遅くに予定している。\n- **3/23（木）**：今日は誕生日パーティー！明日引っ越しで大忙し！そしてすごくイライラ——タンスが届かなかった。来週届けると約束されたけど、洗濯機の前か後か分からない…\n- **3/25（土）**：ほぼ完了。午後ディスカウント店で食器とラグを買った。寮を出てプライバシーがあるのは最高。\n- **3/29（水）**：今日タンスも洗濯機も両方届いた（写真参照）。幸運にも正しい順番で届いた！1週間以上ほとんど勉強できていないから再開しないと…\n\n- **3-2. 構造確認**\nA3 I (S) \u0027d wanted (V) to move in (this Wednesday) (O), but they (S\u0027) say (V\u0027) 〈the earliest [I can move in] (S\u0027\u0027) is (V\u0027\u0027) Thursday (C\u0027\u0027)〉 (O\u0027). ※過去完了 had wanted（実現しなかった願望）\nB3 I (S) decided (V) to have the washing machine delivered (the week after I move in and everything has settled down) (O). ※構文 R82｜have O p.p.（Oを〜してもらう）\nE2 (Luckily), they (S) came (V) (in the right order). ※問1 `[21]` を決める超重要フレーズ（タンス先→玄関横の洗濯機が後）",
+        "editorMemo":  "- 現行共テ対応：現行 第3問（時系列整理・推論）の直結演習\n- 導入・再登場ルール：解法 R67（遅延イベントの修正年表＋`in the right order` からの前後推論）、読解 R20、解法 R65、構文 R82\n- 紙面制作の注意点：問1 `[21]` でタンス(⑥)と洗濯機(⑦)が同日(3/29)到着のため、3/21投稿の間取り条件（玄関横＝最後）へ立ち返る導線を矢印で図解する。",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/4（冊子 p.18｜Christina の日記①：3/19・3/21）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3b/p14.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/4（冊子 p.19｜Christina の日記②：3/23・3/25・3/29）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3b/p15.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 3/4（冊子 p.20｜問1 時系列前後判定）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3b/p16.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 4/4（冊子 p.21｜問2・問3）",
+                              "src":  "assets/originals/2024-kyotsu-t-q3b/p17.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:45:00.000Z",
+        "updatedAt":  "2026-12-23T06:46:58.640Z"
+    },
+    {
+        "id":  "en-1798008426525",
+        "title":  "2024共通テスト(追試) 第4問｜\"Fun Day\" Family Event（地域イベント企画・人数・備品・会場配置）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "複数資料",
+                     "条件計算",
+                     "会場レイアウト"
+                 ],
+        "rules":  [
+                      "R70",
+                      "R74",
+                      "A7",
+                      "G10",
+                      "G15"
+                  ],
+        "problem":  "You are a volunteer for a family event at a community center. You get the handout and write a memo with other members to prepare for the final meeting.\n（※原本の表・配置図①〜④は「原本」タブの冊子 p.22–26 をご確認ください）\n\n```passage\n\"Fun Day\" Handout (Event: September 21 | Final planning meeting: 9:30 a.m. Sept 14)\n\nActivities \u0026 Locations (SC = Sports Center, CP = Central Park; (M) = Uses music):\n- SC: #1 Three-legged Race (behind main building), #2 Limbo Dance (M) (inside gymnasium), #3 Spoon Race (next to playground swings), Refreshment I (entrance).\n- CP: #4 Flying Disc Throwing (start at big central tree), #5 Musical Hula Hoops (M) (at running track), #6 Sponge Pass (in front of picnic tables), Refreshment II (main gate).\n\nInformation:\n- Set-up: 9:00 a.m. | Registration: 9:30 a.m. | Start: 10:00 a.m.\n- 6 groups (A–F) of 10 people each move sequentially through all activities.\n- Volunteers needed: 2 volunteers for each refreshment and each activity EXCEPT #1 and #3 (which need 1 each).\n- SC already has cones, table tennis balls, ropes, spoons, tape measures, a children\u0027s pool, and two portable music players.\n\nNew Activities Details:\n- #2 Limbo Dance: 1 pole lowered gradually while music plays.\n- #4 Flying Disc Throwing: Large cone at starting point (big central tree) and another cone at goal ~100m away placed BETWEEN a hula hoop and a children\u0027s pool full of water. Each of the 10 players throws their own disc.\n- #5 Musical Hula Hoops: 9 hula hoops in a circle; music stops randomly.\n- #6 Sponge Pass: Two lines of 5 people; each line needs 1 bucket of water + 1 sponge at the front and 1 empty bucket at the back.\n\nMemo Notes:\n- Volunteer table currently assigns 1 person each to #1, #2, #3, Refreshment I, #5, Refreshment II, and 2 people each to #4 and #6.\n- Additional Materials list: A. 1 pole / B. 2 buckets / C. 2 sponges / D. 10 discs / E. 10 hula hoops.\n- Problem at Central Park: Playing music there is prohibited!\n```\n\n**問1**　Schedule: Can we start set-up half an hour earlier at `[ 24 ]`?\n① 8:00 a.m.　② 8:30 a.m.　③ 9:00 a.m.　④ 9:30 a.m.\n\n**問2**　Find at least `[ 25 ]` more volunteers because we\u0027re short of them.\n① 4　② 5　③ 6　④ 7\n\n**問3**　There is an error in the Additional Materials for New Activities (A–E). Which do you need to **change**? `[ 26 ]`\n① A　② B　③ C　④ D　⑤ E\n\n**問4**　Because `[ 27 ]`, let\u0027s switch activities `[ 28 ]`.\n- `[ 27 ]`: ① the big tree is hard for players to find / ② the park forbids playing music in public / ③ the swings are broken / ④ the tables might interfere with the activity\n- `[ 28 ]`: ① #1 and #5 / ② #2 and #4 / ③ #3 and #4 / ④ #4 and #5\n\n**問5**　Choose the best layout for Flying Disc Throwing (`[ 29 ]`).\n（原本 p.26 の配置図4択：木・子ども用プール・コーン・フラフープの位置関係）",
+        "answerList":  "- 問1 [24]：②\n- 問2 [25]：①\n- 問3 [26]：②\n- 問4 [27]：② ／ [28]：①\n- 問5 [29]：④",
+        "explanations":  "#### 問1　［準備開始時刻の繰り上げ計算］\n**答え**：②（8:30 a.m.）\n**主ルール**：解法 G10｜`Set-up: 9:00 a.m.` から `half an hour earlier`（30分前）を正確に引く\n**根拠**：p.22 `Set-up: 9:00 a.m.`、メモ `start half an hour earlier`。\n**解き方**：9:00 a.m. の30分前は **8:30 a.m.** なので、② が正答です（打合せ開始の 9:30 a.m. と混同しないこと）。\n\n#### 問2　［不足ボランティア人数の集計］\n**答え**：①（4）\n**主ルール**：解法 G10｜「#1・#3以外の全アクティビティと休憩所2か所は各2名」の条件を表に当てはめて空欄を数える\n**根拠**：p.22 `We need two volunteers for each of the refreshments and each activity except #1 and #3.`、p.24 ボランティア表。\n**解き方**：必要人数と現在配置を比較します。\n- #1（1名必要）：Masa → OK\n- **#2（2名必要）**：Rika のみ → **1名不足**\n- #3（1名必要）：Maria → OK\n- **Refreshment I（2名必要）**：Shion のみ → **1名不足**\n- #4（2名必要）：Kohei・Tetsuya → OK\n- **#5（2名必要）**：Kenta のみ → **1名不足**\n- #6（2名必要）：Kei・Erika → OK\n- **Refreshment II（2名必要）**：Hiromi のみ → **1名不足**\n合計 **4名不足** なので、① が正答です。\n\n#### 問3　［追加備品リストの数量ミス検出］\n**答え**：②（B. 2 buckets）\n**主ルール**：解法 G15｜各競技の人数・列数から必要個数を掛け算で検算する\n**根拠**：p.23 `#6 Sponge Pass`: `Make two lines of five people. Place a bucket of water with a sponge at the front of each line and an empty bucket at the back.`。\n**解き方**：#6 は **2列** 作り、**各列**の先端に水入りバケツ1個＋最後尾に空バケツ1個（＝1列2個）を置くため、バケツは `2個 × 2列 ＝ 4個` 必要です。したがって `B. 2 buckets` が誤りであり、② が正答です。\n**他項目の検算**：A（#2用ポール1本 ○）、C（#6用スポンジ1個×2列＝2個 ○）、D（#4用ディスク1グループ10人各1枚＝10枚 ○）、E（#4用フープ1本＋#5用フープ9本＝合計10本 ○）。\n\n#### 問4　［セントラルパークの音楽禁止に伴う競技入れ替え］\n**答え**：`[27]` ② ／ `[28]` ①（#1 and #5）\n**主ルール**：解法 A7｜会場別の制約（CPは音楽禁止）と競技の属性 `（M）＝ Uses music` を突き合わせる\n**根拠**：メモ `Problems at Central Park: We got into trouble for playing music there last year. It\u0027s prohibited!`、p.22 表 `#5 Musical Hula Hoops (M)` が CP に配置されている。\n**解き方**：CP で音楽を流すことが禁止されている（`[27]`＝②）ため、CP に置かれている音楽使用競技 **#5** を、SC 側で音楽を使わない競技と入れ替える必要があります。選択肢の中でこの条件を満たすのは **①（#1 と #5 の入れ替え）** のみです。\n**選択肢を切る（`[28]`）**：②（#2は音楽使用なのでCPに移すとNG）、③（#3も#4も音楽を使わず問題解決しない）、④（#4も#5もCP内）。\n\n#### 問5　［Flying Disc Throwing の会場レイアウト図］\n**答え**：④\n**主ルール**：解法 G10｜表の開始位置（`start at big central tree`）と裏面の配置説明（`goal ... between a hula hoop and a children\u0027s pool`）の2情報を統合する\n**根拠**：p.22 `#4 Flying Disc Throwing: start at big central tree`、p.23 `Place a large cone at the starting point and another at the goal about 100 meters away between a hula hoop and a children\u0027s pool full of water.`。\n**解き方**：\n1. スタートのコーン（`△`）が中央の大きな木（`🌳`）の位置にある → ①・②・③ を消去（①は木が中間、②は木の位置がゴール、③は木の上下にコーン）。\n2. ゴール側でコーン（`△`）がプール（`○`）とフープ（`◎`）の間（`between`）にある → **④** が完全一致！よって ④ が正答です。",
+        "structureGuide":  "- **3-1. 要点・全訳（原本冊子 p.22–23 対応）**\n【配布資料（表面）】9月21日「ファン・デー」に向けて、9月14日9:30の最終打合せ準備資料。スポーツセンター（SC）で #1 二人三脚・#2 リンボーダンス(音楽)・#3 スプーンレース・休憩所I、セントラルパーク（CP）で #4 フライングディスク・#5 音楽フラフープ(音楽)・#6 スポンジリレー・休憩所IIを実施。準備9:00・受付9:30・開始10:00。10人×6グループが順番に全種目を回る。ボランティアは #1・#3 以外の全種目と休憩所に各2名必要。\n【新種目詳細（裏面）】\n- **#2 リンボーダンス**：胸の高さのポールを音楽に合わせて反りながらくぐり、徐々に低くする。\n- **#4 フライングディスク**：スタート（大きな木）に大コーン、約100m先のゴールにフラフープと水入り子どもプールの**間**にもう1つのコーンを置く。全員同時に投げ、プールに入らずフープ内に入れる。\n- **#5 音楽フラフープ**：9本のフープを円状に並べ、音楽が止まったら素早く中に入る（同じフープに2人ならじゃんけん）。1回ごとに1本減らす。\n- **#6 スポンジリレー**：5人ずつ2列を作り、各列の先頭に水入りバケツとスポンジ、最後尾に空バケツを置く。頭上でスポンジを回し最後尾が絞って戻す。\n\n- **3-2. 構造確認**\nA1 Place (V) a large cone (O) (at the starting point) and another (O) (at the goal [about 100 meters away] [between a hula hoop and a children\u0027s pool full of water]). ※問5配置図の直結文（another＝another large cone）\nA2 The fewer throws, the better. ※構文 R74｜The 比較級 〜, the 比較級 ...（投数が少ないほど良い）\nA3 The players (S) pass (V) the wet sponges (O) (over their heads) (to the last person in line, [who squeezes the remaining water into the other bucket]). ※構文 R70｜非制限用法の who",
+        "editorMemo":  "- 現行共テ対応：現行 第5問（複数資料統合・表計算・会場レイアウト）の完全一致演習（2025本試 第5問「Event Plan」と同型！）\n- 導入・再登場ルール：解法 G10・G15・A7、構文 R70・R74\n- 紙面制作の注意点：問3（バケツ2個×2列＝4個、フープ1＋9＝10本）の検算式と、問5の2か所参照（表面のstart at big central tree＋裏面のbetween）をセットで図解する。",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/5（冊子 p.22｜Fun Day 配布資料・表と運営情報）",
+                              "src":  "assets/originals/2024-kyotsu-t-q4/p18.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/5（冊子 p.23｜新アクティビティ4種 #2・#4・#5・#6 の詳細）",
+                              "src":  "assets/originals/2024-kyotsu-t-q4/p19.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/5（冊子 p.24｜最終打合せ用メモ・ボランティア割当表）",
+                              "src":  "assets/originals/2024-kyotsu-t-q4/p20.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/5（冊子 p.25｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-t-q4/p21.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 5/5（冊子 p.26｜問4・問5 配置図4択）",
+                              "src":  "assets/originals/2024-kyotsu-t-q4/p22.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:44:00.000Z",
+        "updatedAt":  "2026-12-23T06:47:06.504Z"
+    },
+    {
+        "id":  "en-1798008434596",
+        "title":  "2024共通テスト(追試) 第5問｜Everlasting Journey（初海外旅行エッセイ・人物像変化と仏像の象徴）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "物語文・エッセイ",
+                     "時系列並替",
+                     "心理・象徴読解"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R20",
+                      "R22",
+                      "R67",
+                      "R74",
+                      "R77",
+                      "R84"
+                  ],
+        "problem":  "In your English class, you have been assigned to read a personal essay written by a graduate of your university. You will give a presentation about it using notes.\n（※原本レイアウトは「原本」タブの冊子 p.28–31 をご確認ください）\n\n```passage\nEverlasting Journey (Sugiyama Keita)\n\nSoon after turning 20, I took my first trip abroad with my friend Shinji—chosen because he always listened to others\u0027 ideas. We agreed not to make detailed plans before leaving Japan, eager for the thrill of deciding daily activities on the spot.\n\nAt the airport exit, unsure how to reach the city, a kind Japanese traveler gave us advice. When we thanked him, he said, \"Instead of just thanking me, be kind to other travelers,\" and we nodded.\n\nThe next day I left everything to Shinji. When I realized I had lost my travel pouch and panicked, Shinji calmly urged me to retrace our steps, and we recovered it at our lunch restaurant. Later at a temple, a mysterious Buddha statue looked angry from one angle and laughing from another, leaving me uneasy.\n\nThe following day, getting confused by a map en route to a waterfall, I enjoyed asking locals for directions, whereas Shinji grew quiet and irritable. Not knowing how to handle his annoyance, I felt hurt when he suggested spending the next day apart.\n\nAlone the next day at ancient ruins, I saw a frustrated traveler struggling to ask locals about buses. After some hesitation, I helped him; when he thanked me, I shared the airport traveler\u0027s story, and he remarked that challenging situations let us discover hidden parts of ourselves.\n\nThat night, feeling down because Shinji had visited six sites to my two, I felt comforted when Shinji showed empathy, admitting he felt bored alone and would have had more fun with a friend. Before flying home, I bought a miniature of that Buddha statue—its face no longer bothered me; it symbolized my trip.\n\nOne year later, my friendship with Shinji is stronger despite disagreements because I learned to view him like that Buddha statue. By continuing to apply travel lessons to life, I will grow closer to my ideal self.\n```\n\n**Your notes**: `2. Keita\u0027s character: He [ 30 ], but [ 31 ].` / `3. How Keita describes Shinji: [ 32 ] → [ 33 ] → [ 34 ] → [ 35 ]` / `4. Scene 1 (helped traveler): [ 36 ]` \u0026 `Scene 2 (bought figure): [ 37 ]` / `5. What Keita learns: [ 38 ]`\n\n**問1**　Choose the best options for `[ 30 ]` and `[ 31 ]`. (The order does not matter.)\n① can be at a loss in difficult situations\n② likes to plan and act individually\n③ refuses to talk with other people\n④ welcomes adventurous experiences\n⑤ willingly helps local people\n\n**問2**　Choose **four** out of five descriptions (①–⑤) of Shinji and put them in the correct order. `[ 32 ] → [ 33 ] → [ 34 ] → [ 35 ]`\n① Displays his negative emotions\n② Gets angry at what others say to him\n③ Is reliable and shows leadership\n④ Relates to the feelings of others to cheer them up\n⑤ Respects the opinions of people around him\n\n**問3**　Scene 1 (Keita helped a traveler) shows that he `[ 36 ]`.\n① had improved at reading maps\n② remembered the promise he had made\n③ tried to change his bad memory into a good one\n④ wanted to communicate with foreign people\n\n**問4**　Scene 2 (Keita bought the figure for himself) implies that he `[ 37 ]`.\n① tried to change his relationship with his friend\n② wanted to remember what he did in the temple\n③ was starting to accept different sides of a person\n④ was thinking of visiting the country again\n\n**問5**　What Keita learns after his trip (`[ 38 ]`):\n① Imagining our ideal self is helpful for traveling.\n② It is important to find a good travel companion.\n③ Personal development can happen through travel.\n④ Traveling can help us become better at planning.",
+        "answerList":  "- 問1 [30]・[31]：①・④（順不同）\n- 問2 [32]→[35]：⑤→③→①→④\n- 問3 [36]：②\n- 問4 [37]：③\n- 問5 [38]：③",
+        "explanations":  "#### 問1　［Keita の性格の二面性（`but` の対比）］\n**答え**：①・④（順不同）\n**主ルール**：読解 R22｜ノートの逆接 `He [30], but [31].` に注目し、プラス面（冒険心）とマイナス面（トラブル時の狼狽）のペアを選ぶ\n**根拠**：\n- **④ ○**（`welcomes adventurous experiences`）：第1段落 `not arrange detailed travel plans ... experience the thrill of choosing what to do each day ... burst with anticipation!`\n- **① ○**（`can be at a loss in difficult situations`）：第3段落 `left my travel pouch ... in a panic`、第4段落 `had no idea how to handle the suddenly annoyed Shinji`\n**選択肢を切る**：② ×（計画嫌い・友人同行）、③ ×（地元住民と話すのを楽しんだ）、⑤ ×（助けたのは地元民ではなく別の旅行者）。\n\n#### 問2　［Keita から見た Shinji 像の推移（時系列並替）］\n**答え**：`[32]` ⑤ → `[33]` ③ → `[34]` ① → `[35]` ④（不要：②）\n**主ルール**：解法 R67｜段落を追うごとに変化する Shinji の描写を1つずつ対応させる\n**根拠**：\n1. **⑤**（第1段落）：`always willing to listen to others and consider their ideas`（周囲の意見を尊重する）\n2. **③**（第3段落）：`left everything up to Shinji ... calmly urged me ... took the initiative to resolve the situation`（頼りになりリーダーシップを発揮）\n3. **①**（第4段落）：`spoke less and less ... irritable ... suddenly annoyed`（負の感情を見せる）\n4. **④**（第6段落）：`sensing my disappointment, showed his empathy and said ...`（相手の気持ちに寄り添って励ます）\n- 不要な **②**：他人の発言に怒ったのではなく、地図が分かりにくく道に迷ってイライラしただけです。\n\n#### 問3　［Scene 1：別の旅行者を助けた意味］\n**答え**：②\n**主ルール**：読解 R20｜第2段落の伏線（空港の日本人旅行者へのうなずき）と第5段落の回収（その話を相手に伝える）を結ぶ\n**根拠**：第2段落 `\"Instead of just thanking me, be kind to other travelers,\" he said. Nodding, we acknowledged his request`、第5段落 `I told him the story about the traveler that had assisted Shinji and me.`。\n**解き方**：空港で受けた「他の旅行者に親切にしてあげて」という頼み（約束）を覚えて実践したため、②（`remembered the promise he had made`）が正答です。\n\n#### 問4　［Scene 2：仏像のミニチュアを買った象徴的意味］\n**答え**：③\n**主ルール**：読解 R20｜見る角度で怒ったり笑ったり見える仏像と、最終段落の `look at Shinji the same way I looked at the figure of the Buddha` を直結させる\n**根拠**：第3段落 `looked angry from one angle, but seemed to be laughing from another`、第7段落 `Its face did not bother me that much; in fact, I thought it symbolized my trip.`、最終段落 `I learned to look at Shinji the same way I looked at the figure of the Buddha.`。\n**解き方**：見る角度によって異なる表情を持つ仏像のように、人間にも良い面・イライラする面など多面性があることを受け入れ始めた象徴なので、③（`was starting to accept different sides of a person`）が正答です。\n\n#### 問5　［旅の後に Keita が学んだこと］\n**答え**：③\n**主ルール**：読解 R1｜最終段落の結び（`continue to find lessons from my traveling experiences, and apply them to my life, I will someday become closer to being the kind of person I want to be`）を主題として捉える\n**解き方**：旅の経験から学びを得て人生に活かすことで理想の自分に近づける＝「旅を通じて人間的成長が起こり得る（`Personal development can happen through travel.`）」の ③ が正答です。\n**選択肢を切る**：①（理想の自分を想像することが旅に役立つ、は因果が逆）・②（同行者選びの重要性ではない）・④（計画力が上がったとは述べていない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.28–29 対応）**\nA1 7時間のフライト中ずっと落ち着かなかった。20歳になってすぐ初めての海外旅行を決意し、隣には人の意見をよく聞く親友シンジがいた。事前計画を立てず毎日現地で決めるスリルを味わうことに合意し、この旅が自分を成長させると確信していた。\nB1 空港出口で市内への行き方がわからず困っていると、日本人旅行者が親切に教えてくれ「お礼の代わりに他の旅行者に親切にしてあげて」と言い、私たちはうなずいた。\nC1 翌日すべてをシンジに任せ博物館を楽しんだが、午後ポーチを置き忘れてパニックに。しかしシンジが冷静に振り返るよう促し昼食の店で無事回収でき、彼の主導力に感心した。最後に訪れた寺では、角度によって怒ったり笑ったり見える不思議な仏像に少し不気味さを感じた。\nD1 その翌日、滝へ向かう途中で地図が難しく迷った。私は地元民に道を聞くのを楽しんだが、シンジは次第に無口で不機嫌になった。どう対処すべきかわからず、宿に戻ると翌日別行動を提案され少し傷ついたが受け入れた。\nE1 翌日ひとりで古代遺跡へ行き、帰りのバス停で地元民と意思疎通できず困っている旅行者を勇気を出して助けた。感謝されて空港の日本人旅行者の話をすると、「でも助けると決めたのは君だ。困難な状況で知らなかった自分の一面を発見できることがある」と言われた。\nF1 その夜の夕食でシンジは6か所回ったと話し、2か所しか行けなかった私は計画力のなさに落ち込んだ。だがシンジは私の落胆を察し「一人だと退屈ですぐ出ただけ、友達と一緒の方が楽しかったよ」と共感してくれて気が楽になった。\nG1 帰国数時間前、土産物屋であの仏像の小さな置物を思わず買った。その顔はもう気にならず、むしろこの旅を象徴していると思えた。\nH1 1年後、予想した劇的な変化はなかったが、時に意見が食い違ってもシンジとの友情は深まった。仏像を見たのと同じ見方でシンジを見られるようになったからだ。これからも旅の学びを人生に活かせば、理想の自分に近づけるだろう。私の旅はまだ始まったばかりだ。\n\n- **3-2. 構造確認**\nA3 Next to me (M) was (V) my good friend Shinji (S), (eagerly gazing out the window). ※構文 R84｜場所句の前置による倒置\nE5 \"But, it was you [who decided to help me].\" ※構文 R74｜強調構文 It was X who ...\nF3 I (S) felt (V) better (C), (however), (after Shinji, (sensing my disappointment), showed (V\u0027) his empathy (O\u0027) and said (V\u0027) ...). ※構文 R77｜分詞構文の挿入\nF4 I (S) would\u0027ve had (V) more fun (O) (with a friend). ※仮定法過去完了（友達と一緒ならもっと楽しかっただろうに）",
+        "editorMemo":  "- 現行共テ対応：現行 第6問（長編物語文・人物像推移・象徴読解）の完全一致演習\n- 導入・再登場ルール：読解 R1・R20・R22、解法 R67、構文 R74・R77・R84\n- 紙面制作の注意点：問4の「怒り顔と笑い顔の両面を持つ仏像＝シンジの頼もしい面とイライラする面の両面」の比喩対応を図解で結ぶ。",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/4（冊子 p.28｜Everlasting Journey 本文①）",
+                              "src":  "assets/originals/2024-kyotsu-t-q5/p23.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/4（冊子 p.29｜Everlasting Journey 本文②）",
+                              "src":  "assets/originals/2024-kyotsu-t-q5/p24.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/4（冊子 p.30｜発表ノート・問1）",
+                              "src":  "assets/originals/2024-kyotsu-t-q5/p25.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/4（冊子 p.31｜問2〜問5）",
+                              "src":  "assets/originals/2024-kyotsu-t-q5/p26.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:43:00.000Z",
+        "updatedAt":  "2026-12-23T06:47:14.573Z"
+    },
+    {
+        "id":  "en-1798008442345",
+        "title":  "2024共通テスト(追試) 第6問A｜Belief Perseverance（信念の固執・心理学説明文と発表ノート）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "心理学・説明文",
+                     "アウトライン完成",
+                     "段落要旨"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R22",
+                      "R66",
+                      "R74"
+                  ],
+        "problem":  "Your English teacher has assigned this article to you. You need to prepare notes to give a short talk.\n（※原本レイアウトは「原本」タブの冊子 p.32–35 をご確認ください）\n\n```passage\nBelief Perseverance\n\nParagraph 1: Belief perseverance (BP) is the psychological tendency to maintain an existing belief despite new information. Neither inherently good nor bad, it can cause conflicts from personal issues to social phenomena.\n\nParagraph 2: In a 1980 experiment by Craig A. Anderson et al., participants were given evidence suggesting risk-taking firefighters performed better; surprisingly, even after learning the evidence was false, they remained reluctant to change their conclusions. This stems partly from confirmation bias (seeking information consistent with existing beliefs) and the backfire effect (clinging even more firmly when others try to disprove our beliefs).\n\nParagraph 3: 19th-century physician Ignaz Philip Semmelweis used data showing handwashing reduced deadly childbirth fever, yet handwashing was uncommon among doctors. The medical community ignored, rejected, and harassed him, accepting his claim only long after his death—a social reaction against innovators termed the Semmelweis reflex.\n\nParagraph 4: Understanding BP gives insight into persuasion. If your family opposes studying abroad believing the city is dangerous, showing crime-rate data may trigger a backfire effect; instead, asking a teacher to speak on your behalf leverages people\u0027s tendency to trust authority.\n\nParagraph 5: Do not immediately reject hard-to-believe information; remind yourself of BP. Yet persistence of existing beliefs can also be desirable or necessary today to protect us from unreliable or fake Internet information—taking time to verify before accepting new claims helps keep life balanced.\n```\n\n**Your notes**: `BP can be [ 39 ].` / `Outline by paragraph: 1. Introduction to BP / 2. Experiment and explanation / 3. [ 40 ] / 4. [ 41 ] / 5. Final remarks` / `The firefighters story shows us that [ 42 ].` / `Learning about the nature of human psychology helps us to [ 43 ].`\n\n**問1**　Choose the best option for `[ 39 ]`.\n① a barrier which stops people from expressing their opinions\n② a cause of positive or negative outcomes for anyone\n③ a major disadvantage for people who are easily convinced\n④ an obstacle preventing us from keeping our beliefs strong\n\n**問2**　Choose the best options for `[ 40 ]` (Para 3) and `[ 41 ]` (Para 4).\n① A story of a doctor who rejected handwashing\n② An example of the social consequences of BP\n③ An example showing the difficulty of understanding others\n④ Application of BP knowledge when convincing others\n⑤ Strategies for effectively countering new information\n⑥ Tendency to search for advice from specialists\n\n**問3**　Choose the best option for `[ 42 ]`.\n① BP appears to have an influence on anyone, even in situations one wouldn\u0027t expect\n② confirmation bias is found when people want to believe new information\n③ the backfire effect often happens when a stubborn person\u0027s opinion is rejected\n④ the Semmelweis reflex is often observed in occupations where risks are common\n\n**問4**　Choose the best option for `[ 43 ]`.\n① analyze historical discoveries from a scientific point of view\n② make reasonable decisions when dealing with new information\n③ recognize immediately whether given information is true or not\n④ understand when it is appropriate or necessary to take risks",
+        "answerList":  "- 問1 [39]：②\n- 問2 [40]：② ／ [41]：④\n- 問3 [42]：①\n- 問4 [43]：②",
+        "explanations":  "#### 問1　［BP（信念の固執）の両面性］\n**答え**：②\n**主ルール**：読解 R22｜第1段落（`neither good nor bad`・対立を引き起こす負の側面）と最終段落（フェイク情報から身を守る正の側面）を統合する\n**根拠**：第1段落 `Although this tendency itself is neither good nor bad, it may cause conflicts`、第5段落 `Belief perseverance can also protect you from potentially fake information.`。\n**解き方**：BP 自体は善悪どちらでもなく、誰にとっても良い結果（偽情報からの防御）にも悪い結果（対立・拒絶）にもなり得るため、②（`a cause of positive or negative outcomes for anyone`）が正答です。\n**選択肢を切る**：①（意見表明を阻む壁ではない）・③（すぐ納得する人の不利ではなく頑固さ）・④（信念維持を妨げるのではなく維持してしまう傾向）。\n\n#### 問2　［第3段落・第4段落の見出し決定］\n**答え**：`[40]` ② ／ `[41]` ④\n**主ルール**：読解 R1｜各段落のキーワード（第3段落：`in one group in society` / `social reaction`、第4段落：`family strongly opposes` → `alternative approach`）を見出しと結ぶ\n**根拠**：\n- 第3段落（`[40]` → **②**）：医師集団がセンメルヴェイスの手洗い説を排斥した「社会的反応（`social reaction`）」の事例 ＝ `An example of the social consequences of BP`。（※①は手洗いを拒んだ医師の話ではなく、手洗いを提唱して排斥された医師なので×！）\n- 第4段落（`[41]` → **④**）：留学に反対する家族を説得する際、バックファイア効果を避けて先生（権威）に代弁してもらう応用例 ＝ `Application of BP knowledge when convincing others`。\n\n#### 問3　［消防士実験（1980年）が示すこと］\n**答え**：①\n**主ルール**：読解 R15｜`Surprisingly, even after the participants were told that the evidence was false, they were reluctant to change their conclusions.` の要点を正確に言い換える\n**根拠**：第2段落 `Surprisingly, even after the participants were told that the evidence was false, they were reluctant to change their conclusions.`。\n**解き方**：「証拠が偽物だと知らされた後でさえ」という予想外の状況でも結論を変えたがらなかったことから、①（BP は予想しない状況でも誰にでも影響を与え得る）が正答です。\n**選択肢を切る**：\n- ② ×：確証バイアスは新情報を信じたいときではなく「既存信念に合う情報」を探す傾向です。\n- ③ ×：消防士の実験はバックファイア効果の説明ではなく、そもそも偽の証拠提示実験です。\n- ④ ×：センメルヴェイス反射は第3段落の話で、危険職業の話ではありません。\n\n#### 問4　［記事全体からの実践的教訓］\n**答え**：②\n**主ルール**：読解 R1｜最終段落の「即座に拒絶せず、時間をかけて確かめてから判断する」を総括する\n**根拠**：第5段落 `be careful not to reject it immediately ... take time to find out more before accepting new information. ... Understanding human nature is one of the keys to keeping your life balanced.`。\n**解き方**：新しい情報に向き合う際、即断せず冷静・合理的に判断するのに役立つ（`make reasonable decisions when dealing with new information`）の ② が正答です。\n**選択肢を切る**：③ ×（真偽を「即座に（`immediately`）」見分けるのではなく、時間をかけて調べること！）。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.32–33 対応）**\n【第1段落】学校の時代遅れの校則改定を提案して却下される背景には、新情報があっても既存信念を維持してしまう心理特性「信念の固執（BP）」があるかもしれない。この傾向自体は善でも悪でもないが、個人問題から社会現象まで対立を生み得る。\n【第2段落】1980年のアンダーソンらの研究では、リスクを取る消防士の方が優秀だという証拠を示した後、その証拠は偽物だと伝えても被験者は結論を変えたがらなかった。背景には既存信念に合う情報ばかり探す「確証バイアス」や、反証されるほど信念に固執する「バックファイア効果」がある。\n【第3段落】19世紀の医師センメルヴェイスは手洗いが産褥熱の死者を減らすとデータで示したが、当時の医療界に無視・排斥され嫌がらせまで受け、死後長く経ってから認められた。革新者への集団の攻撃的反応は「センメルヴェイス反射」と呼ばれる。\n【第4段落】BP の理解は人々の行動への洞察を与える。留学先の治安を心配する家族に犯罪率データを示しても逆効果（火に油）になり得るため、権威の意見を信じやすい心理を活かして先生に話してもらうといった別アプローチが有効だ。\n【第5段落】信じがたい情報でも即座に拒絶しないよう注意しつつも、ネット上に偽情報があふれる現代では既存信念の維持が偽情報から身を守る面もある。新情報を受け入れる前に時間をかけて調べ、人間性を理解することがバランスの取れた生活の鍵だ。\n\n- **3-2. 構造確認**\nB5 (Also), (in some cases), the more others attempt to prove our beliefs wrong, the more firmly we stick to them, [, which is called the backfire effect]. ※構文 R74｜The 比較級 〜, the 比較級 ... ＋非制限用法 which\nD3 (Even after showing them data [on the city\u0027s crime rate]), you (S) may find out (V) 〈that your efforts (S\u0027) end up (only) adding fuel to the fire〉 (O). ※end up -ing（結局〜することになる）\nE5 (Remember that) the Internet (S) conveys (V) not only accurate but also unreliable information (O). ※構文 R66｜not only A but also B",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（心理学説明文・段落見出し・実践的教訓）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15・R22、構文 R66・R74\n- 紙面制作の注意点：問2①（手洗いを「拒否した」医師 ← 逆！）と問4③（immediately 判別 ← 逆！）の引っ掛けを強調する。",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/4（冊子 p.32｜Belief Perseverance 本文①）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6a/p27.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/4（冊子 p.33｜Belief Perseverance 本文②）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6a/p28.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/4（冊子 p.34｜発表ノート）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6a/p29.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/4（冊子 p.35｜問1〜問4）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6a/p30.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:42:00.000Z",
+        "updatedAt":  "2026-12-23T06:47:22.324Z"
+    },
+    {
+        "id":  "en-1798008449894",
+        "title":  "2024共通テスト(追試) 第6問B｜\"Smart\" Fabrics（メタファブリック＆音響繊維・科学発表スライド完成）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2024",
+                     "追試",
+                     "科学説明文",
+                     "スライド完成",
+                     "実験手順整理"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R65",
+                      "R66",
+                      "R67",
+                      "R71",
+                      "R78"
+                  ],
+        "problem":  "You are preparing for a science fair presentation on a scientific discovery, using the following magazine article.\n（※原本レイアウト・スライド1〜6は「原本」タブの冊子 p.36–40 をご確認ください）\n\n```passage\n\"Smart\" Fabrics\n\nTraditional fabrics evolved with human needs: linen (from flax) reflects solar heat with great airflow for warm climates, whereas mass-produced cotton can feel heavy and trap heat in hot, humid weather.\n\nModern \"smart\" fabrics weave flexible synthetic fibers into cloth for added functions. Scientists at Huazhong University of Science and Technology created heat-deflecting \"metafabric\" to ease heat discomfort. In a one-hour direct-sunlight test using a half-cotton, half-metafabric vest, skin temperature soared to 37°C under cotton but rose only 1°C (from 31°C to 32°C) under metafabric.\n\nAnother breakthrough detects sound using piezoelectric materials (which convert mechanical bending into electrical signals, like the human ear). MIT and Rhode Island School of Design researchers wove piezoelectric fiber into \"acoustic fabric.\" In Experiment 1, they sewed two pieces onto the back of a shirt and clapped hands at various angles; the fiber converted sound into mechanical vibrations and then electrical signals stored on a device, pinpointing sound direction—promising for hearing aids in noisy settings.\n\nIn Experiment 2, attaching a single acoustic fiber across the chest acted like a fabric stethoscope, accurately detecting subtle cardiac signals (plus potential respiratory/pulse tracking and maternity wear monitoring unborn babies\u0027 heartbeats).\n\nBeyond clothing, cooling smart fabrics fit tents, car covers, curtains, and sunshades, while acoustic fabrics can join spacecraft coatings to monitor cosmic debris, detect building cracks/strains, or form nets monitoring fish. Best of all, some smart fabrics are even machine-washable.\n```\n\n**Presentation Slides (1–6)**\n- Slide 1 Title: `[ 44 ]` | Slide 2: Traditional (Linen, Cotton) vs Smart (Metafabric, Acoustic fabric)\n- Slide 3 (Metafabric Experiment — 60 min exposure): Implication `[ 45 ]`\n- Slide 4 (Acoustic Fabric Exp 1 Procedure): 1. Acoustic fabric woven into shirt → 2. `[ 46 ]` → 3. Sound converted into electrical signals → 4. `[ 47 ]` → Result: Directions of claps identified\n- Slide 5 (Acoustic Fabric Exp 2): Future benefits: `[ 48 ]`, Maternity clothing\n- Slide 6 (Applications Beyond Clothing `[ 49 ]`): A. Find weak places in buildings / B. Listen for debris in space / C. Locate a crying baby / D. Protect vehicles from the sun\n\n**問1**　Best title for Slide 1 (`[ 44 ]`):\n① Bio-Based Textile Innovation\n② First Fabric That Addresses New Challenges\n③ Great Advantages of Clever Textiles\n④ The History of Fiber Design\n\n**問2**　Implication of the Huazhong University experiment on Slide 3 (`[ 45 ]`):\n① It is far easier to create an outfit that keeps you warm.\n② Light-colored fabric is more suitable for reflecting the sunlight.\n③ The newly invented fabrics can keep people comfortable in hot weather.\n④ You should wear a shirt made of the metafabric over your other clothing.\n\n**問3**　Summarize Steps 2 (`[ 46 ]`) and 4 (`[ 47 ]`) on Slide 4:\n① Mechanical vibrations were bent by the fabric.\n② Sounds from various directions were made.\n③ The acoustic fabric recorded the sounds.\n④ The output from each fiber was saved.\n⑤ The researchers moved a shirt to different places.\n⑥ Various types of sounds were measured by a shirt.\n\n**問4**　Possible benefit on Slide 5 (`[ 48 ]`):\n① A person with irregular cardiac activity can get help.\n② Acoustic fabric can give a person directions on the street.\n③ It can help a person breathe more deeply and easily.\n④ It can reduce noise levels and answer phone calls.\n\n**問5**　Which error on Slide 6 should you **remove**? `[ 49 ]`\n① A　② B　③ C　④ D",
+        "answerList":  "- 問1 [44]：③\n- 問2 [45]：③\n- 問3 [46]：② ／ [47]：④\n- 問4 [48]：①\n- 問5 [49]：③",
+        "explanations":  "#### 問1　［Slide 1：発表全体タイトルの選定］\n**答え**：③\n**主ルール**：読解 R1｜元記事タイトル `\"Smart\" Fabrics` の言い換え（`Clever Textiles`）と記事全体の焦点（生活を高める多彩な利点）を押さえる\n**根拠**：タイトル `\"Smart\" Fabrics`、最終段落 `new fabrics can enhance our lives in many ways`。\n**解き方**：スマートファブリック（`Clever Textiles`）が冷却・補聴・健康監視・衣類外応用まで多くの利点をもたらす記事なので、③（`Great Advantages of Clever Textiles`）が正答です。\n**選択肢を切る**：① ×（スマート繊維は合成繊維 `synthetic fibers` でありバイオ由来中心ではない）・② ×（最初の1種類ではない）・④ ×（繊維設計の歴史全体が主題ではない）。\n\n#### 問2　［Slide 3：メタファブリック実験の示唆］\n**答え**：③\n**主ルール**：読解 R15｜実験結果（綿の下は37℃まで急上昇 vs メタファブリックの下は31℃→32℃と1℃上昇のみ）から意義を読み取る\n**根拠**：第2段落 `create clothes that ease the discomfort people suffer when the temperature rises. ... Underneath the cotton, the skin temperature soared to 37°C. In contrast, underneath the metafabric, the temperature rose by just one degree, from 31°C to 32°C.`。\n**解き方**：新開発の生地が暑い天候でも人々を快適に保てることを示しているため、③ が正答です。\n**選択肢を切る**：①（保温ではない）・②（生地の色の濃淡の比較ではない）・④（他の服の上から重ね着する話ではない）。\n\n#### 問3　［Slide 4：音響繊維実験1の手順整理］\n**答え**：`[46]` ② ／ `[47]` ④\n**主ルール**：解法 R67｜実験手順4ステップを本文の順序通りに1対1対応させる\n**根拠**：第4段落 `They sewed two pieces of acoustic fabric onto the back of a shirt. [1] Then, they clapped their hands at various angles away from the shirt. [2 → ②] The fiber converted the sound first into mechanical vibrations, then into electrical signals [3] that were stored on a device. [4 → ④]`。\n**解き方**：\n- Step 2（`[46]`）：シャツからさまざまな角度で手を叩いた ＝ **② `Sounds from various directions were made.`**\n- Step 4（`[47]`）：電気信号が機器に保存された ＝ **④ `The output from each fiber was saved.`**\n\n#### 問4　［Slide 5：音響繊維実験2（聴診器機能）の将来メリット］\n**答え**：①\n**主ルール**：読解 R20｜`monitor a person\u0027s subtle cardiac features` / `accurately detected the wearer\u0027s heart signals` から医療上の恩恵を推論する\n**根拠**：第5段落 `act as fabric stethoscopes to monitor a person\u0027s subtle cardiac features. ... accurately detected the wearer\u0027s heart signals.`。\n**解き方**：微妙な心拍の異変を衣類が正確に検知できるため、「不整脈など心臓活動に異常がある人の助けになり得る（`A person with irregular cardiac activity can get help.`）」の ① が正答です。\n**選択肢を切る**：②（道案内ではない）・③（呼吸の状態を「追跡」するのであり「深く楽に呼吸させる」わけではない）・④（騒音低減や通話応答ではない）。\n\n#### 問5　［Slide 6：衣類以外の応用（誤り削除）］\n**答え**：③（C. To locate a crying baby）\n**主ルール**：解法 R65｜第6段落（`applications of smart fabrics beyond clothing`）の具体例と照合し、混入した誤り1項目を切る\n**根拠**：第6段落 `car covers ... sunshade products`（D ○）、`spacecraft coatings to monitor cosmic debris`（B ○）、`detect cracks or strains in buildings`（A ○）。\n**解き方**：**C（泣いている赤ちゃんの居場所を特定する）**は本文に記載がない誤り（マタニティウェアで胎児の心拍を確認する話＝衣類用途であり、泣く赤ちゃんの探索ではない）なので、③ が正答です。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.36–37 対応）**\n【第1段落】布地は生活様式やニーズに合わせて進化してきた。亜麻（flax）から作られるリネンは世界最古の織物の一つで、太陽熱を反射し通気性が良く温暖な気候に最適だ。しかし工業化と人口増加に伴い大量生産に向く綿が普及した。もっとも綿は重く体熱をこもらせ高温多湿では不快になり得る。\n【第2段落】技術進歩により柔軟な合成繊維を織り込んで新機能を持たせた「スマートファブリック」が誕生した。華中科技大学の科学者らは熱をそらす「メタファブリック」を開発。片側が綿・もう片側がメタファブリックのベストを着て直射日光に1時間当たる実験では、綿の下の皮膚温は37℃に急上昇したのに対し、メタファブリックの下は31℃から32℃へと1℃しか上がらなかった。\n【第3・4段落】もう一つの興味深い例は音を検知する布だ。人間の耳やマイクの圧電材料と同様に機械的振動を電気信号へ変える圧電繊維を織り込み、MITとロードアイランド・スクール・オブ・デザインの研究チームが「音響ファブリック」を開発。シャツの背に2枚縫い付けて様々な角度から手を叩く実験で、繊維が音を振動→電気信号へ変えて機器に保存し、音の方向を正確に特定できた。騒音下での補聴器応用が期待される。\n【第5段落】音響繊維は呼吸・脈拍・心臓の状態監視にも応用可能で、胸に1本付けた実験では布製聴診器のように着用者の微細な心拍信号を正確に検知でき、マタニティウェアで胎児の心拍確認にも使える可能性が示された。\n【第6・7段落】衣類以外にも、冷却繊維はテント・車カバー・カーテン・日よけに、音響繊維は宇宙船の宇宙ゴミ監視コーティング・建物のひび割れ検知・海の魚監視網に応用できる。しかも一部は洗濯機で洗えるのだ！\n\n- **3-2. 構造確認**\nB4 In their experiment, a participant (S) wore (V) a vest [consisting of two halves—one half cotton and the other half metafabric] (O) and was exposed (V) (to direct sunlight) (for an hour). ※構文 R78｜現在分詞句による後置修飾\nE2 Another experiment (S) tested (V) 〈whether clothes [with acoustic fibers] (S\u0027) could act (V\u0027) (as fabric stethoscopes) (to monitor a person\u0027s subtle cardiac features)〉 (O). ※構文 R71｜名詞節を導く whether（〜かどうか）\nG2 ..., but the coolest things [about these fabrics] (S) are (V) 〈that you (S\u0027) can get (V\u0027) \"smart\" (C\u0027) (while wearing them)〉 and 〈(that) some of them (S\u0027\u0027) are (V\u0027\u0027) machine-washable (C\u0027\u0027)〉 (C). ※構文 R66｜補語 that 節の並列",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（科学説明文・スライド6枚完成・実験手順・誤り削除）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15・R20、解法 R65・R67、構文 R66・R71・R78\n- 紙面制作の注意点：問4③（呼吸を「追跡する」≠「楽に呼吸させる」）と問5③（胎児の心拍確認 ≠ 泣く赤ちゃんを探す）のすり替えパターンを対比で示す。",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/5（冊子 p.36｜\"Smart\" Fabrics 本文①：伝統繊維・メタファブリック）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6b/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/5（冊子 p.37｜\"Smart\" Fabrics 本文②：音響繊維実験と衣類外の応用）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6b/p32.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/5（冊子 p.38｜科学フェア発表スライド 1〜6）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6b/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/5（冊子 p.39｜問1〜問3）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6b/p34.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/5（冊子 p.40｜問4・問5）",
+                              "src":  "assets/originals/2024-kyotsu-t-q6b/p35.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-23T06:41:00.000Z",
+        "updatedAt":  "2026-12-23T06:47:29.876Z"
+    },
+    {
         "id":  "en-1797905646072",
         "title":  "2024共通テスト 第1問A｜International Night（語学学校の国際交流イベントチラシ）",
         "category":  "長文読解",

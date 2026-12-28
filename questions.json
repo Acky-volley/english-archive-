@@ -1,5 +1,421 @@
 [
     {
+        "id":  "en-1798431511190",
+        "title":  "2022共通テスト 第1問A｜Popular Brazilian Fruits（ブラジルの果物レシピ本・条件検索）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "レシピ本・一覧表",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R65",
+                      "A7"
+                  ],
+        "problem":  "You are studying about Brazil in the international club at your senior high school. You find a Brazilian cookbook and read about fruits used to make desserts.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nPopular Brazilian Fruits\n\n- Cupuaçu: Smells and tastes like chocolate; great for desserts such as cakes and with yogurt; Brazilians love its chocolate-flavored juice.\n- Jabuticaba: Looks like a grape; eat within three days of picking for a sweet flavor; after they get sour, use them for making jams, jellies, and cakes.\n- Pitanga: Comes in red and green varieties; use the sweet red one for making cakes; the sour green one is only for jams and jellies.\n- Buriti: Orange inside like a peach or mango; tastes very sweet and melts in your mouth; best for ice cream, cakes, and jams.\n```\n\n**問1**　Both *cupuaçu* and *buriti* can be used to make [ 1 ].\n① a cake　② chocolate　③ ice cream　④ yogurt\n\n**問2**　If you want to make a sour cake, the best fruit to use is [ 2 ].\n① *buriti*　② *cupuaçu*　③ *jabuticaba*　④ *pitanga*",
+        "answerList":  "- 問1 [1]：①\n- 問2 [2]：③",
+        "explanations":  "#### 問1　［2種類の果物の共通用途］\n**答え**：①（a cake）\n**主ルール**：解法 A7｜Cupuaçu と Buriti の箇条書きを見比べて共通するデザートを特定する\n**根拠**：Cupuaçu `Great for desserts, such as cakes, and with yogurt`、Buriti `Best for ice cream, cakes, and jams`。\n**解き方**：両方に共通して作れるのは **cakes（① a cake）** です。\n**選択肢を切る**：②（Cupuaçu はチョコのような味・香りがするだけでチョコを作るわけではない）・③（Buriti のみ）・④（Cupuaçu のみ、しかもヨーグルトに添える）。\n\n#### 問2　［酸っぱいケーキ（sour cake）に最適な果物］\n**答え**：③（jabuticaba）\n**主ルール**：解法 R65｜2条件（`sour`＋`cake`）を同時に満たす1つを限定語 `only` に注意して選ぶ\n**根拠**：Jabuticaba `After they get sour, use them for making jams, jellies, and cakes.`。\n**解き方**：酸っぱくなった後にジャム・ゼリー・**ケーキ**作りに使えるのは **jabuticaba（③）** です。\n**選択肢を切る**：④ ×（Pitanga の酸っぱい緑種は `only for jams and jellies`＝ジャムとゼリー専用でケーキには使わない！限定語 `only` の典型トラップ）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4 対応）**\n- **クプアス**：チョコのような香りと味。ケーキなどのデザートやヨーグルトと一緒に最高。チョコ風味のジュースが人気。\n- **ジャブチカバ**：ブドウに似た見た目。甘く食べるなら収穫後3日以内に。酸っぱくなったらジャム・ゼリー・ケーキ作りに使う。\n- **ピタンガ**：赤と緑の2品種。甘い赤はケーキ作りに使い、酸っぱい緑はジャムとゼリー専用。\n- **ブリチ**：中は桃やマンゴーのようにオレンジ色。とても甘く口で溶ける。アイス・ケーキ・ジャムに最適。\n\n- **3-2. 構造確認**\nA1 Eat (V) them (O) (within three days of picking) (for a sweet flavor). ※within 〜（〜以内に）\nA2 (After they (S\u0027) get (V\u0027) sour (C\u0027)), use (V) them (O) (for making jams, jellies, and cakes). ※問2の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（実用表・条件検索）の直結演習\n- 導入・再登場ルール：解法 A7・R65\n- 紙面制作の注意点：問2④の限定語 `only for jams and jellies` による消去を強調する。",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜Popular Brazilian Fruits 4種紹介）",
+                              "src":  "assets/originals/2022-kyotsu-q1a/p05.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-q1a/p06.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:25:00.000Z",
+        "updatedAt":  "2026-12-28T04:18:31.168Z"
+    },
+    {
+        "id":  "en-1798431518073",
+        "title":  "2022共通テスト 第1問B｜Name a Baby Giraffe（トロント市動物園・赤ちゃんキリン命名コンテスト）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "ウェブサイト告知",
+                     "日程・条件照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R65",
+                      "R66"
+                  ],
+        "problem":  "You are looking at the website for the City Zoo in Toronto, Canada and you find an interesting contest announcement.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nContest! Name a Baby Giraffe (City Zoo)\nA healthy baby giraffe (66 kg, 180 cm) was born on May 26 to parents Billy and Noelle.\n\nHow to Enter:\n- Click Enter Here to submit your name idea.\n- Names accepted from 12:00 a.m. on June 1 until 11:59 p.m. on June 7.\n- Watch the baby giraffe on the live web camera for ideas.\n- Each submission costs $5 (all proceeds go toward feeding the baby giraffe).\n\nContest Schedule:\n- June 8: Zoo staff choose five finalists and post them by 5:00 p.m.\n- June 9: Parents pick the winning name on live stream (11:00 a.m.–12:00 p.m.); check website after 12:00 p.m.\n\nPrizes:\n- All five finalists receive free one-day zoo passes valid until the end of July.\n- The winning-name submitter also gets a special photo of the baby giraffe with his family plus a private Night Safari Tour.\n```\n\n**問1**　You can enter this contest between [ 3 ].\n① May 26 and May 31　② June 1 and June 7　③ June 8 and June 9　④ June 10 and July 31\n\n**問2**　When submitting your idea for the baby giraffe\u0027s name, you must [ 4 ].\n① buy a day pass　② pay the submission fee　③ spend five dollars at the City Zoo　④ watch the giraffe through the website\n\n**問3**　If the name you submitted is included among the five finalists, you will [ 5 ].\n① get free entry to the zoo for a day\n② have free access to the live website\n③ meet and feed the baby giraffe\n④ take a picture with the giraffe\u0027s family",
+        "answerList":  "- 問1 [3]：②\n- 問2 [4]：②\n- 問3 [5]：①",
+        "explanations":  "#### 問1　［応募受付期間の確認］\n**答え**：②（June 1 and June 7）\n**主ルール**：読解 R15｜複数の日付（誕生5/26・応募6/1〜6/7・最終候補6/8・発表6/9・パス有効7月末）から「応募受付（`Names are accepted`）」だけを正確に抜く\n**根拠**：How to Enter `Names are accepted starting at 12:00 a.m. on June 1 until 11:59 p.m. on June 7.`。\n**解き方**：よって ② が正答です。\n\n#### 問2　［応募時の必須条件］\n**答え**：②（pay the submission fee）\n**主ルール**：読解 R15｜`Each submission is $5.` を `pay the submission fee` に言い換え、任意行動（ライブカメラ視聴）を切る\n**根拠**：How to Enter `Each submission is $5.`。\n**解き方**：1件の応募につき5ドルの応募料を支払う必要があるため ② が正答です。\n**選択肢を切る**：③ ×（動物園現地で5ドル使うのではなくオンライン応募料）・④ ×（ライブカメラ視聴はアイデア出しの任意ヒント）。\n\n#### 問3　［最終候補5名（finalists）全員の賞品］\n**答え**：①\n**主ルール**：解法 R65｜「最終候補5名全員の賞品」と「最優秀1名限定の追加賞品」の区分を正確に見分ける\n**根拠**：Prizes `All five contest finalists will receive free one-day zoo passes valid until the end of July.`。\n**解き方**：最終候補5名全員に1日無料入園パスが贈られるため、①（`get free entry to the zoo for a day`）が正答です。\n**選択肢を切る**：④ ×（写真をもらえるのは優勝者1名のみ、しかもキリンの家族の特別写真であり一緒に撮影するわけではない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6 対応）**\nA1 5月26日に市動物園で元気なキリンの赤ちゃん（66kg・180cm）が誕生！両親ビリーとノエルのために名前を選びましょう。\nB1 【応募方法】リンクから案を送信。受付は6月1日午前0時〜6月7日午後11時59分。アイデア出しにライブカメラも視聴可。応募料は1件5ドル（全額キリンの餌代）。\nC1 【日程】6月8日午後5時までにスタッフが最終候補5案をサイト掲載。6月9日11〜12時のライブ配信で両親が優勝名を決定。\nD1 【賞品】最終候補5名全員に7月末まで有効な1日無料パス。優勝者にはキリン家族の特別写真と貸切ナイトサファリツアーも進呈。\n\n- **3-2. 構造確認**\nB4 All money (S) will go (V) (towards feeding the growing baby giraffe). ※前置詞 towards + 動名詞\nD2 The one [who submitted the winning name] (S) will (also) get (V) a special photo [of the baby giraffe with his family], as well as a private Night Safari Tour (O). ※構文 R66｜B as well as A（AだけでなくBも）",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（イベント告知・条件照合）の直結演習\n- 導入・再登場ルール：読解 R15、解法 R65、構文 R66",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜Name a Baby Giraffe 告知ページ）",
+                              "src":  "assets/originals/2022-kyotsu-q1b/p07.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q1b/p08.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:24:00.000Z",
+        "updatedAt":  "2026-12-28T04:18:38.052Z"
+    },
+    {
+        "id":  "en-1798431524783",
+        "title":  "2022共通テスト 第2問A｜Abermouth University Library（英国大学図書館案内と過去参加者の声）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "事実と意見",
+                     "案内文・コメント",
+                     "階数・日付計算"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R57",
+                      "R82",
+                      "G10"
+                  ],
+        "problem":  "You are on a Future Leader summer programme on a UK university campus. You are reading library information to do your coursework.\n（※原本レイアウトは「原本」タブの冊子 p.8–10 をご確認ください）\n\n```passage\nAbermouth University Library (Open 8 am–9 pm, 2022 Handout)\nLibrary Card: Your student ID card is also your library card and photocopy card (in your welcome pack).\n\n- Borrowing Books: Borrow up to 8 books at a time for 7 days at the Information Desk (first floor). Overdue returns result in a 3-day borrowing ban starting from the day the books are returned.\n- Using Computers: Computer Workstations with Internet are by the main entrance on the first floor. Personal laptops/tablets may be used only in the Study Area on the second floor; work quietly and do not reserve seats for friends.\n- Library Orientations: Tuesdays at 10 am (20 min) in the Reading Room on the third floor.\n\nComments from Past Students:\n- Library orientation and its materials were great.\n- Study Area gets really crowded—arrive early!\n- Library Wi-Fi is slow (coffee shop next door is better); no drinks allowed in the library.\n- Information Desk staff answered all my questions.\n- On the ground floor there are TVs for library videos (bring your own earphones/headphones); photocopiers are next to the TVs.\n```\n\n**問1**　`[ 6 ]` are two things you can do at the library.\nA: bring in coffee / B: save seats for others / C: use photocopiers on the second floor / D: use your ID to make photocopies / E: use your laptop in the Study Area\n① A and B　② A and C　③ B and E　④ C and D　⑤ D and E\n\n**問2**　You are at the main entrance of the library and want to go to the orientation. You need to [ 7 ].\n① go down one floor　② go up one floor　③ go up two floors　④ stay on the same floor\n\n**問3**　`[ 8 ]` near the main entrance to the library.\n① The Computer Workstations are　② The Reading Room is　③ The Study Area is　④ The TVs are\n\n**問4**　If you borrowed three books on 2 August and returned them on 10 August, you could [ 9 ].\n① borrow eight more books on 10 August\n② borrow seven more books on 10 August\n③ not borrow any more books before 13 August\n④ not borrow any more books before 17 August\n\n**問5**　One **fact** stated by a previous student is that [ 10 ].\n① headphones or earphones are necessary when watching videos\n② the library is open until 9 pm\n③ the library orientation handouts are wonderful\n④ the Study Area is often empty",
+        "answerList":  "- 問1 [6]：⑤\n- 問2 [7]：③\n- 問3 [8]：①\n- 問4 [9]：③\n- 問5 [10]：①",
+        "explanations":  "#### 問1　［図書館でできること2つの組合せ］\n**答え**：⑤（D and E）\n**主ルール**：読解 R15｜各規則と過去学生コメントを突き合わせて可否を判定する\n**根拠**：\n- **D ○**：`Your student ID card is also your library card and photocopy card.`（学生証でコピー可）\n- **E ○**：`may use them [laptops] only in the Study Area on the second floor`（Study Area でPC使用可）\n- A ×（飲物持込禁止 `cannot bring any drinks`）、B ×（席取り禁止 `not to reserve seats`）、C ×（コピー機は `ground floor`）。よって ⑤ が正答です。\n\n#### 問2　［正面入口からオリエンテーション会場への階数移動］\n**答え**：③（go up two floors）\n**主ルール**：解法 G10｜本文の階数記述をそのまま比較する（正面入口＝`first floor` → 会場＝`third floor` ＝ 2階上！）\n**根拠**：`main entrance on the first floor`、`orientations are held in the Reading Room on the third floor`。\n**解き方**：`first floor` から `third floor` なので2階上がる（`go up two floors`）の ③ が正答です。\n\n#### 問3　［正面入口付近の設備］\n**答え**：①\n**主ルール**：読解 R15｜`by the main entrance` → `near the main entrance` をそのまま拾う\n**根拠**：Using Computers `Computer Workstations by the main entrance on the first floor.`。\n\n#### 問4　［延滞ペナルティの日付計算］\n**答え**：③\n**主ルール**：解法 G10｜貸出期限（`2 August + 7 days = 9 August`）と返却日（`10 August`＝1日延滞！）→ ペナルティ期間（返却日から3日間＝`10 + 3 = 13 August` 前まで貸出不可）を正確に計算する\n**根拠**：Borrowing Books `for seven days ... If books are not returned by the due date, you will not be allowed to borrow library books again for three days from the day the books are returned.`。\n**解き方**：8月2日貸出→期限8月9日→8月10日返却は延滞となるため、返却日8月10日から3日間（8月13日より前）は貸出禁止。よって ③ が正答です。\n\n#### 問5　［過去学生コメント中の「事実（Fact）」］\n**答え**：①\n**主ルール**：解法 R57｜「出典（previous student）」と「事実（Fact）」の2条件を両方満たす1択を選ぶ\n**根拠**：過去学生コメント5つ目 `When watching videos, you need to use your own earphones or headphones.`（客観的な利用ルール＝事実！）。\n**選択肢を切る**：\n- ② ×：9 pm 閉館は事実だが、配布資料のタイトル記載であり「過去学生のコメント」ではない！（出典トラップ）\n- ③ ×：`materials were great`（`wonderful`）は主観的な**意見（opinion）**であり事実ではない！\n- ④ ×：Study Area はよく混雑する（`really crowded`）ので内容が逆。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.8 対応）**\n【図書館案内（開館 8:00〜21:00）】学生証は図書館カード兼コピーカード。①貸出：1回最大8冊・7日間（1階インフォメーションデスク）。期限超過で返却日から3日間貸出停止。②PC：1階正面入口横にPCコーナー。持込ノートPC・タブレットは2階自習エリアのみ可、席取り禁止。③オリエンテーション：毎週火曜10時・20分間・3階閲覧室。\n【過去学生のコメント】①オリエンテーションと資料が素晴らしかった。②自習エリアは大変混むので早めに行って席を取ろう。③図書館Wi-Fiは遅いが隣のカフェは良い。なお館内飲食（飲物）禁止。④受付スタッフが全質問に答えてくれた。⑤地上階（ground floor）にビデオ視聴用TVがありイヤホン持参必須。TVの横にコピー機あり。\n\n- **3-2. 構造確認**\nA3 (If books (S\u0027) are not returned (V\u0027) (by the due date)), you (S) will not be allowed (V) to borrow library books (again) (for three days from the day [the books are returned]). ※問4の日付計算根拠\nB3 Students (S) are asked (V) to work quietly, and (also) not to reserve seats for friends (C). ※構文 R82｜ask O (not) to V の受動態",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（案内文＋コメント・事実と意見＋出典区別）の完全一致演習\n- 導入・再登場ルール：読解 R15、解法 R57・G10、構文 R82\n- 紙面制作の注意点：問5の「②＝事実だが出典違い」「③＝出典一致だが意見」という2軸消去法は現行第2問の鉄板解法として強調する。",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/3（冊子 p.8｜Abermouth 大学図書館案内・過去学生コメント）",
+                              "src":  "assets/originals/2022-kyotsu-q2a/p09.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/3（冊子 p.9｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q2a/p10.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/3（冊子 p.10｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-q2a/p11.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:23:00.000Z",
+        "updatedAt":  "2026-12-28T04:18:44.773Z"
+    },
+    {
+        "id":  "en-1798431531873",
+        "title":  "2022共通テスト 第2問B｜Pets Around the World（英・米・豪・日のペット事情と豪州調査記事）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "学校新聞記事",
+                     "割合比較",
+                     "事実と意見"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R22",
+                      "R70",
+                      "R71",
+                      "R75",
+                      "G10"
+                  ],
+        "problem":  "You are the editor of a school English paper. David, an exchange student from the UK, has written an article for the paper.\n（※原本レイアウトは「原本」タブの冊子 p.11–13 をご確認ください）\n\n```passage\nDavid\u0027s Article on Pets\n\nTwo in five UK homes (40%) have pets—lower than in the US (over half of homes), while Australia has the highest percentage of pet-owning homes.\n\nAustralian Survey Results:\n- Advantages: love, happiness, and friendship (90%); feeling of another family member (over 60% of dog/cat owners); happy times—most owners spend 3–4 hours daily with their pets, and around half of dog/cat owners let pets sleep with them.\n- Disadvantage: caring for pets when away is hard to organize; 25% take pets on holidays or road trips.\n\nIn Japan, David noticed other challenges (space, time, cost), yet knows people content living in small flats with pets. Recently he heard little pigs are becoming popular as pets in Japan—walking pigs must be fun, though he wonders how easy keeping pigs indoors is.\n```\n\n**問1**　Ranking of countries by ratio of homes with pets from **highest to lowest**: `[ 11 ]`\n① Australia — the UK — the US　② Australia — the US — the UK　③ The UK — Australia — the US　④ The UK — the US — Australia　⑤ The US — Australia — the UK　⑥ The US — the UK — Australia\n\n**問2**　According to David\u0027s report, one advantage of having pets is that [ 12 ].\n① you can save money　② you can sleep longer　③ you will become popular　④ your life can be more enjoyable\n\n**問3**　The statement that best reflects one finding from the survey is [ 13 ].\n① \u0027I feel uncomfortable when I watch TV with my cat.\u0027\n② \u0027I spend about three hours with my pet every day.\u0027\n③ \u0027Most pets like going on car trips.\u0027\n④ \u0027Pets need a room of their own.\u0027\n\n**問4**　Which best summarises David\u0027s opinions about having pets in Japan? [ 14 ]\n① It is not troublesome to keep pets.\n② People might stop keeping pets.\n③ Pet owners have more family members.\n④ Some people are happy to keep pets inside their homes.\n\n**問5**　Which is the most suitable title for the article? [ 15 ]\n① Does Your Pet Sleep on Your Bed?　② What Does Keeping Pets Give Us?　③ What Pet Do You Have?　④ Why Not Keep a Pet Pig?",
+        "answerList":  "- 問1 [11]：②\n- 問2 [12]：④\n- 問3 [13]：②\n- 問4 [14]：④\n- 問5 [15]：②",
+        "explanations":  "#### 問1　［3か国のペット飼育率ランキング（高い順）］\n**答え**：②（Australia — the US — the UK）\n**主ルール**：解法 G10｜割合表現（`two in five`＝40% ＜ `more than half`＝50%超 ＜ `highest`）を大小順に並べる\n**根拠**：第1段落 `two in five UK homes have pets. This is lower than in the US, where more than half of homes have pets. However, Australia has the highest percentage`。\n**解き方**：高い順に **Australia ＞ the US ＞ the UK** なので、② が正答です。\n\n#### 問2　［ペットを飼う利点］\n**答え**：④\n**主ルール**：読解 R15｜`love, happiness, and friendship` / `The happy times pets bring` を `your life can be more enjoyable` へ言い換える\n**根拠**：豪州調査の利点1・3 `The love, happiness, and friendship pets give (90%)` / `The happy times pets bring`。\n**選択肢を切る**：①（費用はむしろ課題）・②（一緒に寝ることはあるが睡眠時間が長くなるわけではない）・③（人気者になるわけではない）。\n\n#### 問3　［調査結果を最もよく反映した飼い主の発言］\n**答え**：②\n**主ルール**：解法 G10｜`Most owners spend 3–4 hours with their \u0027fur babies\u0027 every day` と完全一致する数値を選ぶ\n**根拠**：調査3点目 `Most owners spend 3–4 hours with their \u0027fur babies\u0027 every day`。\n**選択肢を切る**：③ ×（旅行に連れて行くのは `25%` であり `Most` ではない！）。\n\n#### 問4　［日本のペット事情に関する David の見解］\n**答え**：④\n**主ルール**：読解 R22｜逆接 `Still, I know people here who are content living in small flats with pets.` を言い換える\n**根拠**：最終段落 `Still, I know people here who are content living in small flats with pets.`（`content`＝`happy`、`small flats`＝`inside their homes`）。\n**解き方**：空間・時間・費用の課題はあっても、狭い集合住宅（室内）でペットと幸せに暮らしている人々がいる、という ④ が正答です。\n\n#### 問5　［記事全体の最適タイトル］\n**答え**：②（What Does Keeping Pets Give Us?）\n**主ルール**：読解 R1｜記事の中心（ペットがもたらす幸福・愛情・楽しい時間などの恩恵と、それに伴う課題）を最も過不足なく表すタイトルを選ぶ\n**選択肢を切る**：①（添い寝は細部）・③（ペットの種類紹介ではない）・④（マイクロブタは末尾の1トピックにすぎず、しかも飼うことを勧めているわけではない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.11 対応）**\nA1 動物は好きですか？英国は動物好きの国として知られ5世帯中2世帯がペットを飼うが、半数超の米国より低く、豪州が最高比率だ。\nB1 豪州調査によればペットの利点は①愛・幸福・友情（90%）②家族の一員という感覚（犬猫飼い主の60%超）③楽しい時間（大多数が毎日3〜4時間過ごし、犬猫飼い主の約半数が一緒に寝る）。一方、欠点は留守中の世話で、25%は休暇やドライブ旅行に連れて行く。\nC1 これらの結果はペット飼育の良さを示すが、来日後は広さ・時間・費用の課題も目にした。それでも狭いアパートでペットと満足して暮らす人々を知っている。最近日本でミニブタが人気と聞き、散歩は楽しそうだが室内飼育がどれほど簡単か気になっている。\n\n- **3-2. 構造確認**\nA3 This (S) is (V) lower (C) (than in the US, [where more than half of homes have pets]). ※構文 R70｜非制限用法の関係副詞 where\nC3 (Still), I (S) know (V) people [here] [who are content living in small flats with pets] (O). ※問4の直結根拠（be content -ing＝〜して満足している）\nC5 ..., but I (S) wonder (V) 〈how easy it (仮S\u0027) is (V\u0027) 〈to keep pigs inside homes〉 (真S\u0027)〉 (O). ※構文 R71・R75｜間接疑問文＋It is C to V",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（調査記事・割合比較・筆者の見解）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15・R22、解法 G10、構文 R70・R71・R75",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/3（冊子 p.11｜David の学校新聞記事・豪州ペット調査）",
+                              "src":  "assets/originals/2022-kyotsu-q2b/p12.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/3（冊子 p.12｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q2b/p13.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 3/3（冊子 p.13｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-q2b/p14.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:22:00.000Z",
+        "updatedAt":  "2026-12-28T04:18:51.861Z"
+    },
+    {
+        "id":  "en-1798431539378",
+        "title":  "2022共通テスト 第3問A｜A Slice of Japan（英国の日本文化祭ブログとチラシ照合）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "ブログ記事",
+                     "チラシ照合",
+                     "心情推論"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R20",
+                      "R82"
+                  ],
+        "problem":  "You are interested in how Japanese culture is represented in other countries. You are reading a young UK blogger\u0027s post.\n（※原本レイアウト・チラシのイラストは「原本」タブの冊子 p.14–15 をご確認ください）\n\n```passage\nEmily Sampson (Monday, 5 July, 8.00 pm)\n\nYesterday I visited \"A Slice of Japan,\" an annual intercultural event held in Winsfield on the first two Sundays in July. The yatai food stands served green-tea ice cream, takoyaki, and yakitori; I tried green-tea ice cream and takoyaki (especially delicious).\n\nI watched three traditional performances: an English rakugo comedy (others laughed, yet somehow I didn\u0027t find it funny, perhaps because I don\u0027t know much about Japanese culture), taiko drums (powerful), and koto harp (relaxing)—taiko and koto were the highlights for me.\n\nI also joined an onigiri workshop (my rice ball looked odd but tasted good) and the nagashi-somen experience (catching noodles sliding down a bamboo water slide with chopsticks—very hard yet really interesting).\n```\n\n**問1**　In Emily\u0027s blog, you read that she [ 16 ].\n① enjoyed Japanese traditional music\n② learnt how to play Japanese drums\n③ made a water slide from bamboo\n④ was able to try all the *yatai* foods\n\n**問2**　Emily was most likely [ 17 ] when she was listening to the *rakugo* comedy.\n① confused　② convinced　③ excited　④ relaxed",
+        "answerList":  "- 問1 [16]：①\n- 問2 [17]：①",
+        "explanations":  "#### 問1　［Emily の体験に関する事実一致］\n**答え**：①\n**主ルール**：読解 R15｜ブログ本文（`taiko` と `koto` が `the highlights`）とチラシ（`Traditional Performances`: Taiko [drums] / Koto [harp]）を組み合わせて言い換える\n**根拠**：第2段落 `For me, the other two, the taiko and the koto, were the highlights. The taiko were powerful, and the koto was relaxing.`。\n**解き方**：和太鼓と琴の演奏を一番の見どころ（`highlights`）として楽しんだため、①（`enjoyed Japanese traditional music`）が正答です。\n**選択肢を切る**：\n- ② ×：和太鼓は観賞した（`saw`）のであり、演奏方法を習ったわけではありません。\n- ③ ×：竹の流しそうめん台を作ったのではなく、流れてくる麺を箸でつかむ体験をしました。\n- ④ ×：屋台3種のうち抹茶アイスとたこ焼きは食べましたが、焼き鳥（`yakitori`）は食べていません。\n\n#### 問2　［落語を聞いていたときの心情推論］\n**答え**：①（confused）\n**主ルール**：読解 R20｜`Some people were laughing, but somehow I didn\u0027t find it funny. It may be because I don\u0027t know much about Japanese culture.` から「周囲は笑っているのに面白さが分からず戸惑っている」心情を推論する\n**解き方**：文化背景が分からずピンとこなかった＝困惑していた（`confused`）の ① が正答です（`relaxed` ④ は琴を聞いたときの感想）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.14 対応）**\nA1 毎年7月の第1・第2日曜にウィンスフィールドで国際交流イベント「A Slice of Japan」が開かれ、昨日訪れる機会があった。屋台では抹茶アイス・たこ焼き・焼き鳥が売られ、私は抹茶アイスとたこ焼きを食べた。たこ焼きは格別に美味しかった！\nB1 3つの伝統芸能を観た。1つ目は英語落語で、笑っている人もいたが日本文化をよく知らないせいか私には面白く感じられなかった。私にとっての見どころは他の2つ、力強い太鼓と心安らぐ琴だった。\nC1 おにぎり作り教室（形は少し変だが美味）と流しそうめん体験（竹の水路を流れる麺を箸でつかむのは大変だが面白い）も楽しかった。\n\n- **3-2. 構造確認**\nA3 It (S) is (V) (definitely) worth (C) visiting! ※be worth -ing（〜する価値がある）\nB3 Some people (S) were laughing (V), but (somehow) I (S\u0027) didn\u0027t find (V\u0027) it (O\u0027) funny (C\u0027). ※構文 R82｜find O C（OをCだと思う：問2の根拠）\nC4 It (S) involved (V) 〈trying to catch cooked noodles with chopsticks (as they slid down a bamboo water slide)〉 (O). ※involve -ing（〜を伴う）",
+        "editorMemo":  "- 現行共テ対応：現行 第1問・第3問の補助演習（ブログ×チラシ照合＋心情推論）\n- 導入・再登場ルール：読解 R15・R20、構文 R82",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.14｜Emily Sampson のブログ記事）",
+                              "src":  "assets/originals/2022-kyotsu-q3a/p15.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.15｜A Slice of Japan チラシ・問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-q3a/p16.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:21:00.000Z",
+        "updatedAt":  "2026-12-28T04:18:59.361Z"
+    },
+    {
+        "id":  "en-1798431546042",
+        "title":  "2022共通テスト 第3問B｜Attempting the Three Peaks Challenge（英国3最高峰24時間登山体験記）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "体験記・物語",
+                     "時系列並替",
+                     "原因特定"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R22",
+                      "R67",
+                      "R77"
+                  ],
+        "problem":  "You enjoy outdoor sports and have found an interesting story in a mountain climbing magazine.\n（※原本レイアウト・英国3山の地図は「原本」タブの冊子 p.16–17 をご確認ください）\n\n```passage\nAttempting the Three Peaks Challenge (By John Highland)\n\nLast September, 10 climbers and 2 minibus drivers attempted Britain\u0027s Three Peaks Challenge: climbing the highest peaks in Scotland (Ben Nevis, 1344 m), England (Scafell Pike, 977 m), and Wales (Snowdon, 1085 m) within 24 hours, including ~10 hours of driving.\n\n1st peak (Ben Nevis): Started at 6:00 a.m. and reached the summit in under 3 hours. On the way down, I dropped my phone; teammates helped find it, costing 15 minutes.\n\n2nd peak (Scafell Pike): After 6 hours resting in the minibus, we began climbing in the early evening. As darkness fell, we had to slow down, taking 4.5 hours—longer than planned. Light traffic got us back on schedule for the final climb.\n\n3rd peak (Snowdon): Heavy rain made trails slippery and visibility poor. By 4:30 a.m., we realized finishing within 24 hours was impossible, yet stayed determined. Two members turned back to the minibus; the rest of us nearly quit too, until the sky cleared near the summit—we succeeded in the climb challenge even though we missed the 24-hour time limit!\n```\n\n**問1**　Put events ①–④ into the order they happened. `[ 18 ] → [ 19 ] → [ 20 ] → [ 21 ]`\n① All members reached the top of the highest mountain in Scotland.\n② Some members gave up climbing Snowdon.\n③ The group travelled by minibus to Wales.\n④ The team members helped to find the writer\u0027s phone.\n\n**問2**　What was the reason for being behind schedule when they completed Scafell Pike? [ 22 ]\n① It took longer than planned to reach the top of Ben Nevis.\n② It was difficult to make good progress in the dark.\n③ The climbers took a rest in order to save energy.\n④ The team had to wait until the conditions improved.\n\n**問3**　From this story, you learnt that the writer [ 23 ].\n① didn\u0027t feel a sense of satisfaction\n② reached the top of all three mountains\n③ successfully completed the time challenge\n④ was the second driver of the minibus",
+        "answerList":  "- 問1 [18]→[21]：①→④→③→②\n- 問2 [22]：②\n- 問3 [23]：②",
+        "explanations":  "#### 問1　［3山縦走の4出来事の時系列並替］\n**答え**：`[18]` ① → `[19]` ④ → `[20]` ③ → `[21]` ②\n**主ルール**：解法 R67｜スコットランド（Ben Nevis）→イングランド（Scafell Pike）→ウェールズ（Snowdon）の移動順と各山での出来事を並べる\n**根拠**：\n1. **①**（スコットランド最高峰 Ben Nevis 登頂：第2段落）\n2. **④**（Ben Nevis 下山中にスマホ捜索で15分ロス：第2段落）\n3. **③**（ウェールズの Snowdon へミニバス移動：第3段落末尾）\n4. **②**（Snowdon 登山中に2名が豪雨で断念：第5段落）\n\n#### 問2　［Scafell Pike で予定より遅れた理由］\n**答え**：②\n**主ルール**：読解 R15｜`As it got darker, though, we had to slow down. It took four-and-a-half hours ... Again, it took longer than planned` をそのまま言い換える\n**解き方**：暗くなってペースを落とさざるを得なかった（`difficult to make good progress in the dark`）ため、② が正答です。\n\n#### 問3　［筆者についてわかる事実］\n**答え**：②\n**主ルール**：読解 R22｜最終文の譲歩対比 `Even though we weren\u0027t successful with the time challenge, we were successful with the climb challenge. We had done it.` を正確に読み取る\n**解き方**：24時間制限（`time challenge`）は達成できなかったが、3山すべての登頂（`climb challenge`）には成功し大きな達成感（`What a feeling that was!`）を得たため、② が正答です。\n**選択肢を切る**：① ×（大満足している）・③ ×（時間挑戦は失敗）・④ ×（筆者は登山者であり運転手ではない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16–17 対応）**\nA1 昨年9月、登山者10名・運転手2名の計12名で英国スリー・ピークス・チャレンジ（スコットランド最高峰ベン・ネビス、イングランド最高峰スカーフェル・パイク、ウェールズ最高峰スノードンを約10時間の車移動込みで24時間以内に登頂）に挑戦した。\nB1 朝6時に最初の山（ベン・ネビス）へ出発し3時間弱で登頂。下山中にスマホを落とし仲間と探して15分ロスした。\nC1 夕方早くに2つ目のスカーフェル・パイクに到着し、車内で6時間休んで元気に出発したが、暗くなるにつれペースダウンして4時間半かかり予定より遅れた。しかし渋滞がなく最終山の開始時は予定通りだった。\nD1 最終山スノードン開始直後に豪雨となり午前4時30分には24時間以内の達成は不可能と悟ったが、登頂は諦めなかった。2人がリタイアし残りの皆も引き返しかけた瞬間、空が晴れて山頂間近だと分かった。時間制限は未達でも3山登頂には成功した。最高の気分だった！\n\n- **3-2. 構造確認**\nC3 (As it got darker, though), we (S) had to slow down (V). ※問2の直結文\nD4 (Exhausted and miserable), the rest of us (S) were (also) ready (C) (to go back down)... ※構文 R77｜形容詞句から始まる分詞構文（Being の省略）\nD6 (Even though we (S\u0027) weren\u0027t (V\u0027) successful (C\u0027) (with the time challenge)), we (S) were (V) successful (C) (with the climb challenge). ※問3の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第3問（体験ストーリー・時系列4連並替・結果判定）の直結演習\n- 導入・再登場ルール：読解 R15・R22、解法 R67、構文 R77",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/2（冊子 p.16｜Three Peaks Challenge 記事本文①・英国地図）",
+                              "src":  "assets/originals/2022-kyotsu-q3b/p17.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/2（冊子 p.17｜記事本文②・問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q3b/p18.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:20:00.000Z",
+        "updatedAt":  "2026-12-28T04:19:06.023Z"
+    },
+    {
+        "id":  "en-1798431553205",
+        "title":  "2022共通テスト 第4問｜Robinson University Appliances（中古 vs 新品家電ブログ比較・学割＆5年保証計算）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "複数資料比較",
+                     "価格・割引計算",
+                     "保証条件照合"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "A7",
+                      "G15"
+                  ],
+        "problem":  "You are a new student at Robinson University in the US. You are reading the blogs of two students, Len and Cindy, to find out where you can buy things for your apartment.\n（※原本レイアウト・価格表は「原本」タブの冊子 p.18–21 をご確認ください）\n\n```passage\nBlog 1 — Len (August 4, 2021): New to Robinson University?\nRecommends Second Hand (near university; owner is a Robinson alum) for reasonably priced used appliances (eco-friendly, supports local business; limited stock so hurry!). Sale prices (https://secondhand.web): TV $250, Microwave $85, Vacuum Cleaner $30, Rice Cooker $40, Kettle $5.\n\nBlog 2 — Cindy (August 5, 2021): Welcome to Robinson University!\nAdvises buying NEW goods for your four years at college—her first-year used appliances broke after a month with no warranties, forcing her to replace everything quickly at one chain store without comparing prices. Recommends comparing new-item prices on https://save4unistu.com across three big stores:\n- Cut Price: Rice Cooker $115 | TV $300 | Kettle $15 | Microwave $88 | Vacuum $33. Warranty: NOT free ($10 per item for a 5-year warranty).\n- Great Buy: Rice Cooker $120 | TV $295 | Kettle $18 | Microwave $90 | Vacuum $35. Warranty: free 1-year warranty; students with proof of enrollment get 10% off listed prices!\n- Value Saver: Rice Cooker $125 | TV $305 | Kettle $20 | Microwave $95 | Vacuum $38. Warranty: free 1-year warranty, extended by 4 years (= 5 years total!) if the item is over $300.\nThings go fast! Don\u0027t wait or you\u0027ll miss out!\n```\n\n**問1**　Len recommends buying used goods because [ 24 ].\n① it will help the university\n② most of the items are good for the environment\n③ they are affordable for students\n④ you can find what you need in a hurry\n\n**問2**　Cindy suggests buying [ 25 ].\n① from a single big chain store because it saves time\n② from the website because it offers the best prices\n③ new items that have warranties for replacement\n④ used items because they are much cheaper than new items\n\n**問3**　Both Len and Cindy recommend that you [ 26 ].\n① buy from the store near your university\n② buy your appliances as soon as you can\n③ choose a shop offering a student discount\n④ choose the items with warranties\n\n**問4**　If you want to buy new appliances at the best possible prices, you should [ 27 ].\n① access the URL in Cindy\u0027s post\n② access the URL in Len\u0027s post\n③ contact one big chain store\n④ contact shops close to the campus\n\n**問5**　You have decided to buy a microwave from `[ 28 ]` because it is the cheapest. You have also decided to buy a television from `[ 29 ]` because it is the cheapest with a five-year warranty.\n① Cut Price　② Great Buy　③ Second Hand　④ Value Saver",
+        "answerList":  "- 問1 [24]：③\n- 問2 [25]：③\n- 問3 [26]：②\n- 問4 [27]：①\n- 問5 [28]：② ／ [29]：④",
+        "explanations":  "#### 問1　［Len が中古品を勧める理由］\n**答え**：③\n**主ルール**：読解 R15｜`don\u0027t want to spend too much money` / `priced very reasonably` → `affordable for students` の言い換えを確認し、主語のズレ（②）を切る\n**根拠**：Len ブログ `don\u0027t want to spend too much money? ... Most of them are priced very reasonably`。\n**選択肢を切る**：① ×（助けるのは大学ではなく卒業生が経営する地元店）・② ×（環境に良いのは「中古を買う行為」であり「品物自体」ではない）。\n\n#### 問2　［Cindy の提案内容］\n**答え**：③\n**主ルール**：読解 R1｜`buy your goods new!` と `warranties are available for all items. So, if anything stops working, replacing it will be straightforward.` を結合する\n**解き方**：交換保証の付いた新品を買うよう勧めている ③ が正答です（② ×：`save4unistu.com` は価格比較サイトであり販売店ではない）。\n\n#### 問3　［Len と Cindy 2人の共通アドバイス］\n**答え**：②\n**主ルール**：解法 A7｜双方のブログ末尾の急かす表現（`stock is limited, so hurry!` ⇔ `Things go fast! Don\u0027t wait or you\u0027ll miss out!`）を一致させる\n**解き方**：できるだけ早く購入すること（`buy your appliances as soon as you can`）の ② が正答です。\n\n#### 問4　［新品家電を最安で買うための行動］\n**答え**：①\n**主ルール**：読解 R15｜新品価格比較サイト `https://save4unistu.com`（Cindy の記事の URL）を特定する\n\n#### 問5　［学割10%OFFと5年保証条件を含む精密価格計算］\n**答え**：`[28]` ②（Great Buy） ／ `[29]` ④（Value Saver）\n**主ルール**：解法 G15｜価格表の数字だけで判断せず、本文末尾の**注記（学割10%OFF・5年保証の追加条件）**を必ず全店舗に適用して計算する\n**検算（電子レンジ：最安）**：\n- Second Hand：**$85**\n- Cut Price：**$88**\n- **Great Buy**：`$90` − 10%学割（`students with proof of enrollment get 10% off`）＝ **`$81`** ← 中古の $85 より安い最安値！よって `[28]` は **② Great Buy**！\n- Value Saver：**$95**\n**検算（テレビ：5年保証付きで最安）**：\n- Second Hand：保証なし（×）\n- Great Buy：1年保証のみ（×）\n- Cut Price：`$300` ＋ 5年保証料 `$10` ＝ **`$310`**\n- **Value Saver**：`$305`（**300ドル超なので無料1年保証＋4年延長＝5年保証が無料！**）＝ **`$305`** ← Cut Price より安い！よって `[29]` は **④ Value Saver**！",
+        "structureGuide":  "- **3-1. 2記事要点訳（原本冊子 p.18–19 対応）**\n【Len のブログ】大学近くの店 Second Hand は学生に人気の中古家電店で手頃な価格（TV $250・電子レンジ $85・掃除機 $30・炊飯器 $40・ケトル $5）。在庫限りなので急いで！中古購入はエコで卒業生経営の地元店応援にもなる。\n【Cindy のブログ】4年間使うのだから新品を買うべき！1年目に中古を買ったら1か月で壊れ保証もなく、比較する暇なく1つのチェーン店で買い直す羽目になった。買い物前に比較サイト save4unistu.com で3大店舗を比べよう。保証条件：①Value Saver：全品1年無料保証、300ドル超なら4年延長（計5年保証）②Great Buy：全品1年無料保証、在学証明で表示価格から10%OFF ③Cut Price：保証有料（1品10ドルで5年保証）。売り切れ必至なので迷わず今すぐ！\n\n- **3-2. 構造確認**\nB3 I (S) wish (V) 〈I (S\u0027) had been (V\u0027) able (C\u0027) to compare the prices at two or more shops beforehand〉 (O). ※仮定法過去完了（I wish S had p.p.：〜できたらよかったのに）\nB5 (If the item (S\u0027) is (V\u0027) over $300 (C\u0027)), the warranty (S) is extended (V) (by four years). ※問5 `[29]` 計算の決定打（1年＋4年＝5年保証）\nB6 ..., and students [with proof of enrollment at a school] (S) get (V) 10% off the prices [listed on the table above] (O). ※問5 `[28]` 計算の決定打（$90 × 0.9 ＝ $81）",
+        "editorMemo":  "- 現行共テ対応：現行 第5問（複数ブログ×価格表×条件計算統合）の完全一致演習！\n- 導入・再登場ルール：読解 R1・R15、解法 A7・G15（学割・延長保証の2段階計算）\n- 紙面制作の注意点：問5の電子レンジ（新品 Great Buy $81 ＜ 中古 $85）とテレビ（Value Saver $305 ＜ Cut Price $310）の計算表は、表の下の細字条件を読み落とさない鉄則として大きく図解する。",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/4（冊子 p.18｜Len のブログ：Second Hand 中古家電セール）",
+                              "src":  "assets/originals/2022-kyotsu-q4/p19.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/4（冊子 p.19｜Cindy のブログ：新品3店舗価格表・学割・保証）",
+                              "src":  "assets/originals/2022-kyotsu-q4/p20.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/4（冊子 p.20｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q4/p21.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/4（冊子 p.21｜問4・問5 価格＆保証計算）",
+                              "src":  "assets/originals/2022-kyotsu-q4/p22.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:19:00.000Z",
+        "updatedAt":  "2026-12-28T04:19:13.197Z"
+    },
+    {
+        "id":  "en-1798431586715",
+        "title":  "2022共通テスト 第5問｜Philo Taylor Farnsworth（電子テレビ発明家の伝記・特許戦争と時系列整理）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "伝記・歴史読み物",
+                     "時系列並替",
+                     "発表ノート完成"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R67"
+                  ],
+        "problem":  "In your English class, you will give a presentation about a great inventor. You found the following article and prepared notes for your presentation.\n（※原本レイアウトは「原本」タブの冊子 p.22–26 をご確認ください）\n\n```passage\nPhilo Taylor Farnsworth (1906–1971)\n\nEarly in the 20th century, inventors competed to develop an electronic television system, culminating in a famous US patent battle between a young man (Farnsworth) and a giant corporation (RCA).\n\nBorn in a Utah log cabin without electricity in 1906, Farnsworth discovered a generator after moving at age 12. Fascinated by mechanical and electrical technology, he repaired the old generator and converted his mother\u0027s hand-powered washing machine to run on electricity. Plowing parallel rows in his father\u0027s potato field inspired his idea of creating electronic images using parallel lines. In spring 1922 (high school freshman), he sketched his concept on blackboards for chemistry teacher Justin Tolman, who copied the drawings and encouraged him.\n\nOn September 7, 1927, Farnsworth transmitted his first electronic image, later improving it to broadcast live images, and received a US patent in 1930. Meanwhile, giant RCA had hired Vladimir Zworykin (who earned a patent in 1923 but had never built a working version). Because Farnsworth\u0027s system was superior, RCA offered him a large sum for his patent in 1931; when he refused, RCA sued him. After losing the first two rounds, Farnsworth won in 1934 when Tolman testified using his handwritten copies of the 1922 blackboard sketches—proving Farnsworth conceived the idea at least a year before Zworykin\u0027s 1923 patent.\n\nFarnsworth died in 1971 holding ~300 patents and was named to TIME\u0027s 100 Most Important People of the Century in 1999. Watching Neil Armstrong\u0027s live moon landing broadcast with his wife Pem, he remarked, \"Pem, this has made it all worthwhile.\"\n```\n\n**Your presentation notes**: Subtitle `[ 30 ]` / Early Days: born in a log cabin without electricity; `[ 31 ]`; `[ 32 ]` / Sequence: `[ 33 ] → [ 34 ]` → *Farnsworth sent his first image* → `[ 35 ] → [ 36 ]` → *RCA took Farnsworth to court* / Outcome: won thanks to `[ 37 ]` / Achievements: `[ 38 ]`.\n\n**問1**　Best subtitle (`[ 30 ]`):\n① A Young Inventor Against a Giant Company\n② From High School Teacher to Successful Inventor\n③ Never-Ending Passion for Generating Electricity\n④ The Future of Electronic Television\n\n**問2**　Two options for Early Days (`[ 31 ]・[ 32 ]`, order does not matter):\n① bought a generator to provide his family with electricity\n② built a log cabin that had electricity with the help of his father\n③ enjoyed reading books on every subject in school\n④ fixed and improved household equipment for his family\n⑤ got the idea for an electronic television system while working in a field\n\n**問3**　Choose **four** of ①–⑤ in chronological order (`[ 33 ] → [ 34 ] → [ 35 ] → [ 36 ]`):\n① Farnsworth rejected RCA\u0027s offer.\n② Farnsworth shared his idea with his high school teacher.\n③ RCA won the first stage of the battle.\n④ The US government gave Farnsworth the patent.\n⑤ Zworykin was granted a patent for his television system.\n\n**問4**　Outcome (`[ 37 ]`):\n① the acceptance of his rival\u0027s technological inferiority\n② the financial assistance provided by Tolman\n③ the sketches his teacher had kept for many years\n④ the withdrawal of RCA from the battle\n\n**問5**　Achievements and Recognition (`[ 38 ]`):\n① He and his wife were given an award for their work with RCA.\n② He appeared on TV when Armstrong\u0027s first moon landing was broadcast.\n③ His invention has enabled us to watch historic events live.\n④ Many teenagers have followed their dreams after watching him on TV.",
+        "answerList":  "- 問1 [30]：①\n- 問2 [31]・[32]：④・⑤（順不同）\n- 問3 [33]→[36]：②→⑤→④→①\n- 問4 [37]：③\n- 問5 [38]：③",
+        "explanations":  "#### 問1　［発表の最適サブタイトル］\n**答え**：①\n**主ルール**：読解 R1｜第1段落で提示された物語全体の軸（`between a young man and a giant corporation`）をそのまま選ぶ\n**根拠**：第1段落 `there was a battle over the patent for the electronic television system, which attracted people\u0027s attention because it was between a young man and a giant corporation.`。\n**解き方**：若い発明家対巨大企業 RCA の対決が全体の中心なので、①（`A Young Inventor Against a Giant Company`）が正答です。\n\n#### 問2　［青年期（Early Days）の2つの事実］\n**答え**：④・⑤（順不同）\n**主ルール**：読解 R15｜細部の動詞すり替え（発電機は「買った ①」ではなく「引っ越し先で見つけた・修理した」）を切り、正しい2項目を選ぶ\n**根拠**：\n- **④ ○**：`repair the old generator and even changed his mother\u0027s hand-powered washing machine into an electricity-powered one`（家庭用機器を修理・改良）。\n- **⑤ ○**：`while working in his father\u0027s potato field ... it occurred to him that it might be possible to create an electronic image`（畑作業中に着想）。\n**選択肢を切る**：① ×（発電機は購入ではなく新居にあった）、② ×（丸太小屋は電気なし）、③ ×（読んだのは機械・電気技術の本であり「全教科」ではない）。\n\n#### 問3　［西暦ベースの4出来事・時系列並替］\n**答え**：`[33]` ② → `[34]` ⑤ → `[35]` ④ → `[36]` ①（不要：③）\n**主ルール**：解法 R67｜ノートの2つのアンカー（1927年 初映像送信／1931年以降 RCA提訴）の前後関係を年号で確定する\n**根拠（年表）**：\n1. **②（1922年）**：高校の化学教師トルマンに構想を共有\n2. **⑤（1923年）**：ズヴォリキンが特許取得\n- *（1927年：ファーンズワースが初の電子映像送信に成功）*\n3. **④（1930年）**：米国政府がファーンズワースに特許付与\n4. **①（1931年）**：RCA の買収提案をファーンズワースが拒否\n- *（その後：RCA がファーンズワースを提訴 → ③「第1審でRCA勝利」はこの後なので除外！）*\n\n#### 問4　［特許裁判勝訴の決め手］\n**答え**：③\n**主ルール**：読解 R15｜`handwritten notes made by his old high school teacher, Tolman` / `the teacher who had copied Farnsworth\u0027s blackboard drawings` を言い換える\n**解き方**：トルマン先生が長年保管していた黒板スケッチの写し（③）が決め手となり、1934年に勝訴しました。\n\n#### 問5　［業績と評価（Achievements and Recognition）］\n**答え**：③\n**主ルール**：読解 R20｜アポロ11号月面着陸の生中継エピソードから、発明が人類にもたらした意義をまとめる\n**根拠**：第4段落 `successfully broadcast live images`、最終段落 `Neil Armstrong\u0027s moon landing being broadcast`。\n**解き方**：歴史的出来事を生中継で見られるようにした（`enabled us to watch historic events live`）の ③ が正答です（② ×：テレビに出演したのではなく妻と視聴した）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.22–23 対応）**\nA1 テレビを発明したのは誰か？20世紀初頭、電子テレビの特許をめぐり一人の青年と巨大企業の対決が注目を集めた。\nB1 フィロ・テイラー・ファーンズワースは1906年ユタ州の電気のない丸太小屋に生まれ、12歳で引っ越した新居の発電機に魅了された。古い発電機を修理し母の手動洗濯機を電動に改造するほど機械・電気技術に熱中した。\nC1 ある日父のジャガイモ畑の平行な畝（うね）を見て、平行線で電子映像を作るアイデアがひらめいた。1922年高校1年の春、化学教師ジャスティン・トルマンに黒板の図で構想を語り励まされた。\nD1 1927年9月7日に初の電子映像送信に成功し、生中継を可能にして1930年に米国特許を取得。一方、巨大企業 RCA は1923年に特許を持つズヴォリキンを雇っていたが実用化できておらず、優れた技術を持つファーンズワースに1931年巨額の買収を申し出た。彼が断ると特許戦争が勃発した。\nE1 RCA は提訴し最初の2ラウンドはファーンズワースが敗れたが、最終審でトルマン先生が1922年に書き写していた黒板スケッチを証言し、ズヴォリキンの特許より1年以上前の着想が証明されて1934年に勝訴した。\nF1 約300の特許を残して1971年に64歳で没し、1999年には『タイム』誌の「20世紀の最も重要な100人」に選ばれた。アームストロングの月面着陸生中継を妻ペムと見て「これですべてが報われたよ」と語ったという。\n\n- **3-2. 構造確認**\nC2 (Suddenly), it (仮S) occurred (V) (to him) 〈that it might be possible to create an electronic image on a screen using parallel lines〉 (真S). ※重要構文 it occurs to 人 that 〜（人に〜がひらめく）\nE4 (In 1934), a judge (S) approved (V) Farnsworth\u0027s patent claim (O) (on the strength of handwritten notes [made by his old high school teacher, Tolman]). ※on the strength of 〜（〜を根拠に・力として：問4の根拠）",
+        "editorMemo":  "- 現行共テ対応：現行 第6問（伝記・長編読み物の年表整理とノート完成）の直結演習\n- 導入・再登場ルール：読解 R1・R15・R20、解法 R67\n- 紙面制作の注意点：問3は本文中の登場順（1927→1930→1923→1931）と実際の年号順（1922→1923→1927→1930→1931）が前後する定番パターンのため、年号を丸で囲んで整理する手順を示す。",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/5（冊子 p.22｜Farnsworth 伝記本文①：幼少期・ジャガイモ畑の着想）",
+                              "src":  "assets/originals/2022-kyotsu-q5/p23.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/5（冊子 p.23｜Farnsworth 伝記本文②：RCAとの特許裁判と功績）",
+                              "src":  "assets/originals/2022-kyotsu-q5/p24.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/5（冊子 p.24｜発表ノート）",
+                              "src":  "assets/originals/2022-kyotsu-q5/p25.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/5（冊子 p.25｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-q5/p26.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 5/5（冊子 p.26｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-q5/p27.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:18:00.000Z",
+        "updatedAt":  "2026-12-28T04:19:46.694Z"
+    },
+    {
+        "id":  "en-1798431593576",
+        "title":  "2022共通テスト 第6問A｜When Does the Day Begin for You?（朝型 lark vs 夜型 owl・体内時計説明文）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "心理学・文化説明文",
+                     "要約ノート完成",
+                     "対比読解"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R70",
+                      "R84"
+                  ],
+        "problem":  "Your study group is learning about \"how time of day affects people.\" You have found an article you want to share. Complete the summary notes for your next meeting.\n（※原本レイアウトは「原本」タブの冊子 p.28–31 をご確認ください）\n\n```passage\nWhen Does the Day Begin for You?\n\nMorning people are called \"larks\" (early birds) and night people \"owls.\" Creatures active during the day are \"diurnal,\" while those emerging at night are \"nocturnal.\"\n\nLarks often eat breakfast, perform well on daytime school schedules, and make early business deals (\"healthy\" and \"wealthy\"). One theory links lark/owl preference to time of birth: a 2010 Cleveland State University study found evidence that one\u0027s internal clock starts at birth, and those born at night may face lifelong challenges performing in daytime.\n\nNot every culture starts the day in the morning: Jewish tradition measures a day from sundown to sundown (continued in Christian Christmas Eve), and traditional Chinese timekeeping begins its first two-hour period (the hour of the rat) from 11:00 p.m. to 1:00 a.m.—showing ancient customs support how owls view time.\n\nResearch (Roberts \u0026 Kyllonen; Preckel et al.) suggests owls tend to be more intelligent and creative, though they may struggle with schoolwork or miss daytime opportunities and spend on nightlife. A University of Barcelona study found larks are precise, perfection-seeking, and low-stress, whereas owls seek adventure and exciting leisure yet have trouble relaxing.\n\nCan people change? Studies of young adults suggest we are hard-wired, returning to our lark or owl nature once given freedom. Still, DNA, aging, illness, and a Russian study proposing six chronotypes keep perspectives evolving.\n```\n\n**Your summary notes**: Definition of *diurnal*: `[ 39 ]` (⇔ opposite: *nocturnal*) / Main Points: Basically, `[ 40 ]`. / Interesting Details: Jewish, Christian, and Chinese time divisions are referred to in order to `[ 41 ]`. / Some studies show that `[ 42 ]` may set a person\u0027s internal clock and may be the explanation for differences in intelligence and `[ 43 ]`.\n\n**問1**　Choose the best option for `[ 39 ]` (*diurnal*).\n① achieves goals quickly　② likes keeping pet birds　③ lively in the daytime　④ skillful in finding food\n\n**問2**　Choose the best option for `[ 40 ]`.\n① a more flexible time and performance schedule will be developed in the future\n② enjoying social activities in the morning becomes more important as we age\n③ it might be hard for us to change what time of day we perform best\n④ living on the *owl* schedule will eventually lead to social and financial benefits\n\n**問3**　Choose the best option for `[ 41 ]`.\n① explain that certain societies have long believed that a day begins at night\n② indicate that nocturnal people were more religious in the past\n③ say that people have long thought they miss chances due to morning laziness\n④ support the idea that *owls* must go to work or school on the *lark* schedule\n\n**問4**　Choose the best options for `[ 42 ]` and `[ 43 ]`.\n① amount of sleep　② appearance　③ behavior　④ cultural background　⑤ religious beliefs　⑥ time of birth",
+        "answerList":  "- 問1 [39]：③\n- 問2 [40]：③\n- 問3 [41]：①\n- 問4 [42]：⑥ ／ [43]：③",
+        "explanations":  "#### 問1　［語句定義 `diurnal`］\n**答え**：③（lively in the daytime）\n**主ルール**：読解 R15｜本文内の明示的定義 `Creatures active during the day are \"diurnal\"` をそのまま言い換える\n**解き方**：日中に活動的（`active during the day`＝`lively in the daytime`）なので ③ が正答です。\n\n#### 問2　［記事全体の主要論点（`Can people change?` の結論）］\n**答え**：③\n**主ルール**：読解 R1｜最終段落の問いかけ `Can people change?` への答え（`studies of young adults seem to say no, we are hard-wired`）を要約する\n**根拠**：最終段落 `Can people change? While the results are not all in, studies of young adults seem to say no, we are hard-wired. So, as young people grow and acquire more freedom, they end up returning to their lark or owl nature.`。\n**解き方**：生まれつき組み込まれており、最も能力を発揮できる時間帯を変えるのは難しいかもしれない（`hard for us to change what time of day we perform best`）の ③ が正答です。\n\n#### 問3　［ユダヤ教・キリスト教・中国の時刻区分の引用目的］\n**答え**：①\n**主ルール**：解法 R57｜第4段落の問いかけ（`Does everyone follow the system of beginning days in the morning?`）と結語（`In other words, ancient customs support how owls view time.`）から引用意図を確定する\n**解き方**：ある社会・文化では古くから「1日は夜に始まる」と考えられてきたことを説明するため（①）が正答です。\n\n#### 問4　［体内時計の決定要因と知能・行動への影響］\n**答え**：`[42]` ⑥（time of birth） ／ `[43]` ③（behavior）\n**主ルール**：読解 R15｜第3段落（出生時刻が体内時計を設定）と第5段落（知能＋バルセロナ大学の行動特性研究）を照合する\n**根拠**：第3段落 `preference for day or night has to do with time of birth ... internal clock start at the moment of birth`（**⑥ `time of birth`**）、第5段落 `more intelligent`＋`larks are precise, seek perfection ... Owls seek new adventures and exciting leisure activities`（**③ `behavior`**）。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.28–29 対応）**\n【第1・2段落】朝型は「ヒバリ（larks）」、夜型は「フクロウ（owls）」、日中活動型は「昼行性（diurnal）」、夜間活動型は「夜行性（nocturnal）」と呼ばれる。学校や仕事が昼型のためヒバリ型の方が健康的・裕福になりやすい面がある。\n【第3段落】朝型・夜型を分ける一説に「出生時刻」がある。2010年クリーブランド州立大の研究では体内時計は誕生の瞬間に始まり、夜生まれは生涯にわたり日中の活動に苦労する可能性が示された。\n【第4段落】1日が朝に始まるとは限らない。ユダヤ教では日没から日没までが1日（キリスト教のクリスマスイブに継承）、中国の十二支でも最初の刻（子の刻）は午後11時〜午前1時であり、古来の慣習は夜型を支持している。\n【第5段落】一方、研究では夜型の方が知的で創造的と示されている。もっとも夜遊びの出費や学業面など不利もある。バルセロナ大の研究ではヒバリ型は几帳面で完璧志向・低ストレス、フクロウ型は冒険や刺激的な余暇を求めるがリラックスが苦手だという。\n【第6段落】人は変われるのか？若年成人研究は「生まれつき組み込まれており（hard-wired）難しい」と答える。ただDNAや加齢・病気、ロシアの「6タイプ説」など新研究が次々現れている。\n\n- **3-2. 構造確認**\nC3 ..., researchers (S) found (V) evidence 〈that not only does a person\u0027s internal clock start at the moment of birth, but (that) those [born at night] may have lifelong challenges performing during daytime hours〉 (O). ※構文 R84｜not only の文頭移動による倒置（does S V）\nE5 A later, comprehensive study [by Franzis Preckel], [for which Roberts was one of the co-authors], (S) came (V) (to the same conclusion). ※構文 R70｜前置詞＋関係代名詞 for which",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（心理学・文化論説明文＋要約ノート完成）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 R57、構文 R70・R84",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/4（冊子 p.28｜When Does the Day Begin for You? 本文①）",
+                              "src":  "assets/originals/2022-kyotsu-q6a/p29.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/4（冊子 p.29｜When Does the Day Begin for You? 本文②）",
+                              "src":  "assets/originals/2022-kyotsu-q6a/p30.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/4（冊子 p.30｜要約ノート・問1）",
+                              "src":  "assets/originals/2022-kyotsu-q6a/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/4（冊子 p.31｜問2〜問4）",
+                              "src":  "assets/originals/2022-kyotsu-q6a/p32.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:17:00.000Z",
+        "updatedAt":  "2026-12-28T04:19:53.554Z"
+    },
+    {
+        "id":  "en-1798431600451",
+        "title":  "2022共通テスト 第6問B｜Recycling Plastic（プラスチック識別マーク1〜7番の科学・ポスター完成）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "本試",
+                     "科学・環境説明文",
+                     "ポスター完成",
+                     "複数条件照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R82",
+                      "A7",
+                      "G10"
+                  ],
+        "problem":  "You are in a student group preparing a poster for a scientific presentation contest with the theme \"What we should know in order to protect the environment.\"\n（※原本レイアウト・識別マーク1〜7とポスター原案は「原本」タブの冊子 p.32–36 をご確認ください）\n\n```passage\nRecycling Plastic — What You Need to Know\n\nStarted in 1988 by the Society of the Plastics Industry (US) and administered since 2008 by ASTM International, plastic recycling symbols (1–7) indicate chemical composition and recyclability—though a symbol only shows the plastic type and that it might be recyclable, not a guarantee.\n\nSafer group (Types 2, 4, 5):\n- Type 2 (HDPE): Non-toxic (used in heart valves, artificial joints), strong, usable from -40°C to 100°C, reusable, suitable for milk jugs, beer-bottle cases, chairs, toys; can be recycled several times.\n- Type 4 (LDPE): Safe, flexible; used for squeezable bottles and bread wrapping; very little is recycled.\n- Type 5 (PP): 2nd most widely produced; light, non-stretching, high impact/heat/freezing resistance; used for furniture, food containers, polymer banknotes; only 3% recycled.\n\nMore challenging group (Types 1, 3, 6, 7):\n- Type 1 (PETE/PET): Food \u0026 beverage containers; single-use only (hard to clean); do not heat above 70°C (softens/deforms). Easy to recycle when uncontaminated, but PVC contamination ruins recyclability.\n- Type 3 (PVC): One of the least recyclable plastics; dispose of only via professionals and never burn at home or in the garden; used in shower curtains, pipes, flooring.\n- Type 6 (PS/Styrofoam): Hard to recycle and catches fire easily, yet cheap and lightweight; used for disposable drinking cups, instant noodle containers, food packaging.\n- Type 7 (OTHER): Acrylics, nylons, polycarbonates; hard to recycle; vehicle parts (seats, dashboards, bumpers).\n\nCurrently only ~20% of plastic is recycled and ~55% goes to landfills.\n```\n\n**問1**　What are plastic recycling symbols? (`[ 44 ]`)\n① They are symbols that rank the recyclability of plastics and other related problems.\n② They provide information on the chemical make-up and recycling options of the plastic.\n③ They tell the user which standards organization gave them certificates for general use.\n④ They were introduced by ASTM and developed by the Society of the Plastics Industry.\n\n**問2**　Descriptions of Type 2 (`[ 45 ]`) and Type 3 (`[ 46 ]`):\n- Type 2 (`This type of plastic is easily recycled [ 45 ].`): ① and commonly known as a single-use plastic / ② and used at a wide range of temperatures / ③ but harmful to humans / ④ but unsuitable for drink containers\n- Type 3 (`This type of plastic is [ 46 ].`): ① difficult to recycle and should not be burned in the yard / ② flammable; however, it is soft and cheap to produce / ③ known to be a non-toxic product / ④ well known for being easily recyclable\n\n**問3**　Plastics with common properties — choose **two** appropriate statements (`[ 47 ]・[ 48 ]`, order does not matter).\n① Boiling water (100°C) can be served in Type 1 and Type 6 plastic containers.\n② It is easy to recycle products with Type 1, 2, and 3 logos.\n③ Products with the symbols 1, 2, 4, 5, and 6 are suitable for food or drink containers.\n④ Products with Type 5 and Type 6 markings are light in weight.\n⑤ Type 4 and 5 plastics are heat resistant and are widely recycled.\n⑥ Type 6 and 7 plastics are easy to recycle and environmentally friendly.",
+        "answerList":  "- 問1 [44]：②\n- 問2 [45]：② ／ [46]：①\n- 問3 [47]・[48]：③・④（順不同）",
+        "explanations":  "#### 問1　［プラスチック識別マークの定義］\n**答え**：②\n**主ルール**：読解 R15｜`chemical composition ... and its recyclability` → `chemical make-up and recycling options` の言い換えを確認し、歴史の逆転（④）を切る\n**根拠**：第1段落 `Recycling symbols provide important data about the chemical composition of plastic used and its recyclability.`。\n**選択肢を切る**：① ×（1〜7の番号はリサイクル容易度の順位 `rank` ではない）・④ ×（1988年に導入したのは Society of the Plastics Industry で、ASTM は2008年から管理を引き継いだ）。\n\n#### 問2　［Type 2 (HDPE) と Type 3 (PVC) の特徴］\n**答え**：`[45]` ② ／ `[46]` ①\n**主ルール**：解法 G10｜7種のプラスチック特性表を頭の中で番号別に整理して1対1照合する\n**根拠**：\n- **Type 2（`[45]` → ②）**：`can be used at temperatures as low as -40°C and as high as 100°C`（幅広い温度域で使用可 ＝ `used at a wide range of temperatures`）。（※①単回使用は Type 1、③無毒 `non-toxic`、④牛乳パック `milk jugs` に適する）\n- **Type 3（`[46]` → ①）**：`one of the least recyclable plastics known. It should only be disposed of by professionals and never set fire to at home or in the garden.`（リサイクル困難で庭で燃やしてはならない ＝ `difficult to recycle and should not be burned in the yard`）。\n\n#### 問3　［複数タイプに共通する性質2つ（全項目照合）］\n**答え**：③・④（順不同）\n**主ルール**：解法 A7｜選択肢に含まれる**すべてのタイプ番号**について1つ残らず本文根拠を検算する\n**検算**：\n- **③ ○（1, 2, 4, 5, 6 が食品・飲料容器に適する）**：\n  - 1（PETE）：`food and beverage containers` ○\n  - 2（HDPE）：`milk jugs` ○\n  - 4（LDPE）：`squeezable bottles, and bread wrapping` ○\n  - 5（PP）：`food containers` ○\n  - 6（PS）：`disposable drinking cups, instant noodle containers, and other food packaging` ○\n- **④ ○（5 と 6 が軽量）**：Type 5 `It is light` ○、Type 6 `lightweight` ○。\n**選択肢を切る**：\n- ① ×：Type 1 は70℃以上で軟化・変形するため100℃の熱湯は不可。\n- ② ×：Type 3（PVC）は最もリサイクル困難なプラの一つ。\n- ⑤ ×：Type 4 はほとんどリサイクルされず、Type 5 も3%のみ（`widely recycled` は誤り）。\n- ⑥ ×：Type 6・7 はどちらもリサイクル困難。",
+        "structureGuide":  "- **3-1. タイプ1〜7対照まとめ（原本冊子 p.32–33 対応）**\n- **安全グループ（2・4・5）**：\n  - **2 (HDPE)**：無毒（人工弁・関節）、丈夫、-40℃〜100℃対応、再利用・複数回リサイクル可（牛乳容器・椅子・玩具）。\n  - **4 (LDPE)**：安全・柔軟（スクイーズボトル・パン包装）。リサイクルはごくわずか。\n  - **5 (PP)**：生産量世界2位、軽量、耐熱・耐衝撃・耐寒（家具・食品容器・ポリマー紙幣）。リサイクル率は3%のみ。\n- **要注意グループ（1・3・6・7）**：\n  - **1 (PETE/PET)**：食品・飲料容器。洗浄が難しく1回限り使用、70℃超の加熱不可。汚染がなければリサイクル容易だが PVC 混入で不可。\n  - **3 (PVC)**：最難関リサイクル。専門業者廃棄必須、家庭や庭で絶対に燃やさない（シャワーカーテン・配管・床材）。\n  - **6 (PS)**：リサイクル困難・燃えやすいが安価で軽量（使い捨てコップ・カップ麺容器・食品包装）。\n  - **7 (OTHER)**：リサイクル困難（車の座席・バンパー等）。\n- **現状**：リサイクル約20%、埋立約55%。\n\n- **3-2. 構造確認**\nA6 (However), a plastic recycling symbol [on an object] (S) does not always mean (V) 〈that the item can be recycled〉 (O). ※部分否定 not always（いつも〜とは限らない）\nD4 (Also), they (S) should not be heated (V) (above 70°C) (as this can cause some containers to soften and change shape). ※構文 R82｜cause O to V（問3①消去の直結文）\nD7 It (S) should (only) be disposed of (V) (by professionals) and (never) set fire to (V) (at home or in the garden). ※群動詞の受動態（dispose of / set fire to：問2 `[46]` の直結文）",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（科学説明文・図表×ポスター完成・複数番号の横断照合）の完全一致演習！\n- 導入・再登場ルール：読解 R15、解法 A7・G10、構文 R82\n- 紙面制作の注意点：問3③のように5種類（1, 2, 4, 5, 6）すべてを横断照合する問題では、タイプ1〜7の○×早見マトリクス表を解説に添えると復習効率が最大化される。",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/5（冊子 p.32｜Recycling Plastic 本文①・識別マーク1〜7図）",
+                              "src":  "assets/originals/2022-kyotsu-q6b/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/5（冊子 p.33｜Recycling Plastic 本文②：タイプ1〜7の詳細性質）",
+                              "src":  "assets/originals/2022-kyotsu-q6b/p34.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/5（冊子 p.34｜科学ポスター原案）",
+                              "src":  "assets/originals/2022-kyotsu-q6b/p35.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/5（冊子 p.35｜問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-q6b/p36.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/5（冊子 p.36｜問3 共通特性2択）",
+                              "src":  "assets/originals/2022-kyotsu-q6b/p37.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T04:16:00.000Z",
+        "updatedAt":  "2026-12-28T04:20:00.435Z"
+    },
+    {
         "id":  "en-1798009592788",
         "title":  "2023共通テスト 第1問A｜Performances for Friday（2つの観劇案内ハンドアウト比較）",
         "category":  "長文読解",

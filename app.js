@@ -12,27 +12,8 @@ const THEME_STORAGE_KEY = 'english_archive_theme_v1';
 const GITHUB_CONFIG_KEY = 'english_archive_github_config_v1';
 const TTS_PREFS_KEY = 'english_archive_tts_prefs_v1';
 
-const FALLBACK_QUESTIONS = [
-  {
-    id: 'en-lesson-sample-1',
-    title: 'Lesson 1｜過去と現在の対比・強調構文で読む科学と失敗（サンプル）',
-    category: '長文読解',
-    difficulty: 4,
-    tags: ['評論文', '科学', '84ルール形式'],
-    rules: ['R21', 'R24', 'R32', 'R46', 'R60', 'R72', 'R75'],
-    problem:
-      '次の英文を読み、あとの問いに答えなさい。\n\n```passage\nFor many years, it was commonly assumed that scientific progress is a smooth, unbroken climb toward truth. Viewed from the outside, major discoveries often appear to be the work of lone geniuses who never make mistakes.\n\nToday, however, researchers emphasize that it is not flawless planning but a series of unexpected failures that actually drives discovery, forcing scientists to abandon comfortable assumptions and ask sharper questions.\n```\n\n**問1**　本文の内容に合致するものを1つ選びなさい。\n(1) 科学的発見は、一切のミスをしない天才だけによって成し遂げられる。\n(2) 予期せぬ失敗の連続こそが、研究者に思い込みを捨てさせ発見を前進させる。\n(3) 外から見ると、科学の進歩は常に失敗だらけの険しい道に見える。\n(4) 完璧な計画があれば、予想外の失敗を経験せずに真理へ到達できる。\n\n**問2**　第2段落の `it is not flawless planning but a series of unexpected failures that actually drives discovery` を日本語に訳しなさい。',
-    answerList: '- 問1：(2)\n- 問2：実際に発見を突き動かしているのは、完璧な計画ではなく、一連の予期せぬ失敗である。',
-    explanations:
-      '#### 問1　［内容一致］\n**答え**：(2)\n**主ルール**：読解 R24｜過去と現在の対比をつかむ\n**根拠**：A1 `For many years, it was commonly assumed that ~`（過去・一般論）と B1 `Today, however, researchers emphasize that it is not flawless planning but a series of unexpected failures that actually drives discovery, forcing scientists to abandon comfortable assumptions...`（現在・主張）。\n**解き方**：A1 の `For many years` と `commonly assumed`（読解 R21｜一般論と主張）を見て「従来の思い込みだ」と印を付けます。続く B1 の `Today, however,` で現在の主張に切り替わるため、ここを本文の核心として押さえると、「予期せぬ失敗が思い込みを捨てさせ発見を進める」と述べる(2)が根拠と一致します。\n**選択肢を切る**：\n- (1) ×：`だけ（only系）`の言い切り（解法 R46｜過剰選択肢）であり、A2 は「外からそう見える」という前振りにすぎません。\n- (3) ×：A2 は外から見ると「滑らかな上昇（`smooth climb`）」に見えるとしており、本文と真逆です。\n- (4) ×：B1 の `not flawless planning but ~` と矛盾します。\n**＋αのアドバイス**：A12｜`For many years`＋`assumed`→`Today, however` のコンボに反応できると、従来の常識が覆る展開を先読みして素早く根拠を掴めます。\n\n#### 問2　［下線部和訳］\n**答え**：実際に発見を突き動かしているのは、完璧な計画ではなく、一連の予期せぬ失敗である。\n**主ルール**：構文 R75｜強調構文の即断パターンを見抜く\n**根拠**：B1 の `it is not flawless planning but a series of unexpected failures that actually drives discovery`。\n**解き方**：`It is not A but B that ~` の対比型パターンを見た瞬間に強調構文と即断します。`It is` と `that` を外すと `not flawless planning but a series of unexpected failures` が動詞 `drives` の主語として文が成立することを確認し、強調されている B を際立たせて訳します。\n**構造を取る**：`It is` 〈not flawless planning but a series of unexpected failures〉 `that`（強調構文） → 復元：〈not flawless planning but a series of unexpected failures〉 (S) (actually) drives (V) discovery (O)。\n**＋αのアドバイス**：A4｜下線部和訳では単語の訳よりもまず強調構文の骨格を正確に反映させることが最優先です。',
-    structureGuide:
-      '- **3-1. 本文文字起こし**\nA1 For many years, it was commonly assumed that scientific progress is a smooth, unbroken climb toward truth.\nA2 Viewed from the outside, major discoveries often appear to be the work of lone geniuses who never make mistakes.\nB1 Today, however, researchers emphasize that it is not flawless planning but a series of unexpected failures that actually drives discovery, forcing scientists to abandon comfortable assumptions and ask sharper questions.\n\nA1 長年、科学の進歩とは真理へと向かう滑らかで途切れのない上昇なのだと一般に思い込まれてきた。\nA2 外から見ると、大きな発見は決して間違いを犯さない孤高の天才たちの仕事であるように見えることが多い。\nB1 しかし今日では、研究者たちは、実際に発見を突き動かしているのは完璧な計画ではなく一連の予期せぬ失敗であり、その失敗によって科学者たちは心地よい思い込みを捨て、より鋭い問いを立てざるを得なくなるのだと強調している。\n\n- **3-2. 構造確認**\nA1 (For many years), it (仮S) was commonly assumed (V) 〈that scientific progress (S\') is (V\') a smooth, unbroken climb [toward truth] (C\')〉 (真S). ※構文 R70｜It is p.p. that ~（〜と思われている）\nA2 (Viewed from the outside), major discoveries (S) (often) appear (V) to be the work [of lone geniuses [who (S\') never make (V\') mistakes (O\')]] (C). ※構文 R72｜文頭の過去分詞による分詞構文\nB1 (Today), (however), researchers (S) emphasize (V) 〈that it is not flawless planning but a series of unexpected failures that (actually) drives (V\') discovery (O\'), (forcing scientists (O\'\') to abandon comfortable assumptions and ask sharper questions (C\'\'))〉 (O). ※構文 R75｜強調構文 ＋ 構文 R72｜文末分詞構文（そして〜させる）＋ 構文 R82｜force O to 原形（読解 R32 無生物主語の発想で「〜によって…せざるを得なくなる」）',
-    editorMemo:
-      '- このLessonで導入する新規ルール：読解 R24｜過去と現在の対比、構文 R75｜強調構文の即断パターン\n- 既出として再登場させるルール：読解 R21｜一般論と主張、解法 R46｜過剰選択肢、構文 R72｜分詞構文\n- 紙面制作で注意する点：第3文の強調構文と文末分詞構文のつながりが視覚的に分かるよう、構造確認でカッコの階層を明示する。',
-    createdAt: '2026-12-08T09:00:00.000Z',
-    updatedAt: '2026-12-08T09:00:00.000Z'
-  }
-];
+const REMOVED_SAMPLE_IDS = new Set(['en-lesson-sample-1']);
+const FALLBACK_QUESTIONS = [];
 
 // ==========================================================
 // アプリケーションクラス
@@ -614,7 +595,10 @@ class EnglishArchiveApp {
       try {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          localQuestions = parsed;
+          const cleaned = parsed.filter(q => q && !REMOVED_SAMPLE_IDS.has(q.id));
+          if (cleaned.length > 0) {
+            localQuestions = cleaned;
+          }
         }
       } catch (e) {
         console.warn('LocalStorage data parse failed:', e);
@@ -4745,15 +4729,14 @@ class EnglishArchiveApp {
     event.target.value = '';
   }
 
-  reloadSamples() {
-    if (!confirm('現在のデータを破棄し、84ルール形式の初期サンプルを再読み込みしますか？')) return;
-    this.questions = [...FALLBACK_QUESTIONS];
-    this.statusMap = {};
-    this.saveQuestions();
-    this.saveStatus();
+  async reloadSamples() {
+    if (!confirm('ローカルのキャッシュを消去し、最新の公開データ（questions.json）を再読み込みしますか？')) return;
+    localStorage.removeItem(STORAGE_KEY);
+    await this.loadData();
+    this.render();
     this.renderAdminTable();
     this.updateAdminCount();
-    this.showToast('初期サンプルを読み込みました');
+    this.showToast(`最新の公開データを読み込みました（全 ${this.questions.length} 問）`);
   }
 
   resetAllData() {

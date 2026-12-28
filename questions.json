@@ -1,5 +1,432 @@
 [
     {
+        "id":  "en-1798434828297",
+        "title":  "2023共通テスト(追試) 第1問A｜Westville Castle Audio Guide（城ツアー新型音声ガイド説明書）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "説明書・案内",
+                     "条件照合"
+                 ],
+        "rules":  [
+                      "R15"
+                  ],
+        "problem":  "You are waiting in line for a walking tour of a castle and are asked to test a new device. You receive the following instructions from the staff.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nAudio Guide Testing for the Westville Castle Walking Tour\n\nHow to use: Put the device on your ear to turn it on. Detailed explanations play automatically as you enter each room. Tap the earpiece button once to pause. The device is programmed to answer questions about the rooms—tap twice and whisper into the microphone to hear the answer.\n\nBefore you leave: Drop the device off at the collection desk to the left of the exit, fill in a brief questionnaire, and hand it to the staff. In return, you receive a discount coupon for the castle\u0027s souvenir shop.\n```\n\n**問1**　The device is most likely to be able to answer questions about the [ 1 ].\n① interiors of the castle\n② length of the walking tour\n③ mechanism of the device\n④ prices at the souvenir shop\n\n**問2**　To get the coupon, you must [ 2 ].\n① ask the staff a question about the device\n② give some feedback about the device\n③ leave through the exit on the left\n④ submit your completed audio guide test",
+        "answerList":  "- 問1 [1]：①\n- 問2 [2]：②",
+        "explanations":  "#### 問1　［音声ガイドが答えられる質問範囲］\n**答え**：①\n**主ルール**：読解 R15｜`answer questions about the rooms` → `interiors of the castle`（城の内部・各部屋）へ言い換える\n**根拠**：How to use `The device is programmed to answer questions about the rooms.`。\n**解き方**：城内の各部屋についての質問に答えるようプログラムされているため、① が正答です。\n\n#### 問2　［割引クーポンをもらう条件］\n**答え**：②\n**主ルール**：読解 R15｜`fill in a brief questionnaire, and hand it to the staff` → `give some feedback about the device` に言い換える\n**根拠**：Before you leave `Drop the device off ... then fill in a brief questionnaire, and hand it to the staff. In return, you will receive a discount coupon`。\n**解き方**：簡単なアンケートに回答して渡す（＝機器についてのフィードバックを提供する）お礼にクーポンがもらえるため、② が正答です（③ ×：出口の左にあるのは返却デスク、④ ×：テスト用紙を提出するわけではない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4 対応）**\nA1 【使い方】耳に装着すると電源が入る。各部屋に入ると詳細解説が自動再生される。一時停止はボタンを1回タップ。各部屋に関する質問に答えるよう設定されており、2回タップしてささやくとマイクが音声を拾い回答が聞こえる。\nB1 【退場前に】出口左側の回収デスクに機器を返却し、簡単なアンケートに記入してスタッフへ渡す。お礼に城の土産店の割引クーポンがもらえる。\n\n- **3-2. 構造確認**\nA4 The device (S) is programmed (V) to answer questions [about the rooms] (C). ※問1の直結文\nB1 Drop (V) the device (O) off (at the collection desk [to the left of the exit]), (then) fill in (V) a brief questionnaire (O), and hand (V) it (O) (to the staff). ※命令文3連並列",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（利用案内・条件言い換え）の直結演習\n- 導入・再登場ルール：読解 R15",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜Westville Castle 音声ガイド説明書）",
+                              "src":  "assets/originals/2023-kyotsu-t-q1a/p01.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-t-q1a/p02.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:20:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:48.295Z"
+    },
+    {
+        "id":  "en-1798434829775",
+        "title":  "2023共通テスト(追試) 第1問B｜Star International Short Film Festival 2023（短編映画祭チラシ）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "イベントチラシ",
+                     "上映スケジュール照合"
+                 ],
+        "rules":  [
+                      "R65",
+                      "G10"
+                  ],
+        "problem":  "Your English teacher has given you a flyer for an international short film festival in your city. You want to attend the festival.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nStar International Short Film Festival 2023 (February 10 Fri.–12 Sun.)\nPresenting 50 short films to celebrate the festival\u0027s first decade. Four films are nominated for the Grand Prize; enjoy a special director\u0027s talk following the FIRST screening of each finalist film.\n\nGrand Prize Finalist Films:\n- My Pet Pigs (USA, 27 min., drama): Fri. 7 p.m. \u0026 Sat. 2 p.m. at Cinema Paradise, Screen 2.\n- Chase to the Tower (France, 28 min., action): Fri. 5 p.m. \u0026 Sun. 7 p.m. at Cinema Paradise, Screen 1.\n- Gold Medal Girl (China, 25 min., documentary): Sat. \u0026 Sun. 3 p.m. at Movie House, Main Screen.\n- Inside the Cave (Iran, 18 min., horror): Fri. 3 p.m. \u0026 Sat. 8 p.m. at Movie House, Screen 1.\n\nFestival Passes (available at each theater; single tickets 500 yen sold before each screening): 3-day 4,000 yen / 2-day 3,000 yen / 1-day 2,000 yen. Pass holders are invited to a special reception in the lobby of Cinema Paradise on Feb 12 (Sun.) at 8 p.m. Visit the website for the complete schedule.\n```\n\n**問1**　If you are free on Sunday evening, which finalist film can you see? [ 3 ]\n① *Chase to the Tower*　② *Gold Medal Girl*　③ *Inside the Cave*　④ *My Pet Pigs*\n\n**問2**　What will happen at Cinema Paradise on the last night of the festival? [ 4 ]\n① An event to celebrate the festival will take place.\n② Nominations will be made for the Grand Prize.\n③ One of the directors will talk about *Chase to the Tower*.\n④ The movie *My Pet Pigs* will be screened.\n\n**問3**　What is true about the short film festival? [ 5 ]\n① Four talks by film directors will be held.\n② Passes can be bought through the website.\n③ Reservations are necessary for single tickets.\n④ The finalist films can be seen on the same day.",
+        "answerList":  "- 問1 [3]：①\n- 問2 [4]：①\n- 問3 [5]：①",
+        "explanations":  "#### 問1　［日曜夜（Sunday evening）の上映作品］\n**答え**：①（Chase to the Tower）\n**主ルール**：解法 G10｜曜日と時間帯（`Sun. 7 p.m.`＝日曜夜 vs `Sun. 3 p.m.`＝日曜午後）を正確に区別する\n**根拠**：Chase to the Tower `Fri. 5 p.m. and Sun. 7 p.m.`（Gold Medal Girl は日曜午後3時）。\n\n#### 問2　［最終日夜（2/12 日曜夜）に Cinema Paradise で開かれる催し］\n**答え**：①\n**主ルール**：解法 R65｜最終日夜8時の特別レセプションを拾い、「初回上映後のみ」の監督トーク（③）の条件トラップを切る\n**根拠**：p.7 `special reception in the lobby of Cinema Paradise on February 12 (Sun.) at 8 p.m.`。\n**選択肢を切る**：③ ×（監督トークは各作品の**初回上映（first screening）後のみ**であり、Chase to the Tower の初回は金曜5時！日曜夜7時は2回目なのでトークなし！超定番トラップ）。\n\n#### 問3　［映画祭全体に関する真偽判定］\n**答え**：①\n**主ルール**：解法 G10｜最終候補4作品 × 初回上映後トーク各1回 ＝ **計4回（Four talks）** を確認する\n**選択肢を切る**：② ×（パスは各映画館で販売、サイトは全スケジュール確認用）・③ ×（1回券は上映前販売で予約不要）・④ ×（Chase to the Tower は金/日、Gold Medal Girl は土/日、My Pet Pigs・Inside the Cave は金/土なので、同じ日に4作品すべてを観ることは不可能！）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6–7 対応）**\nA1 スター国際短編映画祭2023（2月10日金〜12日日）：10周年を祝し計50本の短編を上映。グランプリ最終候補4作品は以下の通りで、各作品の初回上映後に監督の特別トークあり。\n- 『My Pet Pigs』（米27分）：金19時・土14時（Cinema Paradise Screen 2）\n- 『Chase to the Tower』（仏28分）：金17時・日19時（Cinema Paradise Screen 1）\n- 『Gold Medal Girl』（中25分）：土・日15時（Movie House Main Screen）\n- 『Inside the Cave』（イラン18分）：金15時・土20時（Movie House Screen 1）\nB1 パスは各映画館で購入可（3日券4,000円／2日券3,000円／1日券2,000円）、当日1回券500円。パス保持者は2月12日（日）20時から Cinema Paradise ロビーの特別レセプションに招待。\n\n- **3-2. 構造確認**\nA3 Enjoy (V) a special talk [by the film\u0027s director] [following the first screening of each finalist film] (O). ※問2③消去＆問3①の直結根拠（first screening！）",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（スケジュール表照合・条件トラップ）の直結演習\n- 導入・再登場ルール：解法 G10・R65\n- 紙面制作の注意点：問2③（初回上映の金曜のみトーク）と問3④（4作品が1日に揃わない曜日パズル）の2大トラップを明示する。",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜映画祭チラシ①：最終候補4作品と上映日程）",
+                              "src":  "assets/originals/2023-kyotsu-t-q1b/p03.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜パス料金・レセプション・問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-t-q1b/p04.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:19:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:49.772Z"
+    },
+    {
+        "id":  "en-1798434831281",
+        "title":  "2023共通テスト(追試) 第2問A｜Paul\u0027s Slim Wallets Message（スリム財布・キャッシュレスと友人の声）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "事実と意見",
+                     "メッセージ・コメント比較"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57",
+                      "R77",
+                      "R82"
+                  ],
+        "problem":  "You are a member of a school newspaper club and received a message from Paul, an exchange student from the US.\n（※原本レイアウトは「原本」タブの冊子 p.8–10 をご確認ください）\n\n```passage\nPaul\u0027s Message\nLooking for a new wallet, I found a website selling stylish 60 g small slim wallets designed for cards and a few bills. Since I mainly use electronic money, it seemed useful, so I shared the link with friends and asked what they thought:\n\nFriends\u0027 Comments:\n- I use a similar wallet now, and it holds cards securely.\n- They look perfect for me as I walk a lot, and it would be easy to carry.\n- I\u0027d definitely use one if the store near my house accepted electronic money.\n- Cards take up very little space. Cashless payments make it easier to collect points.\n- I use both electronic money and cash. What would I do with my coins?\n- Interesting! Up to 6 cards can fit in it, but for me that is a card-holder, not a wallet.\n- I like to keep things like receipts in my wallet. My brother said he wanted one, though.\n- They are so compact that I might not even notice if I lost mine.\n\nEven friends who disliked slim wallets noted benefits of cards and e-money. This made me wonder why many students still use bills and coins—maybe a good topic for our newspaper!\n```\n\n**問1**　Which question did Paul probably ask his friends? [ 6 ]\n① Do you carry a wallet?\n② Do you use electronic money?\n③ What do you keep in your wallet?\n④ What do you think about these wallets?\n\n**問2**　A **fact** about a slim wallet mentioned by one of Paul\u0027s friends is that it [ 7 ].\n① can hold half a dozen cards\n② can slip out of a pocket easily\n③ is ideal for walkers\n④ is lighter than 80 g\n\n**問3**　One response shows that one of Paul\u0027s friends [ 8 ].\n① finds slim wallets cool but doesn\u0027t want to use one\n② prefers the capacity of a regular wallet\n③ thinks slim wallets will be less popular in the future\n④ uses a slim wallet with another wallet for coins\n\n**問4**　According to Paul\u0027s friend, using the wallet with electronic money makes it easier to [ 9 ].\n① carry safely　② receive benefits　③ record receipts　④ use at any shop\n\n**問5**　Paul wants to find out more about [ 10 ].\n① different types of electronic money\n② students\u0027 reasons for using cash\n③ the benefits of slim wallets for young people\n④ the differences between small and large wallets",
+        "answerList":  "- 問1 [6]：④\n- 問2 [7]：①\n- 問3 [8]：②\n- 問4 [9]：②\n- 問5 [10]：②",
+        "explanations":  "#### 問1　［Paul が友人たちに尋ねた質問］\n**答え**：④\n**主ルール**：読解 R15｜`I shared the link with my friends and asked them what they thought.` を直接疑問文に直す\n**解き方**：スリム財布のリンクを送って感想を尋ねたので ④（`What do you think about these wallets?`）が正答です。\n\n#### 問2　［友人が述べた「事実（Fact）」］\n**答え**：①（can hold half a dozen cards）\n**主ルール**：解法 R57｜「出典（one of Paul\u0027s friends）」＋「事実（Fact）」＋数値言い換え（`6`＝`half a dozen`）の3点を同時に満たす選択肢を選ぶ\n**根拠**：友人コメント6番目 `Up to 6 cards can fit in it`（最大6枚＝半ダース `half a dozen` 入る＝客観的事実！）。\n**選択肢を切る**：③ ×（`perfect for me` は主観的意見）、④ ×（重さ `60 g` は Paul 自身の説明であり友人のコメントではない！典型的な出典トラップ）。\n\n#### 問3　［友人コメントの内容一致］\n**答え**：②\n**主ルール**：読解 R15｜小銭やレシートを入れたい・6枚しか入らないならただのカード入れだ、という声から「通常財布の収納力を好む」を読み取る\n**根拠**：コメント5・6・7 `What would I do with my coins?` / `for me that is a card-holder, not a wallet` / `I like to keep things like receipts in my wallet.`。\n**解き方**：通常の財布の容量を好んでいる ②（`prefers the capacity of a regular wallet`）が正答です。\n\n#### 問4　［電子マネー利用の利点］\n**答え**：②（receive benefits）\n**主ルール**：読解 R15｜`easier to collect points` → `easier to receive benefits` へ言い換える\n**根拠**：コメント4 `Cashless payments make it easier to collect points.`。\n\n#### 問5　［Paul が新聞題材としてさらに調べたいこと］\n**答え**：②\n**主ルール**：読解 R1｜末尾の `This made me wonder why many students still use bills and coins` を `students\u0027 reasons for using cash` に言い換える\n**根拠**：最終段落 `This made me wonder why many students still use bills and coins, and I thought this might be a good topic for our newspaper.`。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.8 対応）**\nA1 次号の提案があるんだ。先日カードと数枚の紙幣が入る60gのおしゃれなスリム財布を見つけた。主に電子マネーを使う私には便利そうだったので友人たちにリンクを送り意見を聞いた：\n- ①似た財布を使っておりカードがしっかり収まる。②よく歩く私にぴったりで持ち運びやすそう。③近所の店が電子マネー対応なら絶対使うのに。④カードは場所を取らずキャッシュレスはポイントを貯めやすい。⑤電子マネーと現金併用だから小銭をどうすれば？⑥最大6枚入るけど私には財布ではなくカード入れ。⑦レシート等を入れたい（でも弟は欲しがった）。⑧小さすぎて落としても気づかないかも。\nB1 スリム財布が好みでない友人もカードや電子マネーの利点を挙げた。これで「なぜ多くの生徒がいまだに紙幣や硬貨を使うのか」気になり、学校新聞の良いテーマになると思ったんだ。\n\n- **3-2. 構造確認**\nA3 (Weighing only 60 g), they (S) look (V) stylish (C). ※構文 R77｜分詞構文（問2④の出典確認ポイント）\nB2 This (S) made (V) me (O) wonder (C) 〈why many students still use bills and coins〉... ※構文 R82｜使役動詞 make O V原形＋問5の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（メッセージ＋複数コメント・出典区別＋Fact/Opinion）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 R57（6＝half a dozen＆Paul vs 友人の出典トラップ）、構文 R77・R82",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/3（冊子 p.8｜Paul のメッセージ・友人コメント8件）",
+                              "src":  "assets/originals/2023-kyotsu-t-q2a/p05.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/3（冊子 p.9｜問1〜問4）",
+                              "src":  "assets/originals/2023-kyotsu-t-q2a/p06.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/3（冊子 p.10｜問5）",
+                              "src":  "assets/originals/2023-kyotsu-t-q2a/p07.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:18:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:51.278Z"
+    },
+    {
+        "id":  "en-1798434832833",
+        "title":  "2023共通テスト(追試) 第2問B｜Summer in Britain（英国2週間語学留学・都市と田舎の比較記事）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "留学体験記",
+                     "事実と意見",
+                     "仮定法過去完了"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R20",
+                      "R57"
+                  ],
+        "problem":  "You are reading the following article as you are interested in studying overseas.\n（※原本レイアウトは「原本」タブの冊子 p.12–13 をご確認ください）\n\n```passage\nSummer in Britain (Chiaki Suzuki, November 2022)\n\nThis year I spent two weeks studying English in a beautiful city called Punton. Never bored, I enjoyed student discounts with my student card, window-shopping, the local library, and foods from around the world thanks to its diverse residents. Because most friends I made were from my English school, I didn\u0027t practice speaking with locals as much as expected, yet made friends from many countries and found frequent public transport convenient.\n\nHad I stayed in the countryside, life would have differed. My friend who stayed there had a relaxing experience: farmers sell produce directly, and there are local theatres, bands, art/craft shows, restaurants, and stream-jumping. However, buses and trains run infrequently (she had to carry timetables), making getting around harder. Next time I visit Britain, I want to connect more with British people and eat more traditional British food.\n```\n\n**問1**　According to the article, Chiaki [ 11 ].\n① ate food from different countries\n② improved her English as she had hoped\n③ kept notes on cultural experiences\n④ worked in a local shop\n\n**問2**　With her student ID, Chiaki was able to [ 12 ].\n① enter the local library　② get reduced prices　③ join a local student band　④ use public transport for free\n\n**問3**　Chiaki thinks [ 13 ] in Punton.\n① it is easy to experience various cultures\n② it is easy to make friends with the local people\n③ there are many restaurants serving British food\n④ there are many unusual local events\n\n**問4**　One **fact** Chiaki heard about staying in the countryside is that [ 14 ].\n① local people carry the bus timetable\n② people buy food from farms\n③ the cost of entertainment is high\n④ there are fewer interesting things to do\n\n**問5**　Which best describes Chiaki\u0027s impression of her time in Britain? [ 15 ]\n① Her interest in craft shows grew.\n② She enjoyed making lots of local friends.\n③ She found the countryside beautiful.\n④ Some of her experiences were unexpected.",
+        "answerList":  "- 問1 [11]：①\n- 問2 [12]：②\n- 問3 [13]：①\n- 問4 [14]：②\n- 問5 [15]：④",
+        "explanations":  "#### 問1　［Chiaki の体験の事実一致］\n**答え**：①\n**主ルール**：読解 R15｜`ate a variety of food from around the world` → `ate food from different countries` をそのまま拾う\n**選択肢を切る**：② ×（地元の人と期待ほど話せなかった `not ... as much as I had expected`）。\n\n#### 問2　［学生証で得られた特典］\n**答え**：②（get reduced prices）\n**主ルール**：読解 R15｜`getting student discounts when I showed my student card` → `get reduced prices` へ言い換える\n\n#### 問3　［Punton についての見解］\n**答え**：①\n**主ルール**：読解 R15｜多様な文化的背景の住民・世界中の料理・多国籍の友人・`rich cultural experience` を統合する\n**解き方**：多様な文化を体験しやすい ① が正答です（② ×：できた友人は主に語学学校の仲間、④ ×：ユニークな行事 `stream-jumping` は田舎の話）。\n\n#### 問4　［友人から聞いた田舎暮らしの「事実（Fact）」］\n**答え**：②（people buy food from farms）\n**主ルール**：解法 R57｜`She said farmers sell their produce directly.`（農家が農産物を直接販売している）の言い換えを選ぶ\n**選択肢を切る**：① ×（時刻表を持ち歩いていたのは「地元民」ではなく彼女の「友人 `she`」）。\n\n#### 問5　［英国滞在全体の印象］\n**答え**：④\n**主ルール**：読解 R20｜`did not practice speaking English with the locals as much as I had expected`（期待通りではなかった＝予想外）＋多国籍の友人ができた展開を押さえる\n**選択肢を切る**：①・③ ×（工芸展や田舎には Chiaki 本人は行っていない＝仮定法過去完了 `If I had stayed` の読み落としに注意！）、② ×（地元の友人は多くできなかった）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.12 対応）**\nA1 今年2週間イギリスで英語を学び、美しい街パントンに滞在した。やることが多く退屈せず、学生証の学割やウィンドウショッピング、地元図書館を楽しんだ。多様な文化的背景の人々が住むため世界中の料理を食べ、語学学校で多くの国の友人ができた一方、地元の人と期待ほど英語を話す機会はなかった。公共交通も頻繁で便利だった。\nB1 もし田舎に滞在していたら英国の別の一面を見ただろう。田舎滞在の友人は穏やかに過ごし、農家の直売所や地元劇場・工芸展・川飛び（stream-jumping）などがあると言っていたが、バスや電車が少なく時刻表を持ち歩く必要があった。次回は英国人ともっと交流し伝統的な英国料理を食べたい。\n\n- **3-2. 構造確認**\nB1 (If I (S\u0027) had stayed (V\u0027) (in the countryside), however), I (S) would have seen (V) a different side [of life in Britain] (O). ※仮定法過去完了（実際には田舎に滞在していない＝問5①③消去の決定打！）\nB7 (If I had been in the countryside), I (S) (probably) would have walked around and chatted (V) (with the local people). ※仮定法過去完了",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（体験記事・事実と意見・仮定法による事実/反事実区別）の完全一致演習\n- 導入・再登場ルール：読解 R15・R20、解法 R57\n- 紙面制作の注意点：第2段落の仮定法過去完了（実際は田舎に行っていない）と友人伝聞（`She said ...`）を区別させる構成が絶妙な良問。",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/2（冊子 p.12｜Chiaki Suzuki「Summer in Britain」記事本文）",
+                              "src":  "assets/originals/2023-kyotsu-t-q2b/p08.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/2（冊子 p.13｜問1〜問5）",
+                              "src":  "assets/originals/2023-kyotsu-t-q2b/p09.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:17:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:52.830Z"
+    },
+    {
+        "id":  "en-1798434834351",
+        "title":  "2023共通テスト(追試) 第3問A｜My First Fish（ゴースト鯉の飼育記事と交配図）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "雑誌記事",
+                     "NOT問題",
+                     "語源・由来"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R65"
+                  ],
+        "problem":  "The exchange student in your school is a koi keeper. You are reading an article he wrote for a magazine called Young Fish-Keepers.\n（※原本レイアウト・交配図は「原本」タブの冊子 p.14–15 をご確認ください）\n\n```passage\nMy First Fish (Tom Pescatore)\n\nJoining the Newmans Koi Club at age 13, I bought my first fish—a 15 cm baby ghost koi—with birthday money, and she now lives in the clubhouse tank. Popular among UK koi keepers since the 1980s, ghost koi are hybrids (my fish\u0027s father was a Japanese ogon koi and her mother a wild mirror carp). They grow fast (mine reached 85 cm and 12 kg within a couple of years), rarely get sick, and can live over 40 years; mine is now a gorgeous, four-year-old, mature, platinum ghost koi.\n\nBecause ghosts are not as highly valued as famous \"pure-bred\" Japanese koi, they usually don\u0027t cost much and are affordable for a 13-year-old. My ghost has a metallic head and flashy pectoral fins that sparkle in sunlight. As the name \"ghost koi\" suggests, these fish can fade in and out of sight while swimming.\n```\n\n**問1**　From the article, you know that Tom\u0027s fish is **not** [ 16 ].\n① adult　② cheap　③ pure-bred　④ tough\n\n**問2**　The species was named \"ghost koi\" because [ 17 ].\n① their appearance is very frightening\n② their shadowy fins flash when they swim\n③ they can live secretly for a long time\n④ they seem to mysteriously vanish in water",
+        "answerList":  "- 問1 [16]：③\n- 問2 [17]：④",
+        "explanations":  "#### 問1　［Tom の鯉に当てはまらない特徴（NOT問題）］\n**答え**：③（pure-bred）\n**主ルール**：解法 R65｜交配種（`hybrid`）と純血種（`pure-bred`）の対比を押さえる\n**根拠**：第2段落 `Ghosts are a hybrid type of fish.`、第3段落 `not considered as valuable as their famous \"pure-bred\" Japanese cousins`。\n**解き方**：ゴースト鯉は日本の黄金鯉と野生のカガミゴイの交配種（`hybrid`）であり、純血種（`pure-bred`）ではないため ③ が正答です。\n**他選択肢の確認**：① `adult` ○（`mature`＝成熟した成魚）、② `cheap` ○（`don\u0027t cost much` / `affordable`）、④ `tough` ○（`less likely to get sick` / `survive for more than 40 years`）。\n\n#### 問2　［「ゴースト鯉」という名前の由来］\n**答え**：④\n**主ルール**：読解 R15｜`As the name \"ghost koi\" suggests, these fish can fade in and out of sight while swimming.` を `seem to mysteriously vanish in water` に言い換える\n**解き方**：泳いでいる間に視界からスーッと消えたり現れたりするように見えるため、④ が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.14–15 対応）**\nA1 13歳でニューマンズ錦鯉クラブに入り、誕生日の祝いで15cmのゴースト鯉の稚魚を買った。日本ではあまり知られていないが1980年代に英国で人気となった交配種（父は日本の黄金鯉、母は野生のカガミゴイ）で、成長が早く数年で85cm・12kgになり、病気になりにくく40年以上生きる。今は4歳の立派な成魚だ。\nB1 純血種の日本産錦鯉ほど高価ではないため13歳でも買いやすい。金属光沢の頭と日光に輝く胸びれが印象的で、「ゴースト鯉」の名が示す通り、泳ぐ間に視界からふっと消えたり現れたりする。\n\n- **3-2. 構造確認**\nB1 Ghosts (S) are not considered (V) as valuable [as their famous \"pure-bred\" Japanese cousins] (C)... ※問1の直結根拠\nB4 (As the name \"ghost koi\" suggests), these fish (S) can fade in and out of sight (V) (while swimming). ※問2の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第1問・第3問の補助演習（雑誌記事＋NOT問題・言い換え）\n- 導入・再登場ルール：読解 R15、解法 R65",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.14｜Tom Pescatore「My First Fish」・交配図）",
+                              "src":  "assets/originals/2023-kyotsu-t-q3a/p10.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.15｜本文②・問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-t-q3a/p11.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:16:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:54.349Z"
+    },
+    {
+        "id":  "en-1798434835923",
+        "title":  "2023共通テスト(追試) 第3問B｜Gaining Courage（プレゼン恐怖症の克服エッセイ・時系列並替）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "体験エッセイ",
+                     "時系列並替",
+                     "心理変化"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R66",
+                      "R67",
+                      "R76",
+                      "R82"
+                  ],
+        "problem":  "You have entered an English speech contest and you are reading an essay to improve your presentation skills.\n（※原本レイアウトは「原本」タブの冊子 p.16–17 をご確認ください）\n\n```passage\nGaining Courage (Rick Halston)\n\nIn my final semester of college, I won an award for my final research presentation—even though public speaking had long been one of my biggest fears. From my first day of college, I dreaded the monthly class presentations; practicing for hours helped slightly, yet I still sounded nervous.\n\nA turning point came before my most important presentation when I watched a music video from my favorite singer\u0027s new album. She had boldly switched from soft-rock to classical jazz and changed her wardrobe too, displaying such confidence despite the huge professional risk that I felt inspired to change my sound and look as well. I practiced tirelessly to make my voice bolder and calmer and wore a suit jacket over my shirt.\n\nStarting my final presentation, I felt nervous at first, yet gradually calm flowed through me. Speaking clearly and answering follow-up questions smoothly, I realized we can either let anxiety control us or find new ways to overcome it—thanks to that singer, I learned we must uncover and develop our own courage.\n```\n\n**問1**　Put events ①–④ into the order in which they happened. `[ 18 ] → [ 19 ] → [ 20 ] → [ 21 ]`\n① He felt nervous at the start of his final presentation.\n② He made short presentations on a regular basis.\n③ He was given a prize for his presentation.\n④ He was motivated to take a risk and act more confidently.\n\n**問2**　Rick was moved by his favourite singer and [ 22 ].\n① accepted his own shy personality\n② decided to go to her next concert\n③ found new ways of going to class\n④ learnt from her dramatic changes\n\n**問3**　From the essay, you learnt that Rick [ 23 ].\n① began to deal with his anxiety\n② decided to change professions\n③ improved his questioning skills\n④ uncovered his talent for singing",
+        "answerList":  "- 問1 [18]→[21]：②→④→①→③\n- 問2 [22]：④\n- 問3 [23]：①",
+        "explanations":  "#### 問1　［冒頭の結論（受賞）を末尾に戻す時系列並替］\n**答え**：`[18]` ② → `[19]` ④ → `[20]` ① → `[21]` ③\n**主ルール**：解法 R67｜第1文に「結果（受賞＝③）」が先に提示される回想構成を見抜き、実時間順に並べ替える\n**根拠**：\n1. **②**（大学入学当初から毎月の授業発表を経験：第1段落後半 `monthly class presentations`）\n2. **④**（歌手のMVに刺激され声と服装を変える挑戦：第2段落）\n3. **①**（最終発表の冒頭で緊張する：第3段落冒頭）\n4. **③**（最終研究発表で賞を受賞：第1段落第1文 `received an award for my final research presentation`）\n\n#### 問2　［お気に入りの歌手から受けた影響］\n**答え**：④\n**主ルール**：読解 R15｜歌手が音楽性（ソフトロック→クラシックジャズ）と服装を大きく変えた姿を見て自分も声と服装を変えた展開を `learnt from her dramatic changes` に言い換える\n\n#### 問3　［エッセイ全体から読み取れる Rick の成長］\n**答え**：①\n**主ルール**：読解 R1｜最終段落の `find new ways to overcome it [anxiety]` → `began to deal with his anxiety` を選ぶ",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16 対応）**\nA1 大学最終学期の最終研究発表で賞を受賞した。もともと人前で話すのが最大の恐怖で、入学当初から毎月の授業発表に怯え、何時間練習しても緊張して聞こえた。\nB1 転機は最も重要な発表の前、お気に入りの歌手のMVを見たことだった。彼女はソフトロックからクラシックジャズへ音楽性も服装も一変させ、大きなリスクにもかかわらず堂々としていた。感化された私も声と外見を変えようと決意し、力強く落ち着いた声を猛練習してジャケットを羽織り、練習のたび自信が育った。\nC1 最終発表の始めは当然緊張したが次第に落ち着き、明瞭に話して質疑にも詰まらず答えられた。不安に支配されるか克服法を見つけるかは自分次第だと悟り、自らの勇気を見出し育てる大切さを知った。\n\n- **3-2. 構造確認**\nB4 I (S) thought (V) 〈she was taking a huge professional risk〉 (O), but she (S\u0027) displayed (V\u0027) such confidence [with her new style] (O\u0027) (that I was inspired). ※構文 R76｜such 名詞 that ...（非常に〜なので…）\nC4 (Right then), I (S) understood (V) 〈that we (S\u0027) can either allow anxiety to control us or find new ways to overcome it〉 (O). ※構文 R66・R82｜either A or B＋allow O to V",
+        "editorMemo":  "- 現行共テ対応：現行 第3問（体験エッセイ・冒頭結果→回想の時系列並替）の直結演習\n- 導入・再登場ルール：読解 R1・R15、解法 R67（冒頭の受賞を最後③に置く鉄板パターン）、構文 R66・R76・R82",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/2（冊子 p.16｜Rick Halston「Gaining Courage」本文）",
+                              "src":  "assets/originals/2023-kyotsu-t-q3b/p12.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/2（冊子 p.17｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-t-q3b/p13.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:15:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:55.918Z"
+    },
+    {
+        "id":  "en-1798434837574",
+        "title":  "2023共通テスト(追試) 第4問｜Our Garden Plan（市民農園メール3通・作付表・6区画＆相性図）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "複数メール統合",
+                     "作付カレンダー",
+                     "空間配置・関係図"
+                 ],
+        "rules":  [
+                      "R65",
+                      "R71",
+                      "G10",
+                      "G15"
+                  ],
+        "problem":  "You and two friends have rented a section of a community garden for the first time. Your friends (Daniel and Rachel) sent emails about planting schedules and layout; you reply on March 25, 2023 to finalize the plans.\n（※原本の作付表・区画図・相性チャート①〜④は「原本」タブの冊子 p.18–23 をご確認ください）\n\n```passage\nEmail 1 — Daniel (March 23, 2023): Planting Schedule \u0026 Initial Layout\nChart legend: black circle = plant seeds directly; black square = plant seedlings; star = harvest.\nDaniel\u0027s schedule: Plant potatoes and carrots now (late March), cabbages next month (early April), beans toward the end of April, and tomato seedlings—which Daniel has ALREADY bought—the following month (May). Replant potatoes in August, and plant onions (seeds) and cabbage seedlings in September.\nDaniel\u0027s layout (6×6 m split north/south): Above-ground crops (beans, cabbages, tomatoes) in the southern half; underground crops (carrots, potatoes, onions) in the northern half.\n\nEmail 2 — Rachel (March 24, 2023): Revised 6-Section Companion-Planting Layout\nDivide into 6 sections considering \"friends\" (grow well together) and \"enemies\" (do not):\n- Southern half: tomatoes and cabbages are enemies (separate them); put cabbages in the southwest corner, onions in the middle (friends with both tomatoes and cabbages), and tomatoes in the southeast corner.\n- Northern half: beans in the western corner (friends with cabbages), carrots in the eastern corner (friends with tomatoes), and potatoes in the middle (friends with beans; neutral with onions).\n```\n\n**問1**　First, we need to buy `[ 24 ]` kinds of **seeds** soon so we can plant them over the next two months!\n① 3　② 4　③ 5　④ 6\n\n**問2**　Complete the planting schedule (`Mar: [A], potatoes | Early Apr: [B] | Late Apr: [C] | May: [D]`). `[ 25 ]`\n① cabbages / carrots / beans / tomatoes\n② cabbages / carrots / tomatoes / beans\n③ carrots / cabbages / beans / tomatoes\n④ carrots / tomatoes / cabbages / beans\n\n**問3**　Garden layout (`[I][II][III]` North W–E; `[IV][V][VI]` South W–E) `[ 26 ]`, and which two vegetables switched North/South halves compared to Daniel\u0027s plan? `[ 27 ]`\n- `[ 26 ]`: ① beans/onions/tomatoes / cabbages/potatoes/carrots | ② beans/potatoes/carrots / cabbages/onions/tomatoes | ③ cabbages/onions/carrots / beans/potatoes/tomatoes | ④ cabbages/potatoes/tomatoes / beans/onions/carrots\n- `[ 27 ]`: ① beans and onions / ② cabbages and potatoes / ③ carrots and tomatoes / ④ onions and potatoes\n\n**問4**　Which friends (`◎`) / enemies (`×`) chart should appear in `[ 28 ]`?（原本 p.22 の4択 ①〜④）\n\n**問5**　We have not yet discussed `[ 29 ]`, but I think we should.\n① the difference between seeds and seedlings\n② the responsibilities of caring for the garden\n③ the timing for collecting the crops\n④ vegetables that should be planted together",
+        "answerList":  "- 問1 [24]：②\n- 問2 [25]：③\n- 問3 [26]：② ／ [27]：①\n- 問4 [28]：①\n- 問5 [29]：②",
+        "explanations":  "#### 問1　［今後2か月以内に買うべき「種（seeds）」の種類数］\n**答え**：②（4）\n**主ルール**：解法 G15｜期間条件（今後2か月＝3月下旬〜5月）と種別条件（`seeds`＝種のみ、購入済み苗は除外！）を2段階でカウントする\n**根拠**：Daniel のメール（3〜5月の植え付け5種：potatoes・carrots・cabbages・beans・tomatoes）のうち、`I have bought tomato seedlings`（トマトは購入済みの**苗**であり、買うべき種ではない！）。また onions は9月植え付けなので対象外。\n**解き方**：したがって今すぐ買うべき種は **potatoes・carrots・cabbages・beans の4種類**（②）が正答です。\n\n#### 問2　［作付スケジュールの空欄 A〜D］\n**答え**：③（carrots / cabbages / beans / tomatoes）\n**主ルール**：解法 G10｜Daniel のメール文章を月順に4スロットへ当てはめる\n**根拠**：3月＝potatoes＋**carrots (A)** → 4月初旬＝**cabbages (B)** → 4月下旬＝**beans (C)** → 5月＝**tomatoes (D)**。\n\n#### 問3　［Rachel の6区画配置図と Daniel 案との差分］\n**答え**：`[26]` ② ／ `[27]` ①（beans and onions）\n**主ルール**：解法 G10｜東西南北の6マス（北：`[I]西 [II]中 [III]東`、南：`[IV]西 [V]中 [VI]東`）を Rachel の指示通りに埋め、Daniel の南北分割と比較する\n**配置確定（`[26]` → ②）**：\n- 南列：`[IV] cabbages`（南西角）・`[V] onions`（中央）・`[VI] tomatoes`（南東角＝キャベツと離す）\n- 北列：`[I] beans`（西角）・`[II] potatoes`（中央）・`[III] carrots`（東角）\n**Daniel 案との南北比較（`[27]` → ①）**：\n- Daniel 案：北＝carrots, potatoes, **onions** ／ 南＝**beans**, cabbages, tomatoes\n- Rachel 案：北＝**beans**, potatoes, carrots ／ 南＝cabbages, **onions**, tomatoes\n→ 南北が入れ替わったのは **beans と onions（①）** だけ！\n\n#### 問4　［野菜の相性（friends ◎ / enemies ×）チャート選択］\n**答え**：①\n**主ルール**：解法 G10｜Rachel のメールにある全6組の相性関係（敵1組・友好5組・中立1組）を図と照合する\n**根拠**：`tomatoes × cabbages`、`onions ◎ tomatoes`、`onions ◎ cabbages`、`beans ◎ cabbages`、`carrots ◎ tomatoes`、`potatoes ◎ beans`、`potatoes` と `onions` は中立（線なし）。すべて過不足なく一致するのは **①** のみ！\n\n#### 問5　［まだ議論していない項目］\n**答え**：②\n**主ルール**：解法 R65｜既出事項（①種と苗の違い＝Daniel、③収穫時期＝表とDaniel、④一緒に植える野菜＝Rachel）を消去する\n**解き方**：水やりや雑草取りなど「畑の世話の役割分担（`the responsibilities of caring for the garden`）」はまだ誰も話していないため ② が正答です。",
+        "structureGuide":  "- **3-1. メール要点訳（原本冊子 p.18–20 対応）**\n【Daniel（3/23）】図書館の本から作付表をスキャンした（●種まき・■苗植え・☆収穫）。3月下旬の今ジャガイモとニンジン、翌月キャベツ、4月下旬インゲン、5月に購入済みのトマト苗を植え、8月にジャガイモ再植、9月にタマネギ種とキャベツ苗を植えよう。6×6mの区画は南半分に地上野菜（インゲン・キャベツ・トマト）、北半分に地下野菜（ニンジン・ジャガイモ・タマネギ）はどうか。\n【Rachel（3/24）】予定は最高だが配置を6区画にし、相性の良い「friends」と悪い「enemies」を考慮しよう。南はトマトとキャベツが敵なので離し、南西にキャベツ・中央に両方と仲良しのタマネギ・南東にトマト。北は西角にキャベツと仲良しのインゲン、東角にトマトと仲良しのニンジン、中央にインゲンと仲良しでタマネギとは中立のジャガイモを置こう。\n\n- **3-2. 構造確認**\nA3 I (S) have bought (V) tomato seedlings (O) and would like (V) to give them more time [to grow] (before planting them). ※問1でトマトを「買うべき種」から除外する決定打\nB3 We (S) have to be (V) careful (C) (about 〈which vegetables we plant next to one another〉). ※構文 R71｜間接疑問文",
+        "editorMemo":  "- 現行共テ対応：現行 第5問（複数メール×表×空間配置・関係図の統合課題解決）の最高峰演習！\n- 導入・再登場ルール：解法 G10・G15・R65、構文 R71\n- 紙面制作の注意点：問1の「トマトはすでに購入済みの苗（seedlings）なので4種類」と問3の南北入れ替え対照表を図解で示す。",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/6（冊子 p.18｜Daniel のメール・作付カレンダー表）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p14.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/6（冊子 p.19｜Rachel のメール・6区画＆相性ルール）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p15.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/6（冊子 p.20｜自分の返信メール・まとめ表と区画図）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p16.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/6（冊子 p.21｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p17.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 5/6（冊子 p.22｜問4 野菜相性チャート4択）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p18.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 6/6（冊子 p.23｜問5）",
+                              "src":  "assets/originals/2023-kyotsu-t-q4/p19.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:14:00.000Z",
+        "updatedAt":  "2026-12-28T05:13:57.570Z"
+    },
+    {
+        "id":  "en-1798434883254",
+        "title":  "2023共通テスト(追試) 第5問｜Becoming an Artist（絵画コンテスト挫折と内面を描く成長物語）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "物語文",
+                     "時系列並替",
+                     "心理・教訓読解"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R57",
+                      "R66",
+                      "R67",
+                      "R76",
+                      "R77"
+                  ],
+        "problem":  "Your English teacher has told everyone in your class to choose a short story in English to read. You will introduce the following story to your classmates, using a worksheet.\n（※原本レイアウトは「原本」タブの冊子 p.24–28 をご確認ください）\n\n```passage\nBecoming an Artist\n\nLucy smiled in anticipation at the town drawing contest—only for the mayor to announce Robert McGinnis as the winner. Embarrassed and tearful, Lucy whispered to her father, \"Oh Daddy, I\u0027m sorry I didn\u0027t win.\"\n\nSince kindergarten, when her drawing of her father delighted him, Lucy had joyfully drawn pictures as gifts for her parents. As she grew older, her father (no artist himself) bought her art books and sometimes gave advice: observe carefully and copy as accurately as possible. Wanting her artistic ability recognized, Lucy practiced every evening and weekend for the contest.\n\nShocked by losing, Lucy asked her father why; he said her drawing was perfect to him and suggested asking her mother (a busy translator). Her mother gently advised: \"I think you only drew what you could see... When I translate a novel, I need to capture not only the meaning, but also the spirit of the original—look under the surface.\" At first, Lucy felt unsatisfied and couldn\u0027t grasp what her mother meant.\n\nAround then, Lucy befriended Cathy, whose kindness and humor constantly made her laugh. One afternoon, Cathy made such a funny face that Lucy couldn\u0027t help sketching her quickly without overthinking. Entering art college three years later, Lucy still treasured that sketch—it captured not only Cathy\u0027s odd expression, but also her kindness and humor: the things found under the surface.\n```\n\n**Your worksheet**: Lucy\u0027s father: He `[ 30 ]`. / Lucy\u0027s growth: `[ 31 ] → [ 32 ] → [ 33 ] → [ 34 ]` / Improves thanks to `[ 35 ]` and `[ 36 ]`. / \"Oh Daddy, I\u0027m sorry I didn\u0027t win\" shows Lucy `[ 37 ]`. / As an aspiring voice actor, this taught me the importance of trying to `[ 38 ]` to make characters seem more real.\n\n**問1**　Lucy\u0027s father (`[ 30 ]`):\n① gives Lucy some drawing tips\n② has Lucy make drawings of him often\n③ spends weekends drawing with Lucy\n④ wants Lucy to work as an artist\n\n**問2**　Choose **four** of ①–⑤ in chronological order (`[ 31 ] → [ 32 ] → [ 33 ] → [ 34 ]`):\n① She becomes frustrated with her drawing.\n② She decides not to show anyone her drawings.\n③ She draws with her feelings as well as her eyes.\n④ She has fun making drawings as gifts.\n⑤ She works hard to prove her talent at drawing.\n\n**問3**　Her drawing improves thanks to `[ 35 ]` and `[ 36 ]` (order does not matter):\n① a friend she couldn\u0027t help sketching\n② a message she got from a novel\n③ advice she received from her mother\n④ her attempt to make a friend laugh\n⑤ spending weekends drawing indoors\n\n**問4**　`[ 37 ]`:\n① didn\u0027t practice as much as her father expected\n② knew her father didn\u0027t like her entering the contest\n③ thought she should have followed her father\u0027s advice\n④ was worried she had disappointed her father\n\n**問5**　`[ 38 ]`:\n① achieve a better understanding of people\n② analyze my own feelings more deeply\n③ describe accurately what is happening around me\n④ use different techniques depending on the situation",
+        "answerList":  "- 問1 [30]：①\n- 問2 [31]→[34]：④→⑤→①→③\n- 問3 [35]・[36]：①・③（順不同）\n- 問4 [37]：④\n- 問5 [38]：①",
+        "explanations":  "#### 問1　［父親の人物描写］\n**答え**：①\n**主ルール**：読解 R15｜`sometimes gave her advice, suggesting that she look very carefully at what she was drawing and copy as accurately as possible` → `gives Lucy some drawing tips` に言い換える\n\n#### 問2　［回想を含む4出来事の時系列並替］\n**答え**：`[31]` ④ → `[32]` ⑤ → `[33]` ① → `[34]` ③（不要：②）\n**主ルール**：解法 R67｜冒頭（落選シーン）から幼少期へ遡る構成を実時間順に並べ替える\n**根拠**：\n1. **④**（幼稚園時代〜両親への贈り物として楽しく絵を描く：第3段落）\n2. **⑤**（町のコンテストで才能を認められるよう毎晩・毎週末練習：第5段落）\n3. **①**（落選＋母の助言後、自分の絵に不満と行き詰まりを感じる：第8段落 `felt unsatisfied`）\n4. **③**（キャシーの面白顔を描き、表面だけでなく優しさやユーモアまで捉える：第9–10段落）\n\n#### 問3　［絵が飛躍的に上達した2つのきっかけ］\n**答え**：①・③（順不同）\n**主ルール**：読解 R1｜「表面の下を見る」という**母の助言（③）**と、思わず描かずにはいられなかった**親友キャシー（① `felt she had to draw it`＝`couldn\u0027t help sketching`）**の2つを選ぶ\n\n#### 問4　［「お父さん、勝てなくてごめんね」の心理］\n**答え**：④\n**主ルール**：読解 R20｜直前の `They had expected her to do well, especially her father.` から、父の期待を裏切って落胆させたのではと気にした心理（④）を読み取る\n\n#### 問5　［声優志望の発表者が物語から学んだ教訓の応用］\n**答え**：①\n**主ルール**：解法 R57｜物語の核心（「目に見える表面だけでなく、人の内面・精神を捉える」）を声優の役作りに転用する\n**解き方**：演じるキャラクターにリアリティを出すためには、人間をより深く理解すること（`achieve a better understanding of people`）が大切だと学んだ ① が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.24–25 対応）**\nA1 ルーシーは期待に胸を膨らませていたが、町の絵画コンテストの優勝者に呼ばれたのは別の少年だった。恥ずかしさと悔しさで涙を浮かべ「お父さん、勝てなくてごめんね」とつぶやいた。\nB1 幼稚園の頃から両親への贈り物に絵を描いて喜び、父は美術書を買い「よく観察して正確に写しなさい」と助言してくれた。才能を認められたくて毎晩・毎週末猛練習しただけに落選のショックは大きかった。\nC1 翻訳家の母は「見えたものだけを描いたのね。小説の翻訳で言葉の奥の精神を捉えるように、絵も表面の下（under the surface）を見る必要があるのかも」と優しく助言したが、ルーシーにはピンとこず不満が残った。\nD1 その頃できた親友キャシーのあまりの面白顔に思わず夢中でスケッチした1枚——3年後、美大に入学したルーシーが大切にしていたその絵には、変な表情だけでなくキャシーの優しさとユーモアという「表面の下にあるもの」が見事に捉えられていた。\n\n- **3-2. 構造確認**\nA5 (Then), (her face blazing red with embarrassment), (she) abruptly sat down (V) again. ※構文 R77｜独立分詞構文（意味上の主語 her face が残る）\nC5 (When I translate a novel), I (S) need (V) to capture not only the meaning, but also the spirit of the original (O). ※構文 R66｜not only A but also B\nD4 (One afternoon), Cathy (S) had (V) such a funny expression [on her face] (O) (that Lucy felt she had to draw it). ※構文 R76｜such a 形容詞 名詞 that ...（問3①の直結根拠）",
+        "editorMemo":  "- 現行共テ対応：現行 第6問（長編物語文・回想時系列並替・心理と教訓応用）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15・R20、解法 R57・R67、構文 R66・R76・R77",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/5（冊子 p.24｜Becoming an Artist 本文①：落選と幼少期の回想）",
+                              "src":  "assets/originals/2023-kyotsu-t-q5/p20.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/5（冊子 p.25｜Becoming an Artist 本文②：母の助言とCathyのスケッチ）",
+                              "src":  "assets/originals/2023-kyotsu-t-q5/p21.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/5（冊子 p.26｜ワークシート）",
+                              "src":  "assets/originals/2023-kyotsu-t-q5/p22.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/5（冊子 p.27｜問1〜問3）",
+                              "src":  "assets/originals/2023-kyotsu-t-q5/p23.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 5/5（冊子 p.28｜問4・問5）",
+                              "src":  "assets/originals/2023-kyotsu-t-q5/p24.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:13:00.000Z",
+        "updatedAt":  "2026-12-28T05:14:43.250Z"
+    },
+    {
+        "id":  "en-1798434884705",
+        "title":  "2023共通テスト(追試) 第6問A｜Getting to Know Aquatic Species（クジラ・タコの知性と海中展望施設）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "生物・科学説明文",
+                     "イラストクイズ",
+                     "要約完成"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R76",
+                      "R77",
+                      "G10"
+                  ],
+        "problem":  "You belong to an English discussion group. Each week, members read an article, create a summary, and make a challenging quiz question to share.\n（※原本レイアウト・クイズイラスト A〜D は「原本」タブの冊子 p.30–34 をご確認ください）\n\n```passage\nGetting to Know Aquatic Species\n\nThough ocean animals cannot come to us on land, when we enter the sea certain creatures approach us. Underwater photographer Dan McSweeney had a whale stop, open its mouth, and \"pass\" him tuna—apparently recognizing his tank bubbles—and later returned it.\n\nOctopuses (cephalopods = \"head-feet\") have tentacles with suckers that sense touch, smell, and taste, plus independent eyes that recognize color changes. Experiments reveal remarkable intelligence and social behavior:\n- Roland C. Anderson et al.: With two similar-looking people in identical uniforms, octopuses reacted completely differently to the friendly feeder than to the unfamiliar person.\n- 1959 Naples Zoological Station: Teaching three octopuses to pull a lever for food, Albert and Bertram cooperated, whereas clever Charles refused, shot water at scientists, and broke the equipment.\n- Peter Godfrey-Smith (Harvard philosophy professor, ~2007 in Sydney): Inspired by a giant octopus, he developed philosophy theories; on one dive, an octopus even led his colleague by the hand on a 10-minute seafloor tour.\n\nFor non-swimmers, the Kahn family\u0027s \"Coral World\" in Eilat, Israel places its lowest floor inside the Red Sea as a \"human display\" / \"people tank\" where wild ocean fish freely swim up to look at visitors.\n```\n\n**Your summary**: Author mainly wants to say `[ 39 ]`. / Anderson\u0027s experiment suggests octopuses can `[ 40 ]`. / Naples experiment suggests octopuses can `[ 41 ]`. / Kahn family established Coral World with the idea of `[ 42 ]`. / Quiz: Which illustration (A–D) does **not** represent a story from the article? `[ 43 ]`.\n\n**問1**　Choose the best option for `[ 39 ]`.\n① a good place where people can interact with octopuses is the ocean\n② eye contact is a key sign of friendship between different species\n③ interactions with sea creatures can be started by either side\n④ people should keep sea creatures at home to make friends with them\n\n**問2**　Choose the best options for `[ 40 ]` (Anderson) and `[ 41 ]` (Naples).\n① be a good source for creating philosophical theories\n② be afraid of swimmers when they get close to their home\n③ be uncooperative with humans in a laboratory setting\n④ compete with other octopuses if they have chances to get treats\n⑤ recognize that someone they have met before is kind\n⑥ touch, smell, taste, and sense light and color like humans\n\n**問3**　Choose the best option for `[ 42 ]` (Coral World).\n① attracting more people with a unique aquarium\n② creating a convenient place to swim with sea life\n③ raising more intelligent and cooperative octopuses\n④ reversing the roles of people and sea creatures\n\n**問4**　Which illustration (A–D) does **not** represent an episode from the article? `[ 43 ]`\n① A　② B　③ C　④ D",
+        "answerList":  "- 問1 [39]：③\n- 問2 [40]：⑤ ／ [41]：③\n- 問3 [42]：④\n- 問4 [43]：④",
+        "explanations":  "#### 問1　［記事全体の主張］\n**答え**：③\n**主ルール**：読解 R1｜人間から近づくだけでなく、クジラ・タコ・紅海の魚たちの方からも人間に近づき交流を始めるという一貫テーマを掴む\n**解き方**：人間側からも海洋生物側からも交流を始められる（`interactions with sea creatures can be started by either side`）の ③ が正答です。\n\n#### 問2　［2つのタコ実験の結論照合］\n**答え**：`[40]`（Anderson）⑤ ／ `[41]`（Naples）③\n**主ルール**：読解 R15｜各実験のキーワード（Anderson＝同じ制服でも親切な餌やり係を見分けた／Naples＝Charles が実験に協力せず装置を壊した）を1対1対応させる\n**根拠**：\n- **Anderson → ⑤**：`friendly person, who had fed and socialized with them, got a completely different reaction` ＝ `recognize that someone they have met before is kind`。\n- **Naples → ③**：`Charles ... refused to do so. He shot water at the scientists and ended the experiment by breaking the equipment.` ＝ `be uncooperative with humans in a laboratory setting`。\n\n#### 問3　［Coral World の発想］\n**答え**：④\n**主ルール**：読解 R15｜`\"human display\"` / `\"people tank\"`（人間が水槽に入り、野生の魚が見物に来る）＝人間と海の生き物の立場逆転（`reversing the roles of people and sea creatures`）を選ぶ\n\n#### 問4　［本文に登場しないイラスト（NOTクイズ）］\n**答え**：④（D）\n**主ルール**：解法 G10｜4枚のイラストを本文のエピソードと1枚ずつ照合する\n**照合**：\n- A ○：ダイバー（McSweeney）にクジラがマグロを差し出す場面。\n- B ○：タコがダイバー（Godfrey-Smith の同僚）の手を引いて海底を案内する場面。\n- C ○：水槽のタコが白衣の人物と視線を合わせる（Anderson 実験）。\n- **D ×**：水槽の中でダイバーが泳ぎ外から観客が見ている通常の「水族館ショー」の図！本文の Coral World は `Rather than the sea-life performances at many aquariums, you find yourself in a \"people tank\"` と明確に否定・逆転しているため、D（④）が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.30–32 対応）**\nA1 水中写真家マクスイーニーが潜水中、突進してきたクジラが口を開けてマグロを差し出し、のちに返したという話がある。\nB1 タコ（頭足類）は吸盤付き触手で匂い・味も感じ、左右独立した目で色変化も認識する高い知性を持つ。\nC1 アンダーソンらの実験では、同じ制服の似た2人のうち親切に餌をやった人への反応が全く異なり、人の顔を覚えることが示唆された。\nD1 1959年ナポリ臨海実験所のレバー引き実験では、賢いタコのチャールズが協力を拒み科学者に水を吹きかけて装置を壊した。\nE1 ハーバード大哲学教授ゴッドフリー＝スミスはシドニーの海で巨大タコに出会い哲学理論を構築。同僚はタコに手を引かれて10分間の海底ツアーを経験した。\nF1 泳げない人向けにイスラエル・エイラットの「コーラルワールド」は紅海の中に「人間水槽（people tank）」を作り、自由に泳ぐ魚が人間を見に来る逆転体験を提供している。\n\n- **3-2. 構造確認**\nD1 (When (they are) taken from their natural habitat), octopuses (S) can be (V) mischievous (C)... ※構文 R77｜接続詞＋過去分詞\nE4 Godfrey-Smith (S) was (V) so impressed (C) (by the behavior [he witnessed]) (that he started developing philosophy theories based on his observations). ※構文 R76｜so 〜 that ...\nF3 Rather than the sea-life performances [at many aquariums], you (S) find (V) yourself (O) in a \"people tank\" (C), [where curious fish and sea creatures, (swimming freely in the ocean), come to look at you]. ※問3・問4の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（生物・科学説明文＋要約ノート＋イラスト照合クイズ）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 G10、構文 R76・R77",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/5（冊子 p.30｜Aquatic Species 本文①：クジラとタコの感覚器官）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6a/p25.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/5（冊子 p.31｜Aquatic Species 本文②：タコの実験3例）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6a/p26.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/5（冊子 p.32｜Aquatic Species 本文③：イスラエルのCoral World）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6a/p27.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/5（冊子 p.33｜要約ノート・クイズイラスト A〜D）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6a/p28.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 5/5（冊子 p.34｜問1〜問4）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6a/p29.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:12:00.000Z",
+        "updatedAt":  "2026-12-28T05:14:44.702Z"
+    },
+    {
+        "id":  "en-1798434886222",
+        "title":  "2023共通テスト(追試) 第6問B｜Graphene（鉛筆の芯とセロテープが生んだノーベル賞物質・ポスター完成）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2023",
+                     "追試",
+                     "物理・化学説明文",
+                     "ポスター完成",
+                     "実験手順整理"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R20",
+                      "R65",
+                      "R67",
+                      "R74",
+                      "R76",
+                      "R82"
+                  ],
+        "problem":  "You are preparing a poster for an in-school presentation on a scientific discovery, using the following article.\n（※原本レイアウト・ポスター原案は「原本」タブの冊子 p.35–39 をご確認ください）\n\n```passage\nGraphene — From Pencil \"Lead\" to Super-Material\n\nPencil \"lead\" is not actually lead (Pb), but graphite—thin layers of carbon that separate easily when writing. In 2004 at the University of Manchester, Andre Geim and Konstantin Novoselov made a Nobel Prize-winning breakthrough using just cheap sticky tape instead of advanced lab equipment:\n1. Put sticky tape on graphite and pull off a flake.\n2. Fold tape in half and pull it apart to split the flake in two.\n3. Fold tape together again in a slightly different position so another part touches the flakes and pull apart.\n4. Repeat 10–20 times.\n5. Dissolve the tape in chemicals to leave thin flat flakes in solution.\n\nBy 2005 they isolated a single one-atom-thick carbon layer named graphene—a non-naturally-occurring 2D material in a six-sided honeycomb structure (like wire mesh), possibly the lightest and strongest known substance. At lab temperatures (20–25°C) it conducts electricity faster than any known substance (enabling batteries lasting 3× longer and charging 5× faster than lithium-ion). It is 1,000× lighter than paper, lets 98% of light pass through, blocks even a single helium gas molecule, converts light into electricity, and is 200× stronger than steel by weight—promising to revolutionize computer chips, rechargeable batteries, and strong lightweight materials.\n```\n\n**問1**　Which error in Basic Information (A–F) should you **remove**? `[ 44 ]`\nA: is a 2D material / B: is a separated layer of graphite / C: is an extremely thin sheet of metal / D: is not a naturally occurring substance / E: looks like a sheet of wire mesh / F: was isolated without advanced equipment\n① A　② B　③ C　④ D　⑤ E　⑥ F\n\n**問2**　Complete Steps 2–4 of the five-step graphite separation process (`[ 45 ]`).\nA: Do this process over and over again / B: Fold tape in two again so another part of the tape touches the graphite / C: Fold tape in two and pull it apart / D: Place tape on the thinner flakes and press down / E: Pull a flake of graphite off some sticky tape\n① C → B → A　② C → E → D　③ D → C → B　④ D → E → A　⑤ E → C → A　⑥ E → C → D\n\n**問3**　Select two properties of graphene (`[ 46 ]・[ 47 ]`, order does not matter).\n① At average room temperature, it is the world\u0027s most efficient material for carrying electricity.\n② Gram for gram, graphene is stronger and more resistant to electricity.\n③ Graphene weighs slightly more than graphite per cm².\n④ It allows almost all light to pass through its structure.\n⑤ Its six-sided honeycomb structure allows gas particles to pass from one side to another.\n\n**問4**　Possible future use (`[ 48 ]`):\n① A material for filtering small gas molecules from large ones\n② Developing light-sensitive chips\n③ Electricity resistant materials\n④ Increasing the weight and strength of batteries\n\n**問5**　What can we infer about the writer? `[ 49 ]`\n① believed that many great Nobel Prize-winning discoveries have been made with low-cost equipment\n② knew about the potential of graphene to reduce the production costs and recharging times of rechargeable batteries\n③ was impressed by the fact that graphene and all its properties had lain hidden in every pencil mark until being revealed by Geim and Novoselov\n④ was surprised at how long it took for Geim and Novoselov to realize the potential of using thin sheets of graphene in computer chips",
+        "answerList":  "- 問1 [44]：③\n- 問2 [45]：①\n- 問3 [46]・[47]：①・④（順不同）\n- 問4 [48]：②\n- 問5 [49]：③",
+        "explanations":  "#### 問1　［基本情報の誤り削除］\n**答え**：③（C. is an extremely thin sheet of metal.）\n**主ルール**：解法 R65｜第1段落冒頭の定義（鉛 `Pb`＝金属ではなく**炭素 `carbon`** の層である黒鉛 `graphite`）を正確に押さえる\n**根拠**：第1段落 `not actually lead (Pb), but a different substance, graphite. ... made up of thin layers of carbon`。\n**解き方**：グラフェンは金属（`metal`）ではなく炭素（非金属）のシートなので、**C（③）** を削除します。\n\n#### 問2　［セロテープ剥離法5ステップの整序］\n**答え**：①（C → B → A）\n**主ルール**：解法 R67｜第3段落の接続副詞（`First` → `Next` → `once more` → `Repeat` → `Finally`）を手順A〜Eに直結させる\n**根拠**：Step 1（テープを貼って剥がす）→ **C**（`fold the tape in half ... pull the tape apart`）→ **B**（`Fold the tape together once more in a slightly different position`）→ **A**（`Repeat this procedure 10 or 20 times`）→ Step 5（薬品でテープを溶かす）。よって ① が正答です。\n\n#### 問3　［グラフェンの特性2つ］\n**答え**：①・④（順不同）\n**主ルール**：読解 R15｜数値と最高級表現（20–25℃で既知のどの物質より速く電気を通す／98%の光を通す）を言い換えで照合する\n**根拠**：\n- **① ○**：`at laboratory temperatures (20-25°C), graphene conducts electricity faster than any known substance` ＝ 室温で世界最高効率の導電性。\n- **④ ○**：`allows 98% of light to pass through it` ＝ ほぼすべての光を通す。\n**選択肢を切る**：② ×（電気に抵抗するのではなく最高速で通す）・③ ×（グラフェンは超軽量）・⑤ ×（ヘリウム分子1個すら通さない `cannot pass through it`）。\n\n#### 問4　［将来の応用用途の推論］\n**答え**：②（Developing light-sensitive chips）\n**主ルール**：読解 R20｜本文の2特性（`can also convert light into electricity`＋`revolutionize the development of computer chips`）を掛け合わせて導く\n**選択肢を切る**：① ×（最小のヘリウムガス分子すら通さないためガス選別フィルターにはならない）・③ ×（電気抵抗材ではない）・④ ×（電池の重量を増やすのではなく軽量化）。\n\n#### 問5　［筆者の態度・感動の推論］\n**答え**：③\n**主ルール**：読解 R1｜第1段落（今まさに手にある鉛筆の芯）と最終文（`this material found in pencil lead has the potential to revolutionize...`）のサンドイッチ構造から筆者の驚き・感動を捉える\n**解き方**：身近な鉛筆の線の中にこれほどの驚異的物質が隠れていたことに感銘を受けている ③ が正答です。\n**選択肢を切る**：① ×（他の多くのノーベル賞が安価な道具で生まれたとは述べていない）・② ×（充電時間短縮はあるが製造コスト削減の言及なし）・④ ×（数週間 `only a matter of weeks` であり「長期間かかった」は逆）。",
+        "structureGuide":  "- **3-1. 段落別全訳（原本冊子 p.35–36 対応）**\n【第1段落】鉛筆の芯は鉛（Pb）ではなく炭素の薄い層からなる黒鉛（グラファイト）で、層が剥がれやすいから紙に書ける。\n【第2・3段落】2004年、マンチェスター大のガイムとノボセロフは最新機器ではなく安価なセロテープだけでノーベル賞級の発見を成し遂げた。テープを黒鉛に貼って剥がし、半分に折って引き剥がし、少しずらして再度折って剥がす作業を10〜20回繰り返し、最後に薬品でテープを溶かした。\n【第4・5段落】2005年に原子1個分の単層「グラフェン」を分離。自然界に存在しない2次元六角形ハニカム構造で、室温（20〜25℃）で全物質中最も速く電気を通し、リチウムイオン電池の3倍長持ち・5倍急速充電が可能になる。紙の1,000倍軽く、光の98%を通すのにヘリウム分子1個も通さず、光を電気に変え、重量比で鋼鉄の200倍強い。鉛筆の芯から見つかったこの物質はチップや電池、強靭軽量素材に革命を起こす可能性を秘める。\n\n- **3-2. 構造確認**\nA5 (Indeed), it is this ease of separation [that enables the pencil to write]. ※構文 R74・R82｜強調構文 It is X that ＋ enable O to V\nE4 It (S) allows (V) 98% of light (O) to pass through it (C) (while at the same time it is so dense that even one molecule of helium gas cannot pass through it). ※構文 R76｜so 〜 that ...（問3⑤・問4①消去の決定打）\nE6 So strong (C) (in fact), that (if you could make a 1 m² sheet of graphene), it (S) would weigh (V) less than a human hair and be strong enough to hold the weight of a cat. ※仮定法過去",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（物理・化学説明文＋ポスター完成・手順整序・誤り削除・推論）の完全一致演習！\n- 導入・再登場ルール：読解 R1・R15・R20、解法 R65・R67、構文 R74・R76・R82",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/5（冊子 p.35｜Graphene 本文①：黒鉛とセロテープ剥離法）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6b/p30.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/5（冊子 p.36｜Graphene 本文②：グラフェンの驚異的特性と応用）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6b/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/5（冊子 p.37｜ポスター原案）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6b/p32.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/5（冊子 p.38｜問1・問2）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6b/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/5（冊子 p.39｜問3〜問5）",
+                              "src":  "assets/originals/2023-kyotsu-t-q6b/p34.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-28T05:11:00.000Z",
+        "updatedAt":  "2026-12-28T05:14:46.218Z"
+    },
+    {
         "id":  "en-1798431511190",
         "title":  "2022共通テスト 第1問A｜Popular Brazilian Fruits（ブラジルの果物レシピ本・条件検索）",
         "category":  "長文読解",

@@ -1,5 +1,417 @@
 [
     {
+        "id":  "en-1798634932834",
+        "title":  "2022共通テスト(追試) 第1問A｜After-School Volunteer Tutoring（放課後ボランティア相談チャット）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "チャット・会話",
+                     "応答選択"
+                 ],
+        "rules":  [
+                      "R22",
+                      "R65"
+                  ],
+        "problem":  "You are studying at a senior high school in Alberta, Canada. Your classmate Bob is sending you messages about the after-school activities for this term.\n（※原本レイアウトは「原本」タブの冊子 p.4–5 をご確認ください）\n\n```passage\nChat between Bob and You\n- Bob: We\u0027ve got to choose our after-school activities for this term.\n- You: I\u0027m joining the volunteer program to tutor elementary school kids in Japanese. How about you?\n- Bob: I\u0027m really interested in the volunteer program, too.\n- You: You\u0027re good at geography and history—why not tutor first-year senior high school students?\n- Bob: I don\u0027t want to tutor at a senior high school. I was thinking of an elementary school or kindergarten, but few students volunteered at junior high schools, so I think I\u0027ll tutor there.\n- You: Really? What would you want to teach there?\n- Bob: Math was really hard for me in junior high, so I\u0027d like to tutor math because I think it\u0027s difficult for students.\n- You: [ 2 ]\n```\n\n**問1**　Where does Bob plan to help as a volunteer? [ 1 ]\n① At a junior high school　② At a kindergarten　③ At a senior high school　④ At an elementary school\n\n**問2**　What is the most appropriate response to Bob\u0027s last message? [ 2 ]\n① My favorite subject was math, too.\n② We will tutor at the same school then.\n③ Wow, that\u0027s a great idea!\n④ Wow, you really love Japanese!",
+        "answerList":  "- 問1 [1]：①\n- 問2 [2]：③",
+        "explanations":  "#### 問1　［Bob がボランティアをする予定の学校］\n**答え**：①（At a junior high school）\n**主ルール**：読解 R22｜逆接 `but` の後ろの最終決定（`not many students have volunteered at junior high schools. So, I think I\u0027ll tutor there.`）を拾う\n**解き方**：小学校や幼稚園も考えたが応募が少ない中学校（`junior high schools`）で教えることにしたため、① が正答です。\n\n#### 問2　［Bob の最後の発言に対する自然な応答］\n**答え**：③（Wow, that\u0027s a great idea!）\n**主ルール**：解法 R65｜会話の前提と矛盾する3選択肢を消去する\n**選択肢を切る**：① ×（Bob は数学が得意・好きだったのではなく難しかった `really hard` と言っている）・② ×（あなたは小学校、Bob は中学校なので別の学校）・④ ×（Bob が教えるのは数学であり日本語ではない）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.4–5 対応）**\n- Bob：今学期の放課後活動を選ばないとね。\n- あなた：うん、ボランティアで小学生に日本語を教えるつもり。君は地理と歴史が得意だから高校1年生を教えたら？\n- Bob：高校は嫌なんだ。小学校か幼稚園も考えたけど、中学校の志願者が少ないからそこで教えるよ。中学時代、数学がとても難しかったから生徒も大変だろうと思って数学を教えたいんだ。\n- あなた：わあ、素晴らしい考えだね！\n\n- **3-2. 構造確認**\nB1 ..., but not many students (S) have volunteered (V) (at junior high schools). So, I (S\u0027) think (V\u0027) 〈I\u0027ll tutor there〉 (O\u0027). ※問1の直結根拠（there＝junior high schools）",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（チャット会話読解・応答選択）の直結演習\n- 導入・再登場ルール：読解 R22、解法 R65",
+        "originals":  [
+                          {
+                              "label":  "第1問A 原本 1/2（冊子 p.4｜Bob とのチャット前半）",
+                              "src":  "assets/originals/2022-kyotsu-t-q1a/p01.jpg"
+                          },
+                          {
+                              "label":  "第1問A 原本 2/2（冊子 p.5｜チャット後半・問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-t-q1a/p02.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:55:00.000Z",
+        "updatedAt":  "2026-12-30T12:48:52.823Z"
+    },
+    {
+        "id":  "en-1798634940682",
+        "title":  "2022共通テスト(追試) 第1問B｜Online Study Abroad \u0026 Career Sessions 2022（米国留学・キャリア説明会）",
+        "category":  "長文読解",
+        "difficulty":  1,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "イベント案内表",
+                     "条件検索"
+                 ],
+        "rules":  [
+                      "R15",
+                      "A7"
+                  ],
+        "problem":  "You are a senior high school student thinking about studying abroad and find an advertisement for an online event about studying and working in the US.\n（※原本レイアウトは「原本」タブの冊子 p.6–7 をご確認ください）\n\n```passage\nOnline Study Abroad and Career Information Sessions 2022 (The American Students\u0027 Network)\n\n- Virtual Session 1 (July 31, 3–5 p.m. CST) — Study: Senior High School (for junior \u0026 senior high students): Classes, homework, grades, after-school activities/sports; hear from US students and ask questions.\n- Virtual Session 2 (August 8, 9 a.m.–12 p.m. CST) — Study: University (for senior high students): Advice for classes, campus life, student associations; listen to a famous professor\u0027s live talk and ask questions.\n- Virtual Session 3 (August 12, 1–4 p.m. CST) — Work: Careers (for senior high \u0026 university students): Job hunting, résumé writing, meet professionals (flight attendant, chef, actor, etc.), ask about jobs and work visas.\n\nRegistration deadline: July 29, 2022. Provide full name, date of birth, email address, school name, and desired session(s).\n```\n\n**問1**　On which day can you listen to a lecture? [ 3 ]\n① July 29　② July 31　③ August 8　④ August 12\n\n**問2**　You should attend Sessions 1 and 2 to [ 4 ].\n① find out about application procedures\n② get information about studying in the US\n③ share your study abroad experiences\n④ talk to people with different jobs\n\n**問3**　To register for any of these virtual sessions, you need to supply [ 5 ].\n① questions you have　② your birthday　③ your choice of career　④ your home address",
+        "answerList":  "- 問1 [3]：③\n- 問2 [4]：②\n- 問3 [5]：②",
+        "explanations":  "#### 問1　［講義（lecture）を聞ける日程］\n**答え**：③（August 8）\n**主ルール**：読解 R15｜`a famous professor\u0027s live talk` → `a lecture` に言い換える\n**根拠**：Virtual Session 2（**August 8**）`Listen to a famous professor\u0027s live talk.`。\n\n#### 問2　［Session 1 と Session 2 の共通目的］\n**答え**：②\n**主ルール**：解法 A7｜見出し `Study: Senior High School` と `Study: University` の共通項（米国留学の情報収集）を選ぶ\n**解き方**：いずれも米国の高校・大学で学ぶ情報を得るセッションなので ② が正答です（④は Session 3）。\n\n#### 問3　［申込時に提出必須の情報］\n**答え**：②（your birthday）\n**主ルール**：読解 R15｜`date of birth` → `your birthday` へ言い換え、`email address` と `home address`（④）のひっかけを切る\n**根拠**：下部 `Please provide your full name, date of birth, email address, name of your school`。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.6 対応）**\n- セッション1（7/31）：米国高校留学（授業・部活・全米の生徒の話と質疑）\n- セッション2（8/8）：米国大学留学（授業のコツ・大学生活・著名教授のライブ講義と質疑）\n- セッション3（8/12）：米国キャリア（就活・履歴書・CAやシェフや俳優ら社会人との交流・就労ビザ）\n- 申込：2022年7月29日締切。氏名・生年月日・メールアドレス・学校名・希望セッションを入力。\n\n- **3-2. 構造確認**\nA1 Please provide (V) your full name, date of birth, email address, name of your school (O), and indicate (V) the virtual session(s) [you\u0027re interested in] (O). ※問3の直結文",
+        "editorMemo":  "- 現行共テ対応：現行 第1問（スケジュール表・申込条件検索）の直結演習\n- 導入・再登場ルール：読解 R15、解法 A7",
+        "originals":  [
+                          {
+                              "label":  "第1問B 原本 1/2（冊子 p.6｜オンライン留学・キャリア説明会3セッション表）",
+                              "src":  "assets/originals/2022-kyotsu-t-q1b/p03.jpg"
+                          },
+                          {
+                              "label":  "第1問B 原本 2/2（冊子 p.7｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-t-q1b/p04.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:54:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:00.659Z"
+    },
+    {
+        "id":  "en-1798634948600",
+        "title":  "2022共通テスト(追試) 第2問A｜White Horse Hotel（英国ホテル周辺案内と宿泊者レビュー）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "観光案内・レビュー",
+                     "曜日条件照合",
+                     "事実と意見"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R57",
+                      "R65",
+                      "R77",
+                      "G10"
+                  ],
+        "problem":  "You are an exchange student in the UK going to Hambury for a weekend with your host family. You are reading information about activities near your hotel and hotel reviews.\n（※原本レイアウトは「原本」タブの冊子 p.8–10 をご確認ください）\n\n```passage\nWhite Horse Hotel (In Hambury Square)\nThings to do \u0026 see near the hotel:\n- Hambury Church: 10 minutes on foot.\n- Farmers\u0027 market: in the square every 1st and 3rd weekend.\n- The Kings Arms: lunch in Hambury\u0027s oldest building, just across from the hotel.\n- East Street: gift shops (15-minute walk from hotel).\n- The Steam House: next to Hambury Railway Museum, by the station.\n- Walking tour (90 min): starts in the square at 11 am every Tuesday and Saturday.\n- The stone circle: live music every Tuesday lunchtime (just behind the church).\n- The old castle (admission £5): play Romeo and Juliet every Saturday night (£15 tickets at castle gate, across from station).\n\nFree hotel membership (for staying guests) gives: free railway museum ticket, play tickets for only £9, and a discount coupon for Memory Photo Studio (Victorian clothes photos; open every day 9:00 am–5:30 pm).\n\nMost popular reviews:\n- Sally (We will be back): Nice hotel in town centre with great breakfast. Though shops are limited, the town is pretty and walking to the beautiful church took only 5 minutes. Tea and cakes at Steam House are a must.\n- Ben (Lovely Town): Room was very comfortable and staff were kind. Play in the castle was great, walking tour very interesting; recommend the stone circle (10-minute walk up a hill).\n```\n\n**問1**　`[ 6 ]` is the closest to the White Horse Hotel.\n① East Street　② Hambury Church　③ The Kings Arms　④ The stone circle\n\n**問2**　`[ 7 ]` is one combination of activities you can do on the **third Saturday** of the month.\nA: go on a walking tour / B: have your photo taken / C: listen to the live music / D: shop at the farmers\u0027 market\n① A, B, and C　② A, B, and D　③ A, C, and D　④ B, C, and D\n\n**問3**　You want to get cheaper tickets for *Romeo and Juliet*. You will [ 8 ].\n① become a member of the hotel　② buy your tickets at the castle　③ get free tickets from the hotel　④ wear traditional Victorian clothes\n\n**問4**　One advantage of the hotel the reviews do **not** mention is the [ 9 ].\n① comfort　② discounts　③ food　④ service\n\n**問5**　Which best reflects the opinions of the reviewers? [ 10 ]\n① The activities were fun, and the shops good.\n② The hotel room was pretty, and the photo studio great.\n③ The music was good, and the activities interesting.\n④ The sightseeing was exciting, and the hotel conveniently placed.",
+        "answerList":  "- 問1 [6]：③\n- 問2 [7]：②\n- 問3 [8]：①\n- 問4 [9]：②\n- 問5 [10]：④",
+        "explanations":  "#### 問1　［ホテルに最も近い場所］\n**答え**：③（The Kings Arms）\n**主ルール**：読解 R15｜距離表現を比較し、`just across from the hotel`（ホテルのすぐ向かい）を最短と特定する\n**比較**：Kings Arms（すぐ向かい）＜ Church（徒歩10分/5分）＜ Stone circle（教会の裏・坂道10分）＜ East Street（徒歩15分）。\n\n#### 問2　［第3土曜日（third Saturday）にできる3つの活動］\n**答え**：②（A, B, and D）\n**主ルール**：解法 G10｜曜日条件を1項目ずつ照合して火曜限定の C を消去する\n**照合**：A ウォーキングツアー（火・**土** ○）、B 写真館（**毎日** ○）、**C 生演奏（火曜昼のみ ×）**、D ファーマーズマーケット（第1・**第3週末** ○）。よって ② が正答です。\n\n#### 問3　［演劇チケットを安く買う方法］\n**答え**：①（become a member of the hotel）\n**主ルール**：読解 R15｜通常15ポンドに対し、宿泊者無料のホテル会員になれば9ポンド（`only £9`）で買えるため ① が正答です。\n\n#### 問4　［レビュー2件で言及されていないホテルの利点（NOT問題）］\n**答え**：②（discounts）\n**主ルール**：解法 R65｜ホテル側の案内（会員割引）と宿泊者レビュー（Sally・Ben）の出典を区別する\n**照合**：① `comfort` ○（Ben: `very comfortable`）、③ `food` ○（Sally: `great breakfast`）、④ `service` ○（Ben: `staff were kind`）。一方、**② `discounts`**（割引特典）はホテル案内欄にしかなく、レビュー2件には一切触れられていません。\n\n#### 問5　［レビュアー2人の意見の総合要約］\n**答え**：④\n**主ルール**：解法 R57｜Sally（中心街の好立地 `in the centre of the town`・美しい教会）と Ben（劇が最高・ツアーが面白い）の評価を統合する\n**選択肢を切る**：① ×（Sally は店は限られている `shops are limited` と述べている）・② ×（写真館への言及なし）・③ ×（音楽への言及なし）。",
+        "structureGuide":  "- **3-1. 要点訳（原本冊子 p.8 対応）**\n【ホテル周辺】ハンベリー広場内。教会（徒歩10分）、ファーマーズマーケット（第1・3週末）、キングズアームズ（ホテルすぐ向かい）、イースト通り（徒歩15分）、スチームハウス（駅横）、ウォーキングツアー（火・土11時）、ストーンサークル（教会裏・火曜昼生演奏）、古城（土曜夜『ロミオとジュリエット』15ポンド）。宿泊者無料会員で鉄道博物館無料・演劇9ポンド・写真館割引。\n【レビュー】Sally：中心街の素敵なホテルで朝食最高。店は少ないが美しい町で教会へ5分。スチームハウスの紅茶とケーキは必見。Ben：部屋が快適でスタッフ親切。城の劇もウォーキングツアーも面白く、ストーンサークルもおすすめ。\n\n- **3-2. 構造確認**\nB2 (Coming from Australia), I (S) thought (V) 〈the play in the castle was great〉 (O)... ※構文 R77｜分詞構文\nB3 I (S) (also) recommend (V) the stone circle (O) (if you don\u0027t mind a 10-minute walk up a hill). ※don\u0027t mind 〜（〜を気にしないなら）",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（案内文＋レビュー・出典区別・曜日条件）の完全一致演習\n- 導入・再登場ルール：読解 R15、解法 R57・R65・G10、構文 R77",
+        "originals":  [
+                          {
+                              "label":  "第2問A 原本 1/3（冊子 p.8｜White Horse Hotel 周辺案内・特典・レビュー2件）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2a/p05.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 2/3（冊子 p.9｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2a/p06.jpg"
+                          },
+                          {
+                              "label":  "第2問A 原本 3/3（冊子 p.10｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2a/p07.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:53:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:08.592Z"
+    },
+    {
+        "id":  "en-1798634954675",
+        "title":  "2022共通テスト(追試) 第2問B｜Recess Before Lunch（昼食前の休み時間・ディベート準備記事）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "ディベート記事",
+                     "賛否整理",
+                     "筆者の意見"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R57"
+                  ],
+        "problem":  "Your English teacher has given you this article to read to prepare for a class debate.\n（※原本レイアウトは「原本」タブの冊子 p.12–14 をご確認ください）\n\n```passage\nRecess Before Lunch\n\nIn the US, some elementary schools moved recess (the long play break) from after lunch to before lunch—rising from under 5% in 2001 to over one-third by 2012.\n\nAdvantages of recess before lunch:\n- Students get hungrier and want to eat; don\u0027t rush meals to play outside afterward.\n- Students are calmer and focus better in the afternoon.\n- Less food is wasted; fewer headaches/stomachaches; fewer visits to the school nurse.\n\nChallenges:\n- Students may forget to wash their hands before eating.\n- Students may get too hungry since lunch is later.\n- Schools must change timetables; teachers and staff must alter schedules.\n\nAuthor\u0027s view: More schools should consider this. Offering a small healthy morning snack addresses hunger (eating more often is healthier, too), and hand-washing can simply be built into the schedule.\n```\n\n**問1**　Which question are you debating? In schools, should [ 11 ]?\n① break be made shorter　② food waste be reduced　③ lunches be made healthier　④ recess be rescheduled\n\n**問2**　One advantage of having recess before lunch is: Students [ 12 ].\n① do not need morning snacks　② have a longer break　③ study more peacefully　④ wash their hands better\n\n**問3**　One concern with having recess before lunch is: [ 13 ].\n① Schools may need more school nurses\n② Schools may need to make new schedules\n③ Students may spend more time inside\n④ Students may waste more food\n\n**問4**　Which of the following problems could be solved by the author\u0027s suggestion? [ 14 ]\n① School schedules will need changing.\n② School staff will have to eat later.\n③ Students will be less likely to wash their hands.\n④ Students will leave their lunch uneaten.\n\n**問5**　In the author\u0027s opinion, more schools should help students [ 15 ].\n① adopt better eating habits　② enjoy eating lunch earlier　③ not visit the school nurse　④ not worry about changes in the timetable",
+        "answerList":  "- 問1 [11]：④\n- 問2 [12]：③\n- 問3 [13]：②\n- 問4 [14]：③\n- 問5 [15]：①",
+        "explanations":  "#### 問1　［ディベートの論題］\n**答え**：④（recess be rescheduled）\n**主ルール**：読解 R1｜第1段落の主題 `changed the timing of recess to before lunch` を `recess be rescheduled`（休み時間の時刻を変更すべきか）に言い換える\n\n#### 問2　［昼食前休み時間の利点］\n**答え**：③（study more peacefully）\n**主ルール**：読解 R15｜利点3つ目 `Students are calmer and focus better in the afternoon.` を言い換える\n\n#### 問3　［懸念点（challenges）］\n**答え**：②（Schools may need to make new schedules）\n**主ルール**：読解 R15｜課題3つ目 `Schools will have to change their timetables.` を言い換える\n\n#### 問4　［筆者の提案で解決できる課題］\n**答え**：③\n**主ルール**：読解 R15｜最終文の筆者提案 `What about washing hands? Well, why not make it part of the schedule?` が、課題1つ目 `Students may forget to wash their hands before eating.` を解決する対応を押さえる\n\n#### 問5　［筆者の意見（より多くの学校が取り組むべきこと）］\n**答え**：①（adopt better eating habits）\n**主ルール**：解法 R57｜最終段落の `more schools need to consider it`＋`offer a small healthy morning snack. Having food more often is better for students\u0027 health, too`＋食後に急いで食べず完食できる利点を統合する\n**解き方**：より良い食習慣を身につけさせること（①）が正答です（② ×：昼食はむしろ遅くなる）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.12 対応）**\nA1 米国の小学校で昼休み（recess）を昼食「前」へ移す学校が2001年の5%未満から2012年には3分の1超に増えた。\nB1 【利点】お腹が空いてよく食べる／遊びのために急いで食べない／午後に落ち着いて集中できる／食べ残しが減る／頭痛・腹痛や保健室来室が減る。\nC1 【課題】食前の手洗いを忘れがち／昼食が遅くなり空腹すぎる／学校の時間割・教職員の予定変更が必要。\nD1 【筆者の意見】もっと多くの学校が検討すべきだ。空腹には健康的な朝の軽食（こまめな食事は健康にも良い）、手洗いは時間割に組み込めば解決できる。\n\n- **3-2. 構造確認**\nD4 〈Having food more often〉 (S) is (V) better (C) (for students\u0027 health), too. ※動名詞主語（問5①の直結根拠）\nD6 Well, why not make (V) it (O) part of the schedule (C)? ※why not V?（〜してはどうか：問4③の直結根拠）",
+        "editorMemo":  "- 現行共テ対応：現行 第2問（賛否整理＋筆者の意見・提案）の完全一致演習\n- 導入・再登場ルール：読解 R1・R15、解法 R57",
+        "originals":  [
+                          {
+                              "label":  "第2問B 原本 1/3（冊子 p.12｜昼食前の休み時間に関する記事本文）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2b/p09.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 2/3（冊子 p.13｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2b/p10.jpg"
+                          },
+                          {
+                              "label":  "第2問B 原本 3/3（冊子 p.14｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-t-q2b/p11.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:52:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:14.661Z"
+    },
+    {
+        "id":  "en-1798634960500",
+        "title":  "2022共通テスト(追試) 第3問A｜International Save the Planet Expo（環境博ブログとカレンダー照合）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "ブログ記事",
+                     "カレンダー照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R71",
+                      "R75",
+                      "G10"
+                  ],
+        "problem":  "Your English teacher from the UK writes a blog for her students about an Expo held in your city.\n（※原本レイアウト・カレンダーは「原本」タブの冊子 p.16–17 をご確認ください）\n\n```passage\nTracy Pang (Monday, 10 August, 11.58 pm)\n\nLast weekend I visited the International Save the Planet Expo (running August 4–22). The exhibition on remaking household items was inspiring—seeing things we normally throw away transformed into useful, stylish items. I joined one of the workshops (some held in English) and made a lovely jewellery box from an egg carton.\n\nIf you\u0027re interested, the Expo runs until August 22, though I strongly suggest avoiding weekend crowds. Calendar of remaining workshops (W = workshop, ★ = in English): Aug 12 Wed (W), Aug 15 Sat (W), Aug 16 Sun (W), Aug 17 Mon (W), Aug 19 Wed (W★), Aug 22 Sat (W★).\n```\n\n**問1**　Tracy attended the workshop to learn about [ 16 ].\n① combining colours creatively\n② decreasing household food waste\n③ redecorating rooms in a house\n④ transforming everyday items\n\n**問2**　Based on Tracy\u0027s recommendation, the best date for you to attend a workshop in English is on [ 17 ].\n① 12 August　② 16 August　③ 19 August　④ 22 August",
+        "answerList":  "- 問1 [16]：④\n- 問2 [17]：③",
+        "explanations":  "#### 問1　［Tracy が参加したワークショップのテーマ］\n**答え**：④（transforming everyday items）\n**主ルール**：読解 R15｜`remaking household items` / `things we normally throw away can be remade into useful and stylish items`（卵パックから宝石箱を作成）を言い換える\n\n#### 問2　［投稿日時＋英語開催＋混雑回避の3条件カレンダー照合］\n**答え**：③（19 August）\n**主ルール**：解法 G10｜3条件（①投稿日時 8/10 夜11:58 以降、②英語開催 `W★`、③週末回避 `avoid the weekend crowds`）をカレンダーに重ねて1日に絞る\n**解き方**：8/11以降の `W★` は **8/19（水）** と **8/22（土）** の2日間。週末（土）を避けるという助言から **8/19（水）＝ ③** が正答です。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.16 対応）**\nA1 先週末に国際地球環境博へ行った。家庭用品リメイク展が特に刺激的で、普段捨てる物が便利でおしゃれな品に生まれ変わる様子は驚異的だった。英語開催のワークショップに参加し卵パックで素敵な宝石箱を作った。博覧会は8月22日までだが、週末の混雑を避けるよう強く勧める。\n\n- **3-2. 構造確認**\nA3 It (仮S) was (V) amazing (C) 〈to see 〈how things [we normally throw away] can be remade into useful and stylish items〉〉 (真S). ※構文 R75・R71｜It is C to V＋間接疑問文",
+        "editorMemo":  "- 現行共テ対応：現行 第1問・第3問の補助演習（ブログ×カレンダー3条件絞り込み）\n- 導入・再登場ルール：読解 R15、解法 G10、構文 R71・R75",
+        "originals":  [
+                          {
+                              "label":  "第3問A 原本 1/2（冊子 p.16｜Tracy Pang のブログ・8月カレンダー）",
+                              "src":  "assets/originals/2022-kyotsu-t-q3a/p13.jpg"
+                          },
+                          {
+                              "label":  "第3問A 原本 2/2（冊子 p.17｜問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-t-q3a/p14.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:51:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:20.482Z"
+    },
+    {
+        "id":  "en-1798634967843",
+        "title":  "2022共通テスト(追試) 第3問B｜A Dog-Lover\u0027s Paradise（英国犬保護施設取材記事・時系列並替）",
+        "category":  "長文読解",
+        "difficulty":  2,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "雑誌記事",
+                     "時系列並替",
+                     "原因・事実照合"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R67"
+                  ],
+        "problem":  "Your British friend shows you an interesting article about dogs in the UK.\n（※原本レイアウトは「原本」タブの冊子 p.18–19 をご確認ください）\n\n```passage\nA Dog-Lover\u0027s Paradise (Mike Davis, January, 2022)\n\nLast summer I photographed Robert Gray\u0027s dog rescue shelter in Greenfields, where around 70 happy dogs ran freely across fields (since then the number has grown to over 100).\n\nRobert started taking in homeless dogs from the streets of Melchester in 2008 when wild stray dogs became a growing problem, beginning in his back garden. As numbers quickly reached 20, he moved the shelter to his uncle\u0027s farm in Greenfields in summer 2009.\n\nRunning the shelter brings difficulties: since the very early days in Melchester, the cost of food and medical care has been a problem, and neighboring farmers dislike dogs wandering onto their land and barking loudly (though most dogs are friendly). One adorable dog, Muttley, followed me everywhere, and I promised to return soon to take him home with me.\n```\n\n**問1**　Put events ①–④ into the order they happened. `[ 18 ] → [ 19 ] → [ 20 ] → [ 21 ]`\n① The dog shelter began having financial problems.\n② The dog shelter moved to a new location.\n③ The number of dogs reached one hundred.\n④ The writer visited the dog shelter in Greenfields.\n\n**問2**　The dog shelter was started because [ 22 ].\n① in Melchester, there were a lot of dogs without owners\n② people wanted to see dogs running freely in the streets\n③ the farmers in Greenfields were worried about their dogs\n④ there was a need for a place where people can adopt dogs\n\n**問3**　From this article, you learnt that [ 23 ].\n① Robert\u0027s uncle started rescuing dogs in 2008\n② the dogs are quiet and well behaved\n③ the shelter has stopped accepting more dogs\n④ the writer is thinking of adopting a dog",
+        "answerList":  "- 問1 [18]→[21]：①→②→④→③\n- 問2 [22]：①\n- 問3 [23]：④",
+        "explanations":  "#### 問1　［2008年〜2022年の4出来事の時系列並替］\n**答え**：`[18]` ① → `[19]` ② → `[20]` ④ → `[21]` ③\n**主ルール**：解法 R67｜本文の記載順ではなく、時間語句（`early days in Melchester`→`summer of 2009`→`last summer`→`Since then`）で実時間順に並べ替える\n**根拠**：\n1. **①**（2008年メルチェスター初期から資金難：`Since the very early days in Melchester, the cost ... has been a problem`）\n2. **②**（2009年夏にグリーンフィールズの叔父の農場へ移転）\n3. **④**（昨年夏に筆者が訪問：当時約70匹）\n4. **③**（訪問以降に100匹超へ増加：`Since then, the number has grown to over 100`）\n\n#### 問2　［保護施設を始めた理由］\n**答え**：①\n**主ルール**：読解 R15｜`taking in homeless dogs from the streets of Melchester in 2008, when dogs running wild in the city were a growing problem` を言い換える\n\n#### 問3　［記事からわかる事実］\n**答え**：④\n**主ルール**：読解 R15｜最終文 `I promised Muttley that I would return soon to take him home with me.` → `the writer is thinking of adopting a dog` を選ぶ\n**選択肢を切る**：① ×（始めたのは叔父ではなくロバート本人）・② ×（農地に入り大声で吠える問題あり）・③ ×（今も増え続けている `continues to grow`）。",
+        "structureGuide":  "- **3-1. 全訳（原本冊子 p.18–19 対応）**\nA1 昨年夏、グリーンフィールズにあるロバート・グレイの犬保護施設を雑誌撮影で訪れた。当時約70匹の犬が野原を自由に走り回り、その後100匹超に増えた。\nB1 ロバートは2008年、メルチェスターの街で野良犬が問題化した際に裏庭で保護を始め、すぐ20匹に達したため2009年夏に叔父の農場へ移転した。\nC1 メルチェスター初期から餌代・医療費の資金難があり、近隣農家からは犬の侵入や鳴き声への苦情もある。私について回った可愛い犬マットリーに、すぐ迎えに戻ると約束した。\n\n- **3-2. 構造確認**\nC2 (Since the very early days in Melchester), the cost [of providing the dogs with food and medical treatment] (S) has been (V) a problem (C). ※問1①が最古（2008年）である決定打！",
+        "editorMemo":  "- 現行共テ対応：現行 第3問（記事・回想時系列4連並替）の直結演習\n- 導入・再登場ルール：読解 R15、解法 R67（第3段落の `early days in Melchester` を1番目に持ってくる構成が超重要！）",
+        "originals":  [
+                          {
+                              "label":  "第3問B 原本 1/2（冊子 p.18｜Mike Davis「A Dog-Lover\u0027s Paradise」本文①）",
+                              "src":  "assets/originals/2022-kyotsu-t-q3b/p15.jpg"
+                          },
+                          {
+                              "label":  "第3問B 原本 2/2（冊子 p.19｜本文②・問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-t-q3b/p16.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:50:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:27.825Z"
+    },
+    {
+        "id":  "en-1798634974985",
+        "title":  "2022共通テスト(追試) 第4問｜Homestay Schedule for Tom（ホストファミリーとのメール往復・日程表完成）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "メール往復",
+                     "日程表完成",
+                     "飲食店・曜日条件"
+                 ],
+        "rules":  [
+                      "R15",
+                      "A7",
+                      "G10"
+                  ],
+        "problem":  "To make a schedule for your homestay guest, Tom, you are reading the email exchange between your family and him.\n（※原本レイアウト・スケジュール表は「原本」タブの冊子 p.20–23 をご確認ください）\n\n```passage\nEmail 1 — Host Family:\n- Airport pickup: Asking arrival time at Asuka International Airport.\n- Meals: Usually breakfast 7:30 a.m., dinner 7 p.m. on weekdays.\n- Day after arrival (Sun. 7th): Local festival noon–4 p.m. (carrying a mikoshi) + fireworks by the river 8–9 p.m.\n- Dinner restaurant options:\n  * Asuka Steak (meat lovers | Closed Tue.)\n  * Kagura Ramen (chicken ramen | Open every day)\n  * Sushi Homban (seafood | Closed Mon.)\n  * Tempura Iroha (delicious | Closed Wed.)\n- Shopping: Chuo Dori sells samurai figures (Tom collects them), food, clothes, games, stationery.\n\nEmail 2 — Tom\u0027s Reply:\n- Arrival (Sat. 6th): No need to come to the airport—Hinode University brings us to campus for a welcome banquet until 7 p.m. in Memorial Hall; I\u0027ll wait at the entrance to the building afterward.\n- Next day (Sun. 7th): Need half a day to recover—sleep in and relax in the afternoon; fireworks at night sound exciting!\n- Weekday meals: Language lessons start at 8 a.m. from Monday, so could we eat breakfast 30 minutes earlier? Dinner at 7 p.m. is perfect.\n- Restaurant (Wed. 10th): Not fond of seafood and don\u0027t eat red meat; free afternoon on the 10th.\n- Shopping (Fri. 12th afternoon): Chuo Dori sounds great (samurai figures) and I\u0027d also like to buy Japanese snacks for my family.\n```\n\n**問1**　Where will your family meet Tom? `[ 24 ]`\n① Asuka International Airport　② the Banquet Room　③ the entrance to Memorial Hall　④ the main gate of Hinode University\n\n**問2**　Choose what Tom will do on Sunday. `[ 25 ]`\n① Attend a welcome banquet　② Carry a portable shrine　③ Go to a festival　④ Watch fireworks\n\n**問3**　Choose the restaurant where your family will take Tom (Wed. 10th). `[ 26 ]`\n① Asuka Steak　② Kagura Ramen　③ Sushi Homban　④ Tempura Iroha\n\n**問4**　Choose what Tom will shop for (`[ 27 ]・[ 28 ]`, order does not matter).\n① Action figures　② Clothes　③ Computer games　④ Food　⑤ Stationery\n\n**問5**　You will have breakfast with Tom at `[ 29 ]`.\n① 6:30 a.m.　② 7:00 a.m.　③ 7:30 a.m.　④ 8:00 a.m.",
+        "answerList":  "- 問1 [24]：③\n- 問2 [25]：④\n- 問3 [26]：②\n- 問4 [27]・[28]：①・④（順不同）\n- 問5 [29]：②",
+        "explanations":  "#### 問1　［到着日の出迎え場所］\n**答え**：③（the entrance to Memorial Hall）\n**主ルール**：読解 R15｜ホスト側の当初提案（空港）を Tom が変更した箇所（`welcome banquet till 7 p.m. in Memorial Hall. After the banquet, I will wait for you at the entrance to the building.`）を拾う\n\n#### 問2　［日曜日（到着翌日）の予定］\n**答え**：④（Watch fireworks）\n**主ルール**：読解 R15｜午後はゆっくり休みたい（昼〜16時の祭り・神輿は不参加）＋夜の花火が楽しみ（`The fireworks at night sound exciting.`）から ④ を確定する\n\n#### 問3　［10日（水）の夕食レストラン絞り込み］\n**答え**：②（Kagura Ramen）\n**主ルール**：解法 G10｜食の好み2条件（魚介NG・赤身肉NG）と定休日条件（**10日＝水曜**）の3条件で4店舗を絞り込む\n**消去**：\n- ① Asuka Steak ×：赤身肉を食べない（`don\u0027t eat red meat`）。\n- ③ Sushi Homban ×：魚介類が苦手（`not fond of seafood`）。\n- ④ Tempura Iroha ×：**水曜定休（`Closed Wed.`）**！（スケジュール表で10日が `Wed. 10th` であることを確認！）\n- ② **Kagura Ramen** ○：鶏ラーメン（赤身肉でも魚介でもない）＋年中無休（`Open every day`）！\n\n#### 問4　［金曜午後の買い物2品目］\n**答え**：①・④（順不同）\n**主ルール**：解法 A7｜ホスト側メールのプロフィール（`samurai figures` → **① Action figures**）と Tom の返信（`Japanese snacks for my family` → **④ Food**）の2メールを結合する\n\n#### 問5　［平日の朝食時刻］\n**答え**：②（7:00 a.m.）\n**主ルール**：解法 G10｜ホスト通常時刻 `7:30 a.m.` の `30 minutes earlier` ＝ **7:00 a.m.**。",
+        "structureGuide":  "- **3-1. 要点訳（原本冊子 p.20–21 対応）**\n【ホストファミリー】空港へ迎えに行きます。平日朝食は7:30・夕食19:00。到着翌日は12〜16時に祭り（神輿）と20〜21時に花火大会。夕食候補はステーキ（火休）・鶏ラーメン（無休）・寿司（月休）・天ぷら（水休）。中央通りで侍フィギュアも買えます。\n【Tom】空港出迎えは不要で、大学の歓迎会後19時にメモリアルホール入口で待ちます。翌日は午後ゆっくり休み、夜の花火を楽しみます。月曜から8時授業なので朝食は30分早めてください。魚介が苦手で赤身肉も食べず、10日（水）に外食したいです。12日（金）午後に中央通りで家族へ日本のスナックも買いたいです。\n\n- **3-2. 構造確認**\nB3 (Starting Monday), my language lessons (S) are (V) (from 8 a.m.), so could we (S\u0027) eat (V\u0027) breakfast (O\u0027) (30 minutes earlier)? ※問5の計算根拠\nB4 (To tell you the truth), I (S) \u0027m not (V) fond (C) (of seafood), and I (S\u0027) don\u0027t eat (V\u0027) red meat (O\u0027). ※問3消去の直結文",
+        "editorMemo":  "- 現行共テ対応：現行 第5問（複数メール×予定表×曜日＆条件絞り込み）の王道演習！\n- 導入・再登場ルール：読解 R15、解法 A7・G10",
+        "originals":  [
+                          {
+                              "label":  "第4問 原本 1/4（冊子 p.20｜ホストファミリーからのメール・飲食店リスト4店）",
+                              "src":  "assets/originals/2022-kyotsu-t-q4/p17.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 2/4（冊子 p.21｜Tom からの返信メール）",
+                              "src":  "assets/originals/2022-kyotsu-t-q4/p18.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 3/4（冊子 p.22｜Tom のスケジュールメモ・問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-t-q4/p19.jpg"
+                          },
+                          {
+                              "label":  "第4問 原本 4/4（冊子 p.23｜問3〜問5）",
+                              "src":  "assets/originals/2022-kyotsu-t-q4/p20.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:49:00.000Z",
+        "updatedAt":  "2026-12-30T12:49:34.977Z"
+    },
+    {
+        "id":  "en-1798635016821",
+        "title":  "2022共通テスト(追試) 第5問｜Jacques Cousteau（海洋探検家クストーの伝記・1940年代年表とスライド）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "伝記・評伝",
+                     "時系列並替",
+                     "スライド完成"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R15",
+                      "R67",
+                      "R77"
+                  ],
+        "problem":  "You are applying for a scholarship and need to make a presentation about a famous person from another country (Jacques Cousteau).\n（※原本レイアウト・スライド1〜5は「原本」タブの冊子 p.24–28 をご確認ください）\n\n```passage\nJacques Cousteau (1910–1997)\n\nBorn in France in 1910, Cousteau graduated from the French naval academy in 1933. While training to become a pilot, a severe car accident ended his flying career. Swimming in the Mediterranean to recover sparked his passion for underwater life and early underwater research; he remained in the navy until 1949.\n\nIn the 1940s, Cousteau befriended neighbor Marcel Ichac (who explored mountain peaks while Cousteau explored the sea). In 1942 they filmed France\u0027s first underwater documentary, 18 Meters Deep, without breathing equipment—winning a prize and wide recognition in 1943. Next they filmed Shipwrecks using an early breathing device (Aqua-Lung), which Cousteau improved to explore the Roman shipwreck Mahdia in 1948.\n\nIn his 1953 book The Silent World, Cousteau described testing and confirming dolphins\u0027 echolocation by altering his boat\u0027s course. He received National Geographic\u0027s Special Gold Medal (1961) for capturing and sharing beautiful underwater images, and the UN International Environment Prize (1977) for educating people on protecting the oceans. He produced 50+ books and 120 TV documentaries, including The Undersea World of Jacques Cousteau (ran 10 years) and The Cousteau Odyssey (5 years), deepening humanity\u0027s understanding of the undersea world.\n```\n\n**問1**　Best subtitle for Slide 1 (`[ 30 ]`):\n① Capturing the Beauty of Nature in Photographs\n② Discovering the Mysteries of Intelligent Creatures\n③ Exploring the Top and Bottom of the World\n④ Making the Unknown Undersea World Known\n\n**問2**　Early Career (before 1940) (`[ 31 ]`):\n① Developed underwater breathing equipment\n② Forced to give up his dream of becoming a pilot\n③ Shifted his focus from the ocean to the air\n④ Suffered severe injuries while underwater\n\n**問3**　In the 1940s — choose **four** of ①–⑤ in order (`[ 32 ] → [ 33 ] → [ 34 ] → [ 35 ]`):\n① Dived to the *Mahdia* using improved equipment\n② Filmed a documentary without breathing equipment\n③ Helped one of his neighbors explore high places\n④ Left the French navy\n⑤ Won an award and became famous\n\n**問4**　Some Major Works — `(A)` book mentioning scientific experiment / `(B)` documentary series lasting a decade (`[ 36 ]`):\n① *Shipwrecks* / *The Cousteau Odyssey*\n② *Shipwrecks* / *The Undersea World of Jacques Cousteau*\n③ *The Silent World* / *The Cousteau Odyssey*\n④ *The Silent World* / *The Undersea World of Jacques Cousteau*\n\n**問5**　Contributions — choose **two** (`[ 37 ]・[ 38 ]`, order does not matter):\n① Built a TV station to broadcast documentaries about marine life\n② Encouraged people to protect the ocean environment\n③ Established prizes to honor innovative aquatic filmmaking\n④ Produced many beautiful images of the underwater world\n⑤ Trained pilots and researchers in the French navy",
+        "answerList":  "- 問1 [30]：④\n- 問2 [31]：②\n- 問3 [32]→[35]：②→⑤→①→④\n- 問4 [36]：④\n- 問5 [37]・[38]：②・④（順不同）",
+        "explanations":  "#### 問1　［発表全体のサブタイトル］\n**答え**：④\n**主ルール**：読解 R1｜最終文 `Thanks to the life and work of Jacques Cousteau, we have a better understanding of what is going on under the waves.` と全体主題をまとめる\n**解き方**：未知の海中世界を人々へ広く知らしめた生涯（`Making the Unknown Undersea World Known`）の ④ が正答です（③ ×：山頂を探検したのは隣人イシャック）。\n\n#### 問2　［1940年以前の初期キャリア］\n**答え**：②\n**主ルール**：読解 R15｜1933年海軍兵学校卒業後の自動車事故によるパイロット断念を拾う\n**根拠**：第2段落 `involved in a car accident and was badly injured. This put an end to his flying career.`（④ ×：負傷したのは海中ではなく自動車事故）。\n\n#### 問3　［1940年代の4出来事・時系列並替］\n**答え**：`[32]` ② → `[33]` ⑤ → `[34]` ① → `[35]` ④（不要：③）\n**主ルール**：解法 R67｜本文中の表現 `the previous year`（1943年の前年＝**1942年**）を見抜いて年号順に並べる\n**年表**：\n1. **②（1942年）**：呼吸装置なしで『18 Meters Deep』を撮影（`had been filmed the previous year`）\n2. **⑤（1943年）**：同作で受賞し広く知られる\n3. **①（1948年）**：改良したアクアラングでローマ沈没船 *Mahdia* を探査\n4. **④（1949年）**：フランス海軍を退役（`remained in the navy until 1949`）\n\n#### 問4　［代表作2つの組合せ］\n**答え**：④（*The Silent World* / *The Undersea World of Jacques Cousteau*）\n**主ルール**：読解 R15｜イルカの反響定位実験を記した著書＝`(A) The Silent World`（1953年）、10年間（`a decade`＝`ten years`）続いた番組＝`(B) The Undersea World of Jacques Cousteau`（*The Cousteau Odyssey* は5年間）。\n\n#### 問5　［クストーの功績2つ］\n**答え**：②・④（順不同）\n**主ルール**：読解 R15｜第6段落の2つの国際賞（1961年：海中映像の美しさを共有＝**④**／1977年：海洋保護を啓発＝**②**）をそのまま拾う",
+        "structureGuide":  "- **3-1. 全訳要点（原本冊子 p.24–25 対応）**\nA1 ジャック・クストー（1910–1997）は仏海軍士官・探検家・環境保護家・映画製作者・科学者。1933年海軍兵学校卒業後、パイロット訓練中の自動車事故で重傷を負い飛行の夢を断念、リハビリで地中海を泳ぐうち海中研究に目覚めた（1949年まで海軍在籍）。\nB1 1942年に呼吸装置なしで仏初の海中記録映画『18 Meters Deep』を撮影し翌1943年に受賞。その後アクアラングを改良し1948年にローマ沈没船マフディアを探査した。\nC1 1953年の著書『沈黙の世界』でイルカの反響定位実験を記述。美しい海中映像で1961年ナショナルジオグラフィック特別金賞、海洋保護啓発で1977年国連環境賞を受賞。10年続いた番組『クストーの海底世界』等を通じ、海の理解を大きく深めた。\n\n- **3-2. 構造確認**\nB3 Their documentary, 18 Meters Deep, (S) had been filmed (V) (the previous year) (without breathing equipment). ※過去完了受動態（問3②が1942年で最初になる決定打！）\nC4 (Seeing this), Cousteau (S) confirmed (V) his prediction [about their ability] (O)... ※構文 R77｜分詞構文",
+        "editorMemo":  "- 現行共テ対応：現行 第6問（伝記長文・年号整理4連並替・スライド完成）の直結演習\n- 導入・再登場ルール：読解 R1・R15、解法 R67（`had been filmed the previous year` の過去完了による前後逆転）、構文 R77",
+        "originals":  [
+                          {
+                              "label":  "第5問 原本 1/5（冊子 p.24｜Jacques Cousteau 伝記本文①：1910〜1948年）",
+                              "src":  "assets/originals/2022-kyotsu-t-q5/p21.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 2/5（冊子 p.25｜Jacques Cousteau 伝記本文②：イルカ実験・栄誉・作品）",
+                              "src":  "assets/originals/2022-kyotsu-t-q5/p22.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 3/5（冊子 p.26｜発表スライド 1〜5）",
+                              "src":  "assets/originals/2022-kyotsu-t-q5/p23.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 4/5（冊子 p.27｜問1〜問3）",
+                              "src":  "assets/originals/2022-kyotsu-t-q5/p24.jpg"
+                          },
+                          {
+                              "label":  "第5問 原本 5/5（冊子 p.28｜問4・問5）",
+                              "src":  "assets/originals/2022-kyotsu-t-q5/p25.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:48:00.000Z",
+        "updatedAt":  "2026-12-30T12:50:16.807Z"
+    },
+    {
+        "id":  "en-1798635024018",
+        "title":  "2022共通テスト(追試) 第6問A｜False Memories（偽記憶の心理学実験・ロフタスの比喩と面談記録）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "心理学説明文",
+                     "実験記録読解",
+                     "要約ノート完成"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R22",
+                      "R66"
+                  ],
+        "problem":  "Your study group is learning about \"false memories.\" Read this article to complete the summary notes.\n（※原本レイアウトは「原本」タブの冊子 p.30–33 をご確認ください）\n\n```passage\nFalse Memories\n\nRather than permanent video recordings, psychologist Elizabeth Loftus explains: \"Memory works a little bit more like a Wikipedia page\"—anyone, including the original author, can edit the information.\n\nIn a study by Hyman and Billings, college students were interviewed twice using real childhood episodes from their parents PLUS a fabricated story about an \"eventful wedding\" at age five where the student spilled drinks on the bride\u0027s parents.\n- First Interview: The student initially says \"I don\u0027t remember... I wonder whose wedding... maybe not a wedding... like a big picnic,\" gradually feeling bumping a table sounds familiar.\n- Second Interview: The student vividly pictures the couple\u0027s clothes, height, and glasses on a table as if recalling a real memory!\n\nParticipants came to believe planted false experiences were completely true, showing that word choice (e.g., repeatedly calling it an \"eventful\" wedding) strongly shapes recall. While late 20th-century mental therapy encouraged patients to imagine childhood family situations to heal the mind, we now realize such practices can create false memories—raising the question of whether \"true memories\" even exist.\n```\n\n**Summary notes**: Loftus means memories `[ 39 ]`. / First interview indicates the student `[ 40 ]`. / Results suggest `[ 41 ]` and `[ 42 ]`. / Conclusions: we must consider that `[ 43 ]`.\n\n**問1**　Loftus\u0027s Wikipedia metaphor (`[ 39 ]`):\n① are an account of one\u0027s true experiences\n② can be modified by oneself or others\n③ may get harder to remember as time goes by\n④ should be shared with others freely\n\n**問2**　First interview (`[ 40 ]`):\n① described all the wedding details to the interviewer\n② knew about an accident at a wedding from childhood\n③ was asked to create a false story about a wedding\n④ was unsure about something the interviewer said\n\n**問3**　Results suggest (`[ 41 ]・[ 42 ]`, order does not matter):\n① false events could be planted easily in young children\u0027s memories\n② our confidence levels must be related to the truthfulness of our memories\n③ people sometimes appear to recall things that never happened to them\n④ planting false memories is frequently criticized by researchers\n⑤ the phrases used to ask about memories affect the person\u0027s response\n⑥ when a child experiences an eventful situation, it forms stable memories\n\n**問4**　Conclusions (`[ 43 ]`):\n① asking about our memories will help us remember more clearly\n② the technique focuses on who, what, when, where, and how\n③ this mental therapy approach may be less helpful than we thought\n④ we have to work on our ability to remember events more precisely",
+        "answerList":  "- 問1 [39]：②\n- 問2 [40]：④\n- 問3 [41]・[42]：③・⑤（順不同）\n- 問4 [43]：③",
+        "explanations":  "#### 問1　［ロフタスの「ウィキペディア」比喩の意味］\n**答え**：②\n**主ルール**：読解 R15｜比喩直後の説明文 `Anyone, including the original author, can edit the information.` を `can be modified by oneself or others` へ言い換える\n\n#### 問2　［第1回面談での学生の反応］\n**答え**：④\n**主ルール**：読解 R15｜第1回面談のセリフ `I don\u0027t remember ... I wonder whose wedding ... maybe not a wedding` から、面接官の言った内容に確信が持てなかった（`was unsure`）④ を選ぶ（詳細を語り出したのは第2回面談）。\n\n#### 問3　［ハイマン＆ビリングス実験の示唆2つ］\n**答え**：③・⑤（順不同）\n**主ルール**：読解 R15｜実験後の考察段落の2要点（①作り話を本当だと信じて想起する＝**③**、②質問の言葉遣いが回答を大きく変える＝**⑤**）を拾う\n**根拠**：`came to believe that the false experiences ... were absolutely true`（**③**）、`word choice makes a big difference in responses`（**⑤**）。\n**選択肢を切る**：① ×（被験者は幼児ではなく大学生 `college students`！）。\n\n#### 問4　［結論：記憶をたどる心理療法への評価］\n**答え**：③\n**主ルール**：読解 R22｜過去と現在の対比（`In the late 20th century, people believed that ... was a good way to heal the mind ... Now, we realize that such activities may lead to false memories`）から「かつて思われていたほど有益ではないかもしれない」③ を選ぶ",
+        "structureGuide":  "- **3-1. 全訳要点（原本冊子 p.30–32 対応）**\nA1 記憶はビデオ録画のような永久記録ではない。心理学者エリザベス・ロフタスによれば「記憶はウィキペディアのページに近く、本人を含む誰でも編集できる」。\nB1 ハイマンとビリングスは大学生の両親から実体験を集め、5歳時の架空の「騒動のあった結婚式」の話を混ぜて2回面談した。1回目では「覚えていない、ピクニックかも」と曖昧だった学生が、2回目には実記憶のように新婦の両親の服装やテーブル上の飲み物まで鮮明に語った。\nC1 質問の言葉選び（eventful など）が記憶の想起を大きく左右する。20世紀後半に流行した幼少期の記憶を想像させる心理療法は偽記憶を生み得るため、真の記憶など存在するのか再考が必要だ。\n\n- **3-2. 構造確認**\nA6 Rather than being a complete, correct, unchanging recording, \"Memory (S) works (V) a little bit more like a Wikipedia page.\" ※問1の比喩導入\nC4 It (S) is (V) not just 〈what we remember〉, but 〈when we remember〉, 〈where we are when we remember〉, 〈who is asking〉, and 〈how they are asking〉 (C). ※構文 R66｜not just A but B（疑問詞節の並列）",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（心理学説明文・実験記録＋要約ノート完成）の完全一致演習\n- 導入・再登場ルール：読解 R15・R22、構文 R66",
+        "originals":  [
+                          {
+                              "label":  "第6問A 原本 1/4（冊子 p.30｜False Memories 本文①：ロフタス説と第1回面談）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6a/p27.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 2/4（冊子 p.31｜False Memories 本文②：第2回面談と実験結果）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6a/p28.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 3/4（冊子 p.32｜結論・要約ノート）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6a/p29.jpg"
+                          },
+                          {
+                              "label":  "第6問A 原本 4/4（冊子 p.33｜問1〜問4）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6a/p30.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:47:00.000Z",
+        "updatedAt":  "2026-12-30T12:50:24.004Z"
+    },
+    {
+        "id":  "en-1798635030605",
+        "title":  "2022共通テスト(追試) 第6問B｜A Brief History of Units of Length（長さの単位史・mm換算グラフ照合）",
+        "category":  "長文読解",
+        "difficulty":  3,
+        "tags":  [
+                     "共通テスト",
+                     "2022",
+                     "追試",
+                     "歴史・科学説明文",
+                     "単位換算グラフ",
+                     "ポスター完成"
+                 ],
+        "rules":  [
+                      "R15",
+                      "R22",
+                      "R65",
+                      "R74",
+                      "G15"
+                  ],
+        "problem":  "You are in a student group preparing a poster for a presentation contest using the following passage.\n（※原本レイアウト・長さ比較棒グラフ①〜④は「原本」タブの冊子 p.34–39 をご確認ください）\n\n```passage\nA Brief History of Units of Length\n\nMeasuring helps exchange food (weight/volume) and calculate area for property exchange, protection, and taxation (length). Early units were based on the human body:\n- Cubit (3rd millennium BC, Egypt/Mesopotamia): forearm length from elbow to middle finger tip (royal standard: 524 mm).\n- Old Roman foot (probably from Egyptians): 296 mm.\n- British yard, foot, inch: standardized over centuries (Henry I, 14th c., Henry VII metal samples) until the 1959 International Yard and Pound Agreement defined standard inch = 25.4 mm, standard foot = 304.8 mm, standard yard = 914.4 mm.\n- Chinese chi: originally thumb-to-middle-finger span (~200 mm), grew longer over time to 1/3 meter (Chinese foot). Japanese shaku (based on chi) is 1.8 mm shorter than one standard foot (= 303.0 mm).\n- Fathom (ancient Greek, sailing depth, standardized 1959): 6 feet (= 1,828.8 mm), based on rope stretched from open arm to open arm.\n- Metric system (described 1668, adopted by France 1799): now dominant worldwide in science/medicine/industry, while local traditional units persist in commerce (e.g., Japanese window widths in ken = 6 shaku = 1,818.0 mm). Cross-border online shopping makes knowing other countries\u0027 units useful for everyone.\n```\n\n**問1**　Under \"1. The purposes of common units\" (A: calculating tax / B: commercial purposes / C: comparing parts of the human body / D: measuring amounts of food / E: protecting property), which should you **not** include? `[ 44 ]`\n① A　② B　③ C　④ D　⑤ E\n\n**問2**　Choose the **two** most accurate statements for \"2. Origins and history\" (`[ 45 ]・[ 46 ]`, order does not matter).\n① Inch and meter were defined by the 1959 International Yard and Pound Agreement.\n② The *chi* began as a unit related to a hand and gradually became longer over time.\n③ The cubit is one of the oldest units based on the length of a man\u0027s foot.\n④ The length of the current standard yard was standardized by King Henry VII.\n⑤ The origin of the fathom was from the distance between a man\u0027s open arms.\n⑥ The origin of the Roman foot can be traced back to Great Britain.\n\n**問3**　Which bar graph best visualizes the units from **short (at the top) to long (at the bottom)**? `[ 47 ]`（原本 p.38 のグラフ4択 ①〜④）\n\n**問4**　Best statement for \"4. Units today\" (`[ 48 ]`):\n① Although the metric system has become dominant worldwide, traditional measuring systems continue to play certain roles in local affairs.\n② Science and medicine use traditional units today to maintain consistency despite the acceptance of a widespread standardized measurement system.\n③ The increase in cross-border online shopping has made the metric system the world standard.\n④ Today\u0027s units, such as the inch, foot, and yard, are based on the *chi*, whose origin is related to a part of the human body.",
+        "answerList":  "- 問1 [44]：③\n- 問2 [45]・[46]：②・⑤（順不同）\n- 問3 [47]：②\n- 問4 [48]：①",
+        "explanations":  "#### 問1　［共通単位の「目的」に含めるべきでない項目（NOT問題）］\n**答え**：③（C. comparing parts of the human body）\n**主ルール**：解法 R65｜身体部位は単位の「由来（basis）」であって「使用目的（purpose）」ではないことを見抜く\n**確認**：A（課税）・B（商業）・D（食料交換）・E（財産保護）は第1段落・第6段落に明記。C のみ誤り。\n\n#### 問2　［単位の起源と歴史に関する正しい記述2つ］\n**答え**：②・⑤（順不同）\n**主ルール**：読解 R15｜各単位の由来・定義年を本文と厳密照合する\n**根拠**：\n- **② ○**：中国の `chi`（尺）は親指先から中指先（約200mm）に由来し、年月とともに長くなり現在1/3メートルに。\n- **⑤ ○**：`fathom` は船乗りが両腕を広げたロープの長さ（`open arm to open arm`）に由来。\n**選択肢を切る**：① ×（1959年協定で定義されたのは inch・foot・yard であり meter ではない）・③ ×（cubit は足ではなく前腕 `forearm`）・④ ×（現在の標準ヤード確定は1959年国際協定）・⑥ ×（ローマ・フットの起源は英国ではなくエジプト人）。\n\n#### 問3　［6単位のミリメートル換算と短い順グラフ特定］\n**答え**：②\n**主ルール**：解法 G15｜本文中の数値をすべて mm に統一計算して大小順を確定する\n**完全検算（短い順）**：\n1. **Roman foot**：`296.0 mm`（第2段落）\n2. **shaku（尺）**：`304.8 − 1.8 ＝ 303.0 mm`（第4段落 `only 1.8 mm shorter`）\n3. **standard foot**：`304.8 mm`（第3段落）\n4. **standard yard**：`914.4 mm`（第3段落）\n5. **ken（間＝6 shaku）**：`303.0 × 6 ＝ 1,818.0 mm`（第6段落）\n6. **fathom（6 feet）**：`304.8 × 6 ＝ 1,828.8 mm`（第5段落）\n→ 上から順に **Roman foot ＜ shaku ＜ standard foot ＜ standard yard ＜ ken ＜ fathom** となっているのは **②** のみ！\n\n#### 問4　［現代の単位状況のまとめ］\n**答え**：①\n**主ルール**：読解 R22｜第6段落の対比 `While the metric system is mainly used by the scientific, medical, and industrial professions, traditional commercial activities still continue to use local traditional measuring systems.` をそのまま言い換える",
+        "structureGuide":  "- **3-1. 全訳要点（原本冊子 p.34–35 対応）**\nA1 計測は食料交換や土地の売買・保護・課税に不可欠で、古代の単位は人体に由来した（エジプト等のキュビット＝前腕524mm、ローマ・フット＝296mm）。\nB1 英国のヤード・フィート・インチは変遷を経て1959年国際協定で1インチ25.4mm・1フィート304.8mm・1ヤード914.4mmと確定。\nC1 中国の尺（chi）は手の幅約200mmから長くなり現在1/3m。日本の尺（shaku）は標準フィートより1.8mm短い（303mm）。航海のファゾム（6フィート＝両腕幅）も1959年標準化。\nD1 メートル法（1799年仏採用）が科学・医療・産業で世界標準だが、伝統的商業では日本の窓幅「間（ken＝6尺）」等が残る。越境ネット通販の時代には他国単位の知識が皆に必要だ。\n\n- **3-2. 構造確認**\nC3 But it was not until the 14th century [that official documents described the yard as being divided into three equal parts] ... ※構文 R74｜It was not until A that B（Aになって初めてBした）\nD3 (While the metric system (S\u0027) is (mainly) used (V\u0027) (by the scientific, medical, and industrial professions)), traditional commercial activities (S) (still) continue (V) to use local traditional measuring systems (O). ※問4①の直結根拠",
+        "editorMemo":  "- 現行共テ対応：現行 第7問（歴史・科学説明文＋ポスター完成＋数値計算グラフ選択）の超良問！\n- 導入・再登場ルール：読解 R15・R22、解法 R65・G15（shaku＝303.0mm → ken＝1818mm ＜ fathom＝1828.8mm の精密計算）、構文 R74",
+        "originals":  [
+                          {
+                              "label":  "第6問B 原本 1/6（冊子 p.34｜Units of Length 本文①：キュビット・フィート・ヤード）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p31.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 2/6（冊子 p.35｜Units of Length 本文②：尺・ファゾム・メートル法・間）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p32.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 3/6（冊子 p.36｜発表ポスター原案）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p33.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 4/6（冊子 p.37｜問1・問2）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p34.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 5/6（冊子 p.38｜問3 長さ比較グラフ4択）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p35.jpg"
+                          },
+                          {
+                              "label":  "第6問B 原本 6/6（冊子 p.39｜問4）",
+                              "src":  "assets/originals/2022-kyotsu-t-q6b/p36.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T12:46:00.000Z",
+        "updatedAt":  "2026-12-30T12:50:30.585Z"
+    },
+    {
         "id":  "en-1798434828297",
         "title":  "2023共通テスト(追試) 第1問A｜Westville Castle Audio Guide（城ツアー新型音声ガイド説明書）",
         "category":  "長文読解",
